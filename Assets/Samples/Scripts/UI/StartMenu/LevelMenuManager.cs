@@ -30,24 +30,11 @@ public class LevelMenuManager : MonoBehaviour
 
     #region Configuration
 
-    [Header("Настройки")]
-    [SerializeField] private int totalBaseLevels = 36;
-    [SerializeField] private int gridColumns = 6;
-    [SerializeField] private int gridRows = 6;
-    [SerializeField] private float cellWidth = 100f;
-    [SerializeField] private float cellHeight = 80f;
-    [SerializeField] private float spacingX = 40f;
-    [SerializeField] private float spacingY = 40f;
-
-    [Header("Цвета")]
-    [SerializeField] private Color morningLockedColor = new Color(0.5f, 0.5f, 0.5f);
-    [SerializeField] private Color eveningLockedColor = new Color(0.25f, 0.25f, 0.25f);
-
-    [Header("Цвета Спрайтов")]
-    [SerializeField] private Sprite starSprite;
-    [SerializeField] private Sprite star2Sprite;
-    [SerializeField] private Color eveningImage = Color.black;
-    [SerializeField] private Color morningImage = Color.white;
+    [Header("Цвета Images")]
+    [SerializeField] private Color morningUnlocked = Color.white;
+    [SerializeField] private Color eveningUnlocked = Color.black;
+    [SerializeField] private Color morningLocked = Color.lightGray;
+    [SerializeField] private Color eveningLocked = Color.darkGray;
 
     [Header("Прозрачность теней")]
     [SerializeField] private float lockedAlpha = 0.4f;
@@ -66,8 +53,8 @@ public class LevelMenuManager : MonoBehaviour
 
     #region Private Fields
 
-    public static int[] _morningStars;
-    public static int[] _eveningStars;
+    public static int[] _morningStars = new int[36];
+    public static int[] _eveningStars = new int[36];
 
     #endregion
 
@@ -94,11 +81,10 @@ public class LevelMenuManager : MonoBehaviour
     /// </summary>
     public void UpdateAllPartsState()
     {
-        for (int i = 0; i < _levelButtons.Count && i < totalBaseLevels; i++)
+        for (int i = 0; i < _levelButtons.Count; i++)
         {
             UpdateLevelState(i);
         }
-        Debug.Log($"[LevelMenuManager] Обновлены {_levelButtons.Count} уровней");
     }
 
     /// <summary>
@@ -110,44 +96,17 @@ public class LevelMenuManager : MonoBehaviour
         bool isEveningUnlocked = IsEveningUnlocked(levelIndex);
 
         // Morning
-        if (levelIndex < _morningImages.Count)
-        {
-            _morningImages[levelIndex].color = isMorningUnlocked ? morningImage : morningLockedColor;
-        }
-        if (levelIndex < _morningCanvasGroups.Count)
-        {
-            _morningCanvasGroups[levelIndex].alpha = isMorningUnlocked ? unlockedAlpha : lockedAlpha;
-            _morningCanvasGroups[levelIndex].blocksRaycasts = isMorningUnlocked;
-        }
-        // Morning Stars — через TheDisplayingOfStars
-        if (levelIndex < _morningStarDisplay.Count && _morningStarDisplay[levelIndex] != null)
-        {
-            bool morningPassed = _morningStars[levelIndex] > 0;
-            _morningStarDisplay[levelIndex].SetBackgroundMode(true);
-            _morningStarDisplay[levelIndex].SetLevelResult(morningPassed, _morningStars[levelIndex]);
-            Debug.Log($"Отображаются ли звёзды в части утро?");
-        }
+        _morningImages[levelIndex].color = isMorningUnlocked ? morningUnlocked : morningLocked;
+        _morningCanvasGroups[levelIndex].alpha = isMorningUnlocked ? unlockedAlpha : lockedAlpha;
+        _morningCanvasGroups[levelIndex].blocksRaycasts = isMorningUnlocked;
+        _morningStarDisplay[levelIndex].SetLevelResult(_morningStars[levelIndex], true);
+        Debug.Log($"Отображаются ли звёзды в части утро?");
 
         // Evening
-        if (levelIndex < _eveningImages.Count)
-        {
-            _eveningImages[levelIndex].color = isEveningUnlocked ? eveningImage : eveningLockedColor;
-        }
-        if (levelIndex < _eveningCanvasGroups.Count)
-        {
-            _eveningCanvasGroups[levelIndex].alpha = isEveningUnlocked ? unlockedAlpha : lockedAlpha;
-            _eveningCanvasGroups[levelIndex].blocksRaycasts = isEveningUnlocked;
-        }
-        // Evening Stars — через TheDisplayingOfStars
-        if (levelIndex < _eveningStarDisplay.Count && _eveningStarDisplay[levelIndex] != null)
-        {
-            bool eveningPassed = _eveningStars[levelIndex] > 0;
-            _eveningStarDisplay[levelIndex].SetBackgroundMode(false);
-            _eveningStarDisplay[levelIndex].SetLevelResult(eveningPassed, _eveningStars[levelIndex]);
-            Debug.Log($"Отображаются ли звёзды в части вечер?");
-        }
-
-        Debug.Log($"Отображаются ли звёзды в части утро?");
+        _eveningImages[levelIndex].color = isEveningUnlocked ? eveningUnlocked : eveningLocked;
+        _eveningCanvasGroups[levelIndex].alpha = isEveningUnlocked ? unlockedAlpha : lockedAlpha;
+        _eveningCanvasGroups[levelIndex].blocksRaycasts = isEveningUnlocked;
+        _eveningStarDisplay[levelIndex].SetLevelResult(_eveningStars[levelIndex], false);
         Debug.Log($"Отображаются ли звёзды в части вечер?");
     }
 
@@ -188,7 +147,7 @@ public class LevelMenuManager : MonoBehaviour
         return (level == 1 || level == 19) ? 3 : 2;
     }
 
-/// <summary>
+    /// <summary>
     /// Возвращает имя сцены для уровня, части и номера сцены.
     /// </summary>
     private static string GetSceneName(int baseLevelIndex, bool isEvening, int sceneIndex)

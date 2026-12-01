@@ -33,7 +33,7 @@ using UnityEngine;
     /// <summary>
     /// Current difficulty level.
     /// </summary>
-    public int DifficultyLevel { get; set; }
+    public int DifficultyLevel;
 
     #endregion
 
@@ -42,12 +42,12 @@ using UnityEngine;
     /// <summary>
     /// Звёзды за утренние части (индекс = базовый уровень 0-35, значения 0-3).
     /// </summary>
-    public int[] MorningStars { get; set; }
+    public int[] MorningStars;
 
     /// <summary>
     /// Звёзды за вечерние части (индекс = базовый уровень 0-35, значения 0-3).
     /// </summary>
-    public int[] EveningStars { get; set; }
+    public int[] EveningStars;
 
     #endregion
 

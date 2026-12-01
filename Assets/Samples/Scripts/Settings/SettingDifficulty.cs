@@ -295,7 +295,7 @@ namespace HourPeak.Settings
             {
                 var settings = AllDifficulties[i];
                 Debug.Log($"{i}. {settings.DisplayName}");
-                Debug.Log($"   Толпа: {settings.CrowdMultiplier * 100:F0}% | " +
+                Debug.Log($"Толпа: {settings.CrowdMultiplier * 100:F0}% | " +
                          $"Время: {DifficultySettings.FormatTime(settings.TimeLimit)} | " +
                          $"Допустимое: {DifficultySettings.FormatTime(settings.AcceptableTime)}");
             }
@@ -309,42 +309,10 @@ namespace HourPeak.Settings
 
         #region Editor Helpers
 
-#if UNITY_EDITOR
-        [ContextMenu("Debug Log All Difficulties")]
-        private void DebugLogMenu()
+        public int GetDifficultyMode()
         {
-            DebugLogAllDifficulties();
+            return (int)_currentSettings.Level;
         }
-
-        [ContextMenu("Set to Beginner")]
-        private void SetToBeginner()
-        {
-            SetDifficulty(DifficultyLevel.Beginner);
-        }
-
-        [ContextMenu("Set to Professional")]
-        private void SetToProfessional()
-        {
-            SetDifficulty(DifficultyLevel.Professional);
-        }
-
-        [ContextMenu("Set to Extremal")]
-        private void SetToExtremal()
-        {
-            SetDifficulty(DifficultyLevel.Extremal);
-        }
-
-        [ContextMenu("Cycle Difficulty")]
-        private void CycleDifficulty()
-        {
-            SetDifficultyChange();
-        }
-
-        internal int GetDifficultyMode()
-        {
-            throw new NotImplementedException();
-        }
-#endif
 
         #endregion
     }

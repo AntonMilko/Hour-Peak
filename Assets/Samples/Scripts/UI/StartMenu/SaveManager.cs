@@ -14,12 +14,8 @@ public static class SaveManager
 {
     #region Configuration
 
-    /// <summary>
-    /// Maximum number of save slots available.
-    /// </summary>
-    private const int maxSaveSlots = 20;
-
     private static int slotIndex = -1;
+    private static TotalSaveData totalSaveData;
 
     /// <summary>
     /// Base directory for save files (relative to Application.persistentDataPath).
@@ -30,6 +26,11 @@ public static class SaveManager
     /// File extension for save files.
     /// </summary>
     private const string fileExtension = ".json";
+
+    /// <summary>
+    /// Имя файла для хранения данных сохранения.
+    /// </summary>
+    private const string totalSaveName = "rush_hour_progress.json";
 
     #endregion
 
@@ -48,6 +49,32 @@ public static class SaveManager
 
     #region Save Operations
 
+    public static TotalSaveData LoadSlots()
+    {
+        try
+        {
+            // Load total save data
+            string totalSavePath = Path.Combine(Application.persistentDataPath, saveDirectoryName, totalSaveName);
+            if (File.Exists(totalSavePath))
+            {
+                string json = File.ReadAllText(totalSavePath);
+                totalSaveData = JsonUtility.FromJson<TotalSaveData>(json);
+                return totalSaveData;
+            }
+            else
+            {
+                totalSaveData = new TotalSaveData();
+                return totalSaveData;
+            }
+        }
+        catch
+        {
+            Debug.LogError("Failed to load total save data.");
+            totalSaveData = new TotalSaveData();
+            return totalSaveData;
+        }
+    }
+
     /// <summary>
     /// Сохраняет данные игры в указанный слот.
     /// </summary>
@@ -61,7 +88,6 @@ public static class SaveManager
             SaveData saveData = new SaveData();
             
             // Update metadata
-            saveData.LastModified = DateTime.Now;
             saveData.DifficultyLevel = (int)SettingDifficulty.CurrentDifficulty;
 
             // Save passed level
@@ -74,12 +100,17 @@ public static class SaveManager
             // Write to file
             string filePath = GetSaveFilePath(slotIndex);
             File.WriteAllText(filePath, json);
-            Debug. Log(filePath);
+            DateTime[] dates = totalSaveData.GetDateTimes();
+            dates[slotIndex] = DateTime.Now;
+            totalSaveData.SetDateTimes(dates);
+            string totalJson = JsonUtility.ToJson(totalSaveData, true);
+            File.WriteAllText(Path.Combine(Application.persistentDataPath, saveDirectoryName, totalSaveName), totalJson);
 
             return true;
         }
-        catch (Exception)
+        catch (Exception e)
         {
+            Debug.LogError($"Error saving game: {slotIndex} {e.Message}");
             return false;
         }
     }
@@ -97,6 +128,7 @@ public static class SaveManager
     {
         try
         {
+            SaveManager.slotIndex = slotIndex;
             string filePath = GetSaveFilePath(slotIndex);
             
             if (!File.Exists(filePath))
@@ -108,6 +140,8 @@ public static class SaveManager
             // Read and deserialize
             string json = File.ReadAllText(filePath);
             var saveData = JsonUtility.FromJson<SaveData>(json);
+            Debug.Log("Есть ли баги в SaveData" + saveData.MorningStars[0]);
+            Debug.Log(filePath);
 
             if (saveData == null)
             {
@@ -148,31 +182,6 @@ public static class SaveManager
     private static string GetSaveFilePath(int slotIndex)
     {
         return Path.Combine(Application.persistentDataPath, saveDirectoryName, $"save_{slotIndex:00}{fileExtension}");
-    }
-
-    /// <summary>
-    /// Обновляет DateTimeText в UI для указанного слота при сохранении.
-    /// </summary>
-    private static void UpdateSlotDateTimeUI(int slotIndex)
-    {
-        try
-        {
-            // Ищем SaveSlotSystem на сцене
-            var saveSlotSystem = GameObject.FindFirstObjectByType<SaveSlotSystem>();
-            if (saveSlotSystem == null)
-            {
-                Debug.LogWarning("[SaveManager] SaveSlotSystem не найден — DateTimeText не обновлён.");
-                return;
-            }
-
-            // Форматируем дату и время: dd.MM.yyyy HH:mm:ss
-            string formatted = DateTime.Now.ToString("dd.MM.yyyy HH:mm:ss");
-            saveSlotSystem.UpdateDateTimeText(slotIndex, formatted);
-        }
-        catch (Exception e)
-        {
-            Debug.LogError($"[SaveManager] Ошибка обновления DateTimeText для слота {slotIndex}: {e.Message}");
-        }
     }
 
     #endregion
