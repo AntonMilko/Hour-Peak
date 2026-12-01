@@ -497,9 +497,7 @@
         "dependencies": [
           {
             "name": "Animation",
-            "scenes": [
-              "Assets/Scenes/StartMenu.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
@@ -651,8 +649,7 @@
               "Assets/Scenes/Level 9/Evening/Evening 9.1.unity",
               "Assets/Scenes/Level 9/Evening/Evening 9.2.unity",
               "Assets/Scenes/Level 9/Morning/Morning 9.1.unity",
-              "Assets/Scenes/Level 9/Morning/Morning 9.2.unity",
-              "Assets/Scenes/StartMenu.unity"
+              "Assets/Scenes/Level 9/Morning/Morning 9.2.unity"
             ],
             "dependencyType": 0,
             "icon": null
