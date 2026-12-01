@@ -16,7 +16,14 @@ namespace HourPeak.Samples.Runtime
 
         void Start()
         {
-            gameObject.SetActive(!timer.isTimeUp());
+            if (TimerDisplay.isFailed)
+            {
+                gameObject.SetActive(false);
+            }
+            else
+            {
+                gameObject.SetActive(true);
+            }
         }
 
         #endregion

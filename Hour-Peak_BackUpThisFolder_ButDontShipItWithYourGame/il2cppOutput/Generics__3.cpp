@@ -18432,7 +18432,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_9_Invoke_m5FA25CAE4C971A34023F31C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 108841
+// Method Definition Index: 108844
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceSubsystemBase_3__ctor_mF2DF20D512DB737F37F4FF49BD0F888535AD1180_gshared (AdaptivePerformanceSubsystemBase_3_tDC9FCFB9E7CB43875313F9CDB50DED6CF3B7A079* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

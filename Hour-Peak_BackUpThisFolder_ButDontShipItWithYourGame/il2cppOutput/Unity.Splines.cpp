@@ -4364,7 +4364,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void uint3__ctor_mEFEA14BBA36F531
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105124
+// Method Definition Index: 105127
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t306FA7E28172A8849BDD030F39DFBAE4C58E2701 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m0F94140251C44EA04FFE97210C2DDFCA97DF7FBD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4399,7 +4399,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t306FA7E28172A8849BDD030F39DFB
 		return L_6;
 	}
 }
-// Method Definition Index: 105125
+// Method Definition Index: 105128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m7032553F7C87E8CEB22FD52FA6E6EFA088DED391 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tA05381FB3AF48FD3B9A65F44E1B8F28D7B816620* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4494,7 +4494,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t306FA7E28172A8849BDD030F39DFBAE4C58E2701_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105131
+// Method Definition Index: 105134
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E BezierCurve_get_Tangent0_m0AC675EF7FE60B9DA66A939CB26CFC80E31E7273 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4515,7 +4515,7 @@ IL2CPP_EXTERN_C  float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E BezierCurve_ge
 	_returnValue = BezierCurve_get_Tangent0_m0AC675EF7FE60B9DA66A939CB26CFC80E31E7273(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105132
+// Method Definition Index: 105135
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierCurve_set_Tangent0_mC88BD6612477EA12A382030F2C2B41AA38E7C5D6 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4535,7 +4535,7 @@ IL2CPP_EXTERN_C  void BezierCurve_set_Tangent0_mC88BD6612477EA12A382030F2C2B41AA
 	_thisAdjusted = reinterpret_cast<BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988*>(__this + _offset);
 	BezierCurve_set_Tangent0_mC88BD6612477EA12A382030F2C2B41AA38E7C5D6(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 105133
+// Method Definition Index: 105136
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E BezierCurve_get_Tangent1_m45CCF4ECDEE19714AB253C395E9CFC76F8C2D7ED (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4556,7 +4556,7 @@ IL2CPP_EXTERN_C  float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E BezierCurve_ge
 	_returnValue = BezierCurve_get_Tangent1_m45CCF4ECDEE19714AB253C395E9CFC76F8C2D7ED(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105134
+// Method Definition Index: 105137
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierCurve_set_Tangent1_mE6A76E6CAA20ABAAA1B3A86F368CFB3EA6FB92D0 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4576,7 +4576,7 @@ IL2CPP_EXTERN_C  void BezierCurve_set_Tangent1_mE6A76E6CAA20ABAAA1B3A86F368CFB3E
 	_thisAdjusted = reinterpret_cast<BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988*>(__this + _offset);
 	BezierCurve_set_Tangent1_mE6A76E6CAA20ABAAA1B3A86F368CFB3EA6FB92D0(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 105135
+// Method Definition Index: 105138
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierCurve__ctor_m31C8C8535090D5C420497E5DE253C514F25668A7 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_p0, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_p1, const RuntimeMethod* method) 
 {
 	float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E V_0;
@@ -4607,7 +4607,7 @@ IL2CPP_EXTERN_C  void BezierCurve__ctor_m31C8C8535090D5C420497E5DE253C514F25668A
 	_thisAdjusted = reinterpret_cast<BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988*>(__this + _offset);
 	BezierCurve__ctor_m31C8C8535090D5C420497E5DE253C514F25668A7(_thisAdjusted, ___0_p0, ___1_p1, method);
 }
-// Method Definition Index: 105136
+// Method Definition Index: 105139
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierCurve__ctor_mB3421316ADDB3B6B79AF745105820D2DE69AF0A1 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_p0, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_p1, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___2_p2, const RuntimeMethod* method) 
 {
 	float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E V_0;
@@ -4651,7 +4651,7 @@ IL2CPP_EXTERN_C  void BezierCurve__ctor_mB3421316ADDB3B6B79AF745105820D2DE69AF0A
 	_thisAdjusted = reinterpret_cast<BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988*>(__this + _offset);
 	BezierCurve__ctor_mB3421316ADDB3B6B79AF745105820D2DE69AF0A1(_thisAdjusted, ___0_p0, ___1_p1, ___2_p2, method);
 }
-// Method Definition Index: 105137
+// Method Definition Index: 105140
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierCurve__ctor_m1C544723045F9DCE5B08353AB5055378C093AB15 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_p0, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_p1, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___2_p2, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___3_p3, const RuntimeMethod* method) 
 {
 	{
@@ -4678,7 +4678,7 @@ IL2CPP_EXTERN_C  void BezierCurve__ctor_m1C544723045F9DCE5B08353AB5055378C093AB1
 	_thisAdjusted = reinterpret_cast<BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988*>(__this + _offset);
 	BezierCurve__ctor_m1C544723045F9DCE5B08353AB5055378C093AB15(_thisAdjusted, ___0_p0, ___1_p1, ___2_p2, ___3_p3, method);
 }
-// Method Definition Index: 105138
+// Method Definition Index: 105141
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierCurve__ctor_m3CFBCD60FCE57921D800FB28E912A4D563C25E3A (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_a, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -4719,7 +4719,7 @@ IL2CPP_EXTERN_C  void BezierCurve__ctor_m3CFBCD60FCE57921D800FB28E912A4D563C25E3
 	_thisAdjusted = reinterpret_cast<BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988*>(__this + _offset);
 	BezierCurve__ctor_m3CFBCD60FCE57921D800FB28E912A4D563C25E3A(_thisAdjusted, ___0_a, ___1_b, method);
 }
-// Method Definition Index: 105139
+// Method Definition Index: 105142
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 BezierCurve_Transform_m2DE76D1D610D815CC17C91D3171A6A08B9443284 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 ___0_matrix, const RuntimeMethod* method) 
 {
 	{
@@ -4759,7 +4759,7 @@ IL2CPP_EXTERN_C  BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 BezierCur
 	_returnValue = BezierCurve_Transform_m2DE76D1D610D815CC17C91D3171A6A08B9443284(_thisAdjusted, ___0_matrix, method);
 	return _returnValue;
 }
-// Method Definition Index: 105140
+// Method Definition Index: 105143
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 BezierCurve_FromTangent_m46925AFCD36316C320AB768B4C19C1C71F814022 (float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_pointA, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_tangentOutA, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___2_pointB, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___3_tangentInB, const RuntimeMethod* method) 
 {
 	{
@@ -4780,7 +4780,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierCurve_t9D2CC33508284289953A8A3A881F91ED
 		return L_8;
 	}
 }
-// Method Definition Index: 105141
+// Method Definition Index: 105144
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 BezierCurve_GetInvertedCurve_m4575DB259B0DFFC9A7E12B42EB37D87D1D86B4E6 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4804,7 +4804,7 @@ IL2CPP_EXTERN_C  BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 BezierCur
 	_returnValue = BezierCurve_GetInvertedCurve_m4575DB259B0DFFC9A7E12B42EB37D87D1D86B4E6(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105142
+// Method Definition Index: 105145
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BezierCurve_Equals_mDA4EE12C81DC76D11465A44BFD53E8ADDBFB8282 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_other, const RuntimeMethod* method) 
 {
 	{
@@ -4864,7 +4864,7 @@ IL2CPP_EXTERN_C  bool BezierCurve_Equals_mDA4EE12C81DC76D11465A44BFD53E8ADDBFB82
 	_returnValue = BezierCurve_Equals_mDA4EE12C81DC76D11465A44BFD53E8ADDBFB8282(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 105143
+// Method Definition Index: 105146
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BezierCurve_Equals_mE91B7BFB60AF0923F1AC868E19A62B803341BADF (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4906,7 +4906,7 @@ IL2CPP_EXTERN_C  bool BezierCurve_Equals_mE91B7BFB60AF0923F1AC868E19A62B803341BA
 	_returnValue = BezierCurve_Equals_mE91B7BFB60AF0923F1AC868E19A62B803341BADF(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 105144
+// Method Definition Index: 105147
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BezierCurve_GetHashCode_mC5545401839CFBD84C98814A8F16A3C54851AE8B (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4939,7 +4939,7 @@ IL2CPP_EXTERN_C  int32_t BezierCurve_GetHashCode_mC5545401839CFBD84C98814A8F16A3
 	_returnValue = BezierCurve_GetHashCode_mC5545401839CFBD84C98814A8F16A3C54851AE8B(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105145
+// Method Definition Index: 105148
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BezierCurve_op_Equality_m29B859D3F434C8979E9BDB3C7FA5B5FD84BEA7EA (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_left, BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___1_right, const RuntimeMethod* method) 
 {
 	{
@@ -4950,7 +4950,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BezierCurve_op_Equality_m29B859D3F434C89
 		return L_1;
 	}
 }
-// Method Definition Index: 105146
+// Method Definition Index: 105149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BezierCurve_op_Inequality_m411110372A05106FAECBBE93EE6DF5F56E7011C7 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_left, BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___1_right, const RuntimeMethod* method) 
 {
 	{
@@ -4969,7 +4969,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BezierCurve_op_Inequality_m411110372A051
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105147
+// Method Definition Index: 105150
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierKnot__ctor_mCA9E68FFC4131E58A86B5F18E9A2C0E9E14735DC (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_position, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4998,7 +4998,7 @@ IL2CPP_EXTERN_C  void BezierKnot__ctor_mCA9E68FFC4131E58A86B5F18E9A2C0E9E14735DC
 	_thisAdjusted = reinterpret_cast<BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3*>(__this + _offset);
 	BezierKnot__ctor_mCA9E68FFC4131E58A86B5F18E9A2C0E9E14735DC(_thisAdjusted, ___0_position, method);
 }
-// Method Definition Index: 105148
+// Method Definition Index: 105151
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierKnot__ctor_mF0F7D7D61BF32E677AC59778FCE6B6D400C0F390 (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_position, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_tangentIn, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___2_tangentOut, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5025,7 +5025,7 @@ IL2CPP_EXTERN_C  void BezierKnot__ctor_mF0F7D7D61BF32E677AC59778FCE6B6D400C0F390
 	_thisAdjusted = reinterpret_cast<BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3*>(__this + _offset);
 	BezierKnot__ctor_mF0F7D7D61BF32E677AC59778FCE6B6D400C0F390(_thisAdjusted, ___0_position, ___1_tangentIn, ___2_tangentOut, method);
 }
-// Method Definition Index: 105149
+// Method Definition Index: 105152
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierKnot__ctor_m8ADF3DADA826DCC898ED2E3C372772CF49E550B6 (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_position, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_tangentIn, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___2_tangentOut, quaternion_tD6BCBECAF088B9EBAE2345EC8534C7A1A4C910D4 ___3_rotation, const RuntimeMethod* method) 
 {
 	{
@@ -5052,7 +5052,7 @@ IL2CPP_EXTERN_C  void BezierKnot__ctor_m8ADF3DADA826DCC898ED2E3C372772CF49E550B6
 	_thisAdjusted = reinterpret_cast<BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3*>(__this + _offset);
 	BezierKnot__ctor_m8ADF3DADA826DCC898ED2E3C372772CF49E550B6(_thisAdjusted, ___0_position, ___1_tangentIn, ___2_tangentOut, ___3_rotation, method);
 }
-// Method Definition Index: 105150
+// Method Definition Index: 105153
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 BezierKnot_Transform_mCEE833536057769D54966A96E95D94CAFCFE818D (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 ___0_matrix, const RuntimeMethod* method) 
 {
 	quaternion_tD6BCBECAF088B9EBAE2345EC8534C7A1A4C910D4 V_0;
@@ -5119,7 +5119,7 @@ IL2CPP_EXTERN_C  BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 BezierKnot
 	_returnValue = BezierKnot_Transform_mCEE833536057769D54966A96E95D94CAFCFE818D(_thisAdjusted, ___0_matrix, method);
 	return _returnValue;
 }
-// Method Definition Index: 105151
+// Method Definition Index: 105154
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 BezierKnot_op_Addition_m62A920338391344D85F6F4132A5D6F796B9FCC9B (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_knot, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_rhs, const RuntimeMethod* method) 
 {
 	{
@@ -5141,7 +5141,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EE
 		return L_10;
 	}
 }
-// Method Definition Index: 105152
+// Method Definition Index: 105155
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 BezierKnot_op_Subtraction_m12E32F885ABB913D34D59A3462A2B2303BCE37F3 (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_knot, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_rhs, const RuntimeMethod* method) 
 {
 	{
@@ -5163,7 +5163,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EE
 		return L_10;
 	}
 }
-// Method Definition Index: 105153
+// Method Definition Index: 105156
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 BezierKnot_BakeTangentDirectionToRotation_m8F7764F0651E04A0673EED8ADE98A0642A9DD3A1 (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, bool ___0_mirrored, int32_t ___1_main, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -5420,7 +5420,7 @@ IL2CPP_EXTERN_C  BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 BezierKnot
 	_returnValue = BezierKnot_BakeTangentDirectionToRotation_m8F7764F0651E04A0673EED8ADE98A0642A9DD3A1(_thisAdjusted, ___0_mirrored, ___1_main, method);
 	return _returnValue;
 }
-// Method Definition Index: 105154
+// Method Definition Index: 105157
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierKnot_OnBeforeSerialize_mF1E04FF2DEC07549A50007B8A3C6B584567699B0 (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5435,7 +5435,7 @@ IL2CPP_EXTERN_C  void BezierKnot_OnBeforeSerialize_mF1E04FF2DEC07549A50007B8A3C6
 	_thisAdjusted = reinterpret_cast<BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3*>(__this + _offset);
 	BezierKnot_OnBeforeSerialize_mF1E04FF2DEC07549A50007B8A3C6B584567699B0(_thisAdjusted, method);
 }
-// Method Definition Index: 105155
+// Method Definition Index: 105158
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierKnot_OnAfterDeserialize_mC3747A23181CFA89C94AD5D49472DA75DEC9B5E3 (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5473,7 +5473,7 @@ IL2CPP_EXTERN_C  void BezierKnot_OnAfterDeserialize_mC3747A23181CFA89C94AD5D4947
 	_thisAdjusted = reinterpret_cast<BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3*>(__this + _offset);
 	BezierKnot_OnAfterDeserialize_mC3747A23181CFA89C94AD5D49472DA75DEC9B5E3(_thisAdjusted, method);
 }
-// Method Definition Index: 105156
+// Method Definition Index: 105159
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BezierKnot_ToString_mA5C1A411AAB07C4FD27828196DCFFBBBAA607A7F (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5530,7 +5530,7 @@ IL2CPP_EXTERN_C  String_t* BezierKnot_ToString_mA5C1A411AAB07C4FD27828196DCFFBBB
 	_returnValue = BezierKnot_ToString_mA5C1A411AAB07C4FD27828196DCFFBBBAA607A7F(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105157
+// Method Definition Index: 105160
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BezierKnot_Equals_m321FC0E108FC61ADAE24D865A9951DF09AF62C0B (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_other, const RuntimeMethod* method) 
 {
 	{
@@ -5593,7 +5593,7 @@ IL2CPP_EXTERN_C  bool BezierKnot_Equals_m321FC0E108FC61ADAE24D865A9951DF09AF62C0
 	_returnValue = BezierKnot_Equals_m321FC0E108FC61ADAE24D865A9951DF09AF62C0B(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 105158
+// Method Definition Index: 105161
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BezierKnot_Equals_m494E1B07278E6038D738588C8889EDED427652B3 (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5635,7 +5635,7 @@ IL2CPP_EXTERN_C  bool BezierKnot_Equals_m494E1B07278E6038D738588C8889EDED427652B
 	_returnValue = BezierKnot_Equals_m494E1B07278E6038D738588C8889EDED427652B3(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 105159
+// Method Definition Index: 105162
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BezierKnot_GetHashCode_m4FF60F61DD0FD8B1503DC0A2A07C1173937575F8 (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5690,7 +5690,7 @@ IL2CPP_EXTERN_C  int32_t BezierKnot_GetHashCode_m4FF60F61DD0FD8B1503DC0A2A07C117
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105160
+// Method Definition Index: 105163
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E CurveUtility_EvaluatePosition_mA0BE42D108515C581DDE156FE1C0D7E275675FAD (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, float ___1_t, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -5749,7 +5749,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_29;
 	}
 }
-// Method Definition Index: 105161
+// Method Definition Index: 105164
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E CurveUtility_EvaluateTangent_m6EA4B13C7792E18A79CFF52E589861A6CCB678AC (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, float ___1_t, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -5801,7 +5801,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_25;
 	}
 }
-// Method Definition Index: 105162
+// Method Definition Index: 105165
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E CurveUtility_EvaluateAcceleration_m31A0A519960972A4DDFCF4284453BF1F6AAB76E0 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, float ___1_t, const RuntimeMethod* method) 
 {
 	{
@@ -5845,7 +5845,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_20;
 	}
 }
-// Method Definition Index: 105163
+// Method Definition Index: 105166
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CurveUtility_EvaluateCurvature_m2AF87E5F5D983481A463207964DB336B2F1770FB (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, float ___1_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5913,7 +5913,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CurveUtility_EvaluateCurvature_m2AF87E5
 		return ((float)(L_19/((float)il2cpp_codegen_multiply(L_20, L_22))));
 	}
 }
-// Method Definition Index: 105164
+// Method Definition Index: 105167
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E CurveUtility_DeCasteljau_m139D61886EB524615885EB531B7DDA11A44726CC (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, float ___1_t, const RuntimeMethod* method) 
 {
 	float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E V_0;
@@ -5983,7 +5983,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_28;
 	}
 }
-// Method Definition Index: 105165
+// Method Definition Index: 105168
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurveUtility_Split_mB4D9BAFE690D29A0A9EE5BF2EDB0FA544D2A86B7 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, float ___1_t, BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* ___2_left, BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988* ___3_right, const RuntimeMethod* method) 
 {
 	float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E V_0;
@@ -6078,7 +6078,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurveUtility_Split_mB4D9BAFE690D29A0A9EE
 		return;
 	}
 }
-// Method Definition Index: 105166
+// Method Definition Index: 105169
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CurveUtility_CalculateLength_mEC9F2C9CEB2ECA290B7CD807F4FA216F037D47E1 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, int32_t ___1_resolution, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6151,7 +6151,7 @@ IL_003d:
 		return L_15;
 	}
 }
-// Method Definition Index: 105167
+// Method Definition Index: 105170
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurveUtility_CalculateCurveLengths_m94A91434788712D0C704758B1837C30765FA892E (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, DistanceToInterpolationU5BU5D_tC429AD4AFACBC1980B8EE06AAF3C1ED4F179E2B0* ___1_lookupTable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6180,7 +6180,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurveUtility_CalculateCurveLengths_m94A9
 		return;
 	}
 }
-// Method Definition Index: 105168
+// Method Definition Index: 105171
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurveUtility_CalculateCurveLengths_m4E24DCFC7F33EDB0E9DBE9313FE5DB337CE73887 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, NativeArray_1_t92D6D8E4CD8D7A714336724F6315DC2863B9BA86 ___1_lookupTable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6278,7 +6278,7 @@ IL_009b:
 		return;
 	}
 }
-// Method Definition Index: 105169
+// Method Definition Index: 105172
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CurveUtility_Approximately_m1CF08A4A8026824CDF807E0CD2F7A8C110DABC74 (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -6300,7 +6300,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CurveUtility_Approximately_m1CF08A4A8026
 		return (bool)((((float)L_2) < ((float)L_8))? 1 : 0);
 	}
 }
-// Method Definition Index: 105170
+// Method Definition Index: 105173
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CurveUtility_ApproximateLength_m0F39556B51EED928F26D66CE32154BB42106F385 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6345,7 +6345,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CurveUtility_ApproximateLength_m0F39556
 		return ((float)(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(L_11, L_17)), L_23)), L_24))/(2.0f)));
 	}
 }
-// Method Definition Index: 105171
+// Method Definition Index: 105174
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurveUtility_EvaluateUpVectors_m9C8183C7E3E60B06AF561AAE7956CA0952A6A96A (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_startUp, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___2_endUp, NativeArray_1_tEDE9DAD2CAE5954286BC0EF394A57ED0AC69FEE6 ___3_upVectors, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6409,7 +6409,7 @@ IL_0049:
 		return;
 	}
 }
-// Method Definition Index: 105172
+// Method Definition Index: 105175
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E CurveUtility_EvaluateUpVector_m753E63BA7C6C982AAE1CFC9D3C239BA485EEBBB6 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, float ___1_t, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___2_startUp, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___3_endUp, bool ___4_fixEndUpMismatch, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6921,7 +6921,7 @@ IL_030b:
 		return L_166;
 	}
 }
-// Method Definition Index: 105173
+// Method Definition Index: 105176
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FrenetFrame_tC69922F24F5C96A730B6DF1CE6411D136F08CB9C CurveUtility_GetNextRotationMinimizingFrame_m2D6DF717BDFE412914159E4F72DA9CA954A2440B (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, FrenetFrame_tC69922F24F5C96A730B6DF1CE6411D136F08CB9C ___1_previousRMFrame, float ___2_nextRMFrameT, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7055,7 +7055,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FrenetFrame_tC69922F24F5C96A730B6DF1CE6411D13
 		return L_62;
 	}
 }
-// Method Definition Index: 105174
+// Method Definition Index: 105177
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CurveUtility_GetDistanceToInterpolation_mD0EC413EE1FF0D9045C30FF371E0C8961B25F989 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, float ___1_distance, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7079,7 +7079,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CurveUtility_GetDistanceToInterpolation
 		return L_4;
 	}
 }
-// Method Definition Index: 105176
+// Method Definition Index: 105179
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E CurveUtility_GetNearestPoint_mB009C515AC2A3CF201E7839E106A7E2DE76450C9 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 ___1_ray, int32_t ___2_resolution, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7104,7 +7104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_4;
 	}
 }
-// Method Definition Index: 105177
+// Method Definition Index: 105180
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CurveUtility_GetNearestPoint_m35E928F3F49F538340800DDCADC990BA0C94A984 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 ___1_ray, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___2_position, float* ___3_interpolation, int32_t ___4_resolution, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7262,7 +7262,7 @@ IL_00be:
 		return L_45;
 	}
 }
-// Method Definition Index: 105178
+// Method Definition Index: 105181
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurveUtility__cctor_m6703E027E640B625F3C18A9AA86590BB4A4960C4 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7296,7 +7296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurveUtility__cctor_m6703E027E640B625F3C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105191
+// Method Definition Index: 105194
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* EmbeddedSplineData_get_Container_m81FD142AD3BE3D310E53B8E0A6691DAD0C207739 (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7305,7 +7305,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3AD
 		return L_0;
 	}
 }
-// Method Definition Index: 105192
+// Method Definition Index: 105195
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineData_set_Container_mE297DE60932B572D294169824C9B0DAD1087A7FC (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -7316,7 +7316,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineData_set_Container_mE297DE
 		return;
 	}
 }
-// Method Definition Index: 105193
+// Method Definition Index: 105196
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EmbeddedSplineData_get_SplineIndex_mEC93C20A93D8B9F48DC90A56B040D92CDE6E6BBB (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7325,7 +7325,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EmbeddedSplineData_get_SplineIndex_mE
 		return L_0;
 	}
 }
-// Method Definition Index: 105194
+// Method Definition Index: 105197
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineData_set_SplineIndex_m3A98C6CBA31F9240603F7916EFF0D85DDDB424E9 (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -7335,7 +7335,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineData_set_SplineIndex_m3A98
 		return;
 	}
 }
-// Method Definition Index: 105195
+// Method Definition Index: 105198
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EmbeddedSplineData_get_Type_m8B9E09A95D00AF088CA768CAE696CA1E4EB2FB1F (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7344,7 +7344,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EmbeddedSplineData_get_Type_m8B9E09A9
 		return L_0;
 	}
 }
-// Method Definition Index: 105196
+// Method Definition Index: 105199
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineData_set_Type_mBA3AFB581BB8B15B6CE1794791A205D800DBCE4F (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -7354,7 +7354,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineData_set_Type_mBA3AFB581BB
 		return;
 	}
 }
-// Method Definition Index: 105197
+// Method Definition Index: 105200
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* EmbeddedSplineData_get_Key_m4BBE91D8588DFFFADB8A02A0174ED0D7DDDD7FB3 (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7363,7 +7363,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* EmbeddedSplineData_get_Key_m4BBE91D
 		return L_0;
 	}
 }
-// Method Definition Index: 105198
+// Method Definition Index: 105201
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineData_set_Key_mC18EE9872F588F70593261AC5D724735066E24F3 (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -7374,7 +7374,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineData_set_Key_mC18EE9872F58
 		return;
 	}
 }
-// Method Definition Index: 105199
+// Method Definition Index: 105202
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineData__ctor_m1BB92D47A71EE96B13D0664F58B54C3B6206AC75 (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7384,7 +7384,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineData__ctor_m1BB92D47A71EE9
 		return;
 	}
 }
-// Method Definition Index: 105200
+// Method Definition Index: 105203
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineData__ctor_mA9C8A8BE1304FC8A3AD582067C221050B63F890D (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, String_t* ___0_key, int32_t ___1_type, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* ___2_container, int32_t ___3_splineIndex, const RuntimeMethod* method) 
 {
 	{
@@ -7412,7 +7412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineData__ctor_mA9C8A8BE1304FC
 		return;
 	}
 }
-// Method Definition Index: 105201
+// Method Definition Index: 105204
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EmbeddedSplineData_TryGetSpline_mDF0A324EA2D724234CA922BEBA8EDD88FE70899E (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** ___0_spline, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7495,7 +7495,7 @@ IL_004c:
 		return (bool)((!(((RuntimeObject*)(Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*)L_14) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 	}
 }
-// Method Definition Index: 105202
+// Method Definition Index: 105205
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EmbeddedSplineData_TryGetFloatData_mBCDC812331485B501F5A98EDF290B3C22304C401 (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, SplineData_1_t76C1101E75006280CD34A238E2294898514C06A6** ___0_data, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7552,7 +7552,7 @@ IL_002e:
 		return L_14;
 	}
 }
-// Method Definition Index: 105203
+// Method Definition Index: 105206
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EmbeddedSplineData_TryGetFloat4Data_mDBA77BFDFF3A78784A717541D33EA5DEE711F628 (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, SplineData_1_t5E765EAB32A437A18736ABFCD420E397DC3E49DD** ___0_data, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7609,7 +7609,7 @@ IL_002e:
 		return L_14;
 	}
 }
-// Method Definition Index: 105204
+// Method Definition Index: 105207
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EmbeddedSplineData_TryGetIntData_mC809807823089F318F956AC33C85946D923F7DA3 (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, SplineData_1_tF29E811708B706899A292A38A9FFA70C7F10141C** ___0_data, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7666,7 +7666,7 @@ IL_002d:
 		return L_14;
 	}
 }
-// Method Definition Index: 105205
+// Method Definition Index: 105208
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EmbeddedSplineData_TryGetObjectData_m9C5B427F7AE8036C9D7BD103CC92A467F581DD1A (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, SplineData_1_t486790FF0B66D3777641FF3C0EC624CFFF4EA0F0** ___0_data, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7723,7 +7723,7 @@ IL_002e:
 		return L_14;
 	}
 }
-// Method Definition Index: 105206
+// Method Definition Index: 105209
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineData_1_t76C1101E75006280CD34A238E2294898514C06A6* EmbeddedSplineData_GetOrCreateFloatData_mED776780CBA6B964348EA0364AF751BA8E1D1188 (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7779,7 +7779,7 @@ IL_002e:
 		return L_13;
 	}
 }
-// Method Definition Index: 105207
+// Method Definition Index: 105210
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineData_1_t5E765EAB32A437A18736ABFCD420E397DC3E49DD* EmbeddedSplineData_GetOrCreateFloat4Data_m0857872BE3F7FEBC75DE48B4A85EDE076378DD83 (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7835,7 +7835,7 @@ IL_002e:
 		return L_13;
 	}
 }
-// Method Definition Index: 105208
+// Method Definition Index: 105211
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineData_1_tF29E811708B706899A292A38A9FFA70C7F10141C* EmbeddedSplineData_GetOrCreateIntData_m1F6D91992DF9721EA2111244607D241D154CB1CB (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7891,7 +7891,7 @@ IL_002d:
 		return L_13;
 	}
 }
-// Method Definition Index: 105209
+// Method Definition Index: 105212
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineData_1_t486790FF0B66D3777641FF3C0EC624CFFF4EA0F0* EmbeddedSplineData_GetOrCreateObjectData_mE83DA3C85BF78C90F8D13BD314120E054582DA84 (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7963,7 +7963,7 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105210
+// Method Definition Index: 105213
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IExtrudeShape_Setup_mD7C6F956903395C2CFA6AE52D9EE5C6799D537BA (RuntimeObject* __this, RuntimeObject* ___0_path, int32_t ___1_segmentCount, const RuntimeMethod* method) 
 {
 	{
@@ -7971,7 +7971,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IExtrudeShape_Setup_mD7C6F956903395C2CFA
 		return;
 	}
 }
-// Method Definition Index: 105211
+// Method Definition Index: 105214
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IExtrudeShape_SetSegment_m9701D55F8B24F91D7DACDE0396680D5BBD8EB0D8 (RuntimeObject* __this, int32_t ___0_index, float ___1_t, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___2_position, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___3_tangent, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___4_up, const RuntimeMethod* method) 
 {
 	{
@@ -7987,7 +7987,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IExtrudeShape_SetSegment_m9701D55F8B24F9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105214
+// Method Definition Index: 105217
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DistanceToInterpolation__cctor_mE1749BCB48E4163A024B55E3292E27A4BEEEC8A7 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8016,7 +8016,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DistanceToInterpolation__cctor_mE1749BCB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105226
+// Method Definition Index: 105229
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_LerpFloat_m71AD087880E1946E842DA1A7848712BD968AB60A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8032,7 +8032,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_LerpFl
 		return L_0;
 	}
 }
-// Method Definition Index: 105227
+// Method Definition Index: 105230
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_LerpFloat2_m4F6BE1C11129C5C4FDCD821EAF51FA976395B21C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8048,7 +8048,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_LerpFl
 		return L_0;
 	}
 }
-// Method Definition Index: 105228
+// Method Definition Index: 105231
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_LerpFloat3_m73822219F8A93F0386227FAB2E2A9C4DA0389ABC (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8064,7 +8064,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_LerpFl
 		return L_0;
 	}
 }
-// Method Definition Index: 105229
+// Method Definition Index: 105232
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_LerpFloat4_m6A461A3C4A0FEAD22E68FF26D761EE7E1498CCF5 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8080,7 +8080,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_LerpFl
 		return L_0;
 	}
 }
-// Method Definition Index: 105230
+// Method Definition Index: 105233
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_SlerpFloat2_m995E24D3DD755C04D5E82B29B350078B5659A0EE (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8096,7 +8096,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_SlerpF
 		return L_0;
 	}
 }
-// Method Definition Index: 105231
+// Method Definition Index: 105234
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_SlerpFloat3_m6E9BED01D732771E07B6DD2DCF4F8FC089856940 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8112,7 +8112,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_SlerpF
 		return L_0;
 	}
 }
-// Method Definition Index: 105232
+// Method Definition Index: 105235
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_LerpQuaternion_m6317FAF0A1399476C6281FEB0A1B196CF1607472 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8128,7 +8128,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_LerpQu
 		return L_0;
 	}
 }
-// Method Definition Index: 105233
+// Method Definition Index: 105236
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_LerpColor_m001C4B60DB39A49A216D9EC26BA871DA866D1230 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8144,7 +8144,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_LerpCo
 		return L_0;
 	}
 }
-// Method Definition Index: 105234
+// Method Definition Index: 105237
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_SmoothStepFloat_mC5184C13DD830C4466965360E513D4936F95496C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8160,7 +8160,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_Smooth
 		return L_0;
 	}
 }
-// Method Definition Index: 105235
+// Method Definition Index: 105238
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_SmoothStepFloat2_m1B7A6DD5E999164CBA14E43DDE31B76B1FC3D5FE (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8176,7 +8176,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_Smooth
 		return L_0;
 	}
 }
-// Method Definition Index: 105236
+// Method Definition Index: 105239
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_SmoothStepFloat3_mD29904B6E5CAFE7F886A8DE607E9E92EAEFCD086 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8192,7 +8192,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_Smooth
 		return L_0;
 	}
 }
-// Method Definition Index: 105237
+// Method Definition Index: 105240
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_SmoothStepFloat4_m32D7F5D2436BB67E714BD16CDBD55E58C82D56FE (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8208,7 +8208,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_Smooth
 		return L_0;
 	}
 }
-// Method Definition Index: 105238
+// Method Definition Index: 105241
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_SlerpQuaternion_m975003C7245BF5ABDFDC19FAFAFD6E7A6D1FC509 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8224,7 +8224,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InterpolatorUtility_get_SlerpQ
 		return L_0;
 	}
 }
-// Method Definition Index: 105239
+// Method Definition Index: 105242
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InterpolatorUtility__cctor_m1E30E1864C590E2CA99A27B0B931387FE76744E9 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8375,7 +8375,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InterpolatorUtility__cctor_m1E30E1864C59
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105240
+// Method Definition Index: 105243
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KnotLinkCollection_get_Count_mFCC73C8E32796817FB7F3CAFD1F4999F8C3A7146 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8385,7 +8385,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KnotLinkCollection_get_Count_mFCC73C8
 		return ((int32_t)(((RuntimeArray*)L_0)->max_length));
 	}
 }
-// Method Definition Index: 105241
+// Method Definition Index: 105244
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KnotLink_t1BE7A203BCCA7A4CB9D5F631320F62F116C75F56* KnotLinkCollection_GetKnotLinksInternal_m3AC381467EB3CA8BC1EB24697EA5E94F8CF33A6D (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8454,7 +8454,7 @@ IL_0024:
 		return (KnotLink_t1BE7A203BCCA7A4CB9D5F631320F62F116C75F56*)NULL;
 	}
 }
-// Method Definition Index: 105242
+// Method Definition Index: 105245
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KnotLinkCollection_TryGetKnotLinks_m3BB720E3EF49A6BF83E61B6058AF558D19929353 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_knotIndex, RuntimeObject** ___1_linkedKnots, const RuntimeMethod* method) 
 {
 	{
@@ -8471,7 +8471,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KnotLinkCollection_TryGetKnotLinks_m3BB7
 		return (bool)((!(((RuntimeObject*)(RuntimeObject*)L_4) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 	}
 }
-// Method Definition Index: 105243
+// Method Definition Index: 105246
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* KnotLinkCollection_GetKnotLinks_m99CC07F0F56E5B06AA43E1D2F277B4295E32AC63 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_knotIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8518,7 +8518,7 @@ IL_000d:
 		return L_8;
 	}
 }
-// Method Definition Index: 105244
+// Method Definition Index: 105247
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_Clear_mE0A4951F43B88E31ACC141CB66085605F83D50B6 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8536,7 +8536,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_Clear_mE0A4951F43B88E
 		return;
 	}
 }
-// Method Definition Index: 105245
+// Method Definition Index: 105248
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_Link_m0778DC1C651ADF32E6E087A9CE23C5AC416E4230 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_knotA, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_knotB, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8749,7 +8749,7 @@ IL_00bd:
 		return;
 	}
 }
-// Method Definition Index: 105246
+// Method Definition Index: 105249
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_Unlink_m23B63CA7E429CC871BD113BCE2BEEF307EEB67B3 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_knot, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8818,7 +8818,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 105247
+// Method Definition Index: 105250
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_SplineRemoved_m3B4F7C1B9D8EB055EC222D03A2993C8A103AC038 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, int32_t ___0_splineIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9039,7 +9039,7 @@ IL_00e2:
 		return;
 	}
 }
-// Method Definition Index: 105248
+// Method Definition Index: 105251
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_SplineIndexChanged_m6F06C8D728C40FFAABCDDB121399AFE88F82006F (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, int32_t ___0_previousIndex, int32_t ___1_newIndex, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -9221,7 +9221,7 @@ IL_00ca:
 		return;
 	}
 }
-// Method Definition Index: 105249
+// Method Definition Index: 105252
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_KnotIndexChanged_m6BE0F01AF74231890A0886C1667A1FF20F5296FA (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, int32_t ___0_splineIndex, int32_t ___1_previousKnotIndex, int32_t ___2_newKnotIndex, const RuntimeMethod* method) 
 {
 	{
@@ -9240,7 +9240,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_KnotIndexChanged_m6BE
 		return;
 	}
 }
-// Method Definition Index: 105250
+// Method Definition Index: 105253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_KnotIndexChanged_m96023D6391F87F12719DDB2B54291BB74C44314A (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_previousIndex, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_newIndex, const RuntimeMethod* method) 
 {
 	{
@@ -9288,7 +9288,7 @@ IL_0028:
 		return;
 	}
 }
-// Method Definition Index: 105251
+// Method Definition Index: 105254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_KnotRemoved_m60E3070D00A314EFEA09ED68C98211BE8F027030 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, int32_t ___0_splineIndex, int32_t ___1_knotIndex, const RuntimeMethod* method) 
 {
 	{
@@ -9302,7 +9302,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_KnotRemoved_m60E3070D
 		return;
 	}
 }
-// Method Definition Index: 105252
+// Method Definition Index: 105255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_KnotRemoved_mE46CE98F497A0EB4915678B0B9AFA5CC8F8F39E8 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -9316,7 +9316,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_KnotRemoved_mE46CE98F
 		return;
 	}
 }
-// Method Definition Index: 105253
+// Method Definition Index: 105256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_KnotInserted_m047AAF13BF91AA20314B43A26B5457572D2E8933 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, int32_t ___0_splineIndex, int32_t ___1_knotIndex, const RuntimeMethod* method) 
 {
 	{
@@ -9330,7 +9330,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_KnotInserted_m047AAF1
 		return;
 	}
 }
-// Method Definition Index: 105254
+// Method Definition Index: 105257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_KnotInserted_m63428A481F65181BECA383C42E536CF750C15661 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -9340,7 +9340,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_KnotInserted_m63428A4
 		return;
 	}
 }
-// Method Definition Index: 105255
+// Method Definition Index: 105258
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_ShiftKnotIndices_m1F4AD9CF0DCAE1068BD51DE02AEA15B7EA095FCD (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_index, int32_t ___1_offset, const RuntimeMethod* method) 
 {
 	KnotLinkU5BU5D_tEF473CF39A21D285DFF1E6390173BB58C82E9C0A* V_0 = NULL;
@@ -9462,7 +9462,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 105256
+// Method Definition Index: 105259
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection__ctor_mBCDE4AB160EED9AE40E279CD1869F1E3FAE54BBF (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9488,7 +9488,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection__ctor_mBCDE4AB160EED9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105257
+// Method Definition Index: 105260
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* KnotLink_GetEnumerator_m3FB111C3ACBCFBCB37FBD7C700E896DD92F56D02 (KnotLink_t1BE7A203BCCA7A4CB9D5F631320F62F116C75F56* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9506,7 +9506,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* KnotLink_GetEnumerator_m3FB111
 		return L_1;
 	}
 }
-// Method Definition Index: 105258
+// Method Definition Index: 105261
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* KnotLink_System_Collections_IEnumerable_GetEnumerator_m0C1FD9F48929B8259E1D11641CB014F18D012998 (KnotLink_t1BE7A203BCCA7A4CB9D5F631320F62F116C75F56* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9518,7 +9518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* KnotLink_System_Collections_IE
 		return L_1;
 	}
 }
-// Method Definition Index: 105259
+// Method Definition Index: 105262
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KnotLink_get_Count_m94E152D680EAEEE40DEE4BCBED4DDF031864038E (KnotLink_t1BE7A203BCCA7A4CB9D5F631320F62F116C75F56* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9528,7 +9528,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KnotLink_get_Count_m94E152D680EAEEE40
 		return ((int32_t)(((RuntimeArray*)L_0)->max_length));
 	}
 }
-// Method Definition Index: 105260
+// Method Definition Index: 105263
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F KnotLink_get_Item_m504A5E99886B4AA3580B464276B605E4113105E8 (KnotLink_t1BE7A203BCCA7A4CB9D5F631320F62F116C75F56* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -9541,7 +9541,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineKnotIndex_t534896C5AC577CB9B0E1D694808A
 		return L_3;
 	}
 }
-// Method Definition Index: 105261
+// Method Definition Index: 105264
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLink__ctor_m9FDE95DF8BBC716FF3A08ACDFF222ED48AD280F4 (KnotLink_t1BE7A203BCCA7A4CB9D5F631320F62F116C75F56* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9558,7 +9558,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLink__ctor_m9FDE95DF8BBC716FF3A08ACD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105262
+// Method Definition Index: 105265
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E MathUtility_MultiplyVector_mB012E3D8F70BC99BCD0FA59086C13D73E94C8EA9 (float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 ___0_matrix, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_vector, const RuntimeMethod* method) 
 {
 	float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E V_0;
@@ -9620,7 +9620,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_45;
 	}
 }
-// Method Definition Index: 105263
+// Method Definition Index: 105266
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MathUtility_All_m509B69F5A620AD0D0EA1C5774AE992979E423E3C (float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 ___0_matrixA, float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 ___1_matrixB, const RuntimeMethod* method) 
 {
 	bool4x4_t4D8C1B679F35EA8DA2C8F8E4D536596582BAD936 V_0;
@@ -9760,7 +9760,7 @@ IL2CPP_EXTERN_C void NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_mars
 IL2CPP_EXTERN_C void NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_com_cleanup(NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 105264
+// Method Definition Index: 105267
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t6D04049B466F6CBF136507BF642A2157F1526E92 NativeSpline_get_Knots_m08DB57624B48AEBF9CD07C8A096DE2F53EABEB62 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9778,7 +9778,7 @@ IL2CPP_EXTERN_C  NativeArray_1_t6D04049B466F6CBF136507BF642A2157F1526E92 NativeS
 	_returnValue = NativeSpline_get_Knots_m08DB57624B48AEBF9CD07C8A096DE2F53EABEB62_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105265
+// Method Definition Index: 105268
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t876D97A683FF20D578BCC2249207682765E4A6B1 NativeSpline_get_Curves_m0FD86A89A186638E575BAA41CE9D7E358D1A4B39 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9796,7 +9796,7 @@ IL2CPP_EXTERN_C  NativeArray_1_t876D97A683FF20D578BCC2249207682765E4A6B1 NativeS
 	_returnValue = NativeSpline_get_Curves_m0FD86A89A186638E575BAA41CE9D7E358D1A4B39_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105266
+// Method Definition Index: 105269
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeSpline_get_Closed_m8CBE4D0A5A2EA8A70EE42FA88FD5AC4A4CAFA241 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9814,7 +9814,7 @@ IL2CPP_EXTERN_C  bool NativeSpline_get_Closed_m8CBE4D0A5A2EA8A70EE42FA88FD5AC4A4
 	_returnValue = NativeSpline_get_Closed_m8CBE4D0A5A2EA8A70EE42FA88FD5AC4A4CAFA241_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105267
+// Method Definition Index: 105270
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeSpline_get_Count_m25E371A5A76FACA52EC4B0D4945C3E06817F3814 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9834,7 +9834,7 @@ IL2CPP_EXTERN_C  int32_t NativeSpline_get_Count_m25E371A5A76FACA52EC4B0D4945C3E0
 	_returnValue = NativeSpline_get_Count_m25E371A5A76FACA52EC4B0D4945C3E06817F3814(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105268
+// Method Definition Index: 105271
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NativeSpline_GetLength_m2D57F97F17FD46AC6BCE6080B823D65D5C4462DE (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9852,7 +9852,7 @@ IL2CPP_EXTERN_C  float NativeSpline_GetLength_m2D57F97F17FD46AC6BCE6080B823D65D5
 	_returnValue = NativeSpline_GetLength_m2D57F97F17FD46AC6BCE6080B823D65D5C4462DE_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105269
+// Method Definition Index: 105272
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 NativeSpline_get_Item_mB1C95195B66AE2752AE9198669A4FB1DB5D5AC1C (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -9873,7 +9873,7 @@ IL2CPP_EXTERN_C  BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 NativeSpli
 	_returnValue = NativeSpline_get_Item_mB1C95195B66AE2752AE9198669A4FB1DB5D5AC1C(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 105270
+// Method Definition Index: 105273
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeSpline_GetEnumerator_mDE3AE45B6DA5B17805F9B494983CA97445EC1373 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9902,7 +9902,7 @@ IL2CPP_EXTERN_C  RuntimeObject* NativeSpline_GetEnumerator_mDE3AE45B6DA5B17805F9
 	_returnValue = NativeSpline_GetEnumerator_mDE3AE45B6DA5B17805F9B494983CA97445EC1373(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105271
+// Method Definition Index: 105274
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeSpline_System_Collections_IEnumerable_GetEnumerator_m9CE978E7E8E64428D4A4C5FFAE74F71703414686 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9921,7 +9921,7 @@ IL2CPP_EXTERN_C  RuntimeObject* NativeSpline_System_Collections_IEnumerable_GetE
 	_returnValue = NativeSpline_System_Collections_IEnumerable_GetEnumerator_m9CE978E7E8E64428D4A4C5FFAE74F71703414686(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105272
+// Method Definition Index: 105275
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeSpline__ctor_mD95C3E4FF6129F89F421922A1FFBDC78041CE32D (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, RuntimeObject* ___0_spline, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9947,7 +9947,7 @@ IL2CPP_EXTERN_C  void NativeSpline__ctor_mD95C3E4FF6129F89F421922A1FFBDC78041CE3
 	_thisAdjusted = reinterpret_cast<NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9*>(__this + _offset);
 	NativeSpline__ctor_mD95C3E4FF6129F89F421922A1FFBDC78041CE32D(_thisAdjusted, ___0_spline, ___1_allocator, method);
 }
-// Method Definition Index: 105273
+// Method Definition Index: 105276
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeSpline__ctor_mB6FBC65B9FED774A8F62A28C5DDF7CDBCB4D655B (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, RuntimeObject* ___0_spline, bool ___1_cacheUpVectors, int32_t ___2_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9974,7 +9974,7 @@ IL2CPP_EXTERN_C  void NativeSpline__ctor_mB6FBC65B9FED774A8F62A28C5DDF7CDBCB4D65
 	_thisAdjusted = reinterpret_cast<NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9*>(__this + _offset);
 	NativeSpline__ctor_mB6FBC65B9FED774A8F62A28C5DDF7CDBCB4D655B(_thisAdjusted, ___0_spline, ___1_cacheUpVectors, ___2_allocator, method);
 }
-// Method Definition Index: 105274
+// Method Definition Index: 105277
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeSpline__ctor_mE5C316FFE4FEECD7E5F6E7EEAE3FC185DBA41645 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, RuntimeObject* ___0_spline, float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 ___1_transform, int32_t ___2_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10050,7 +10050,7 @@ IL2CPP_EXTERN_C  void NativeSpline__ctor_mE5C316FFE4FEECD7E5F6E7EEAE3FC185DBA416
 	_thisAdjusted = reinterpret_cast<NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9*>(__this + _offset);
 	NativeSpline__ctor_mE5C316FFE4FEECD7E5F6E7EEAE3FC185DBA41645(_thisAdjusted, ___0_spline, ___1_transform, ___2_allocator, method);
 }
-// Method Definition Index: 105275
+// Method Definition Index: 105278
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeSpline__ctor_m2298B6EC4E853BBBBB7CC13D333C9F9A544AF50C (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, RuntimeObject* ___0_spline, float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 ___1_transform, bool ___2_cacheUpVectors, int32_t ___3_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10127,7 +10127,7 @@ IL2CPP_EXTERN_C  void NativeSpline__ctor_m2298B6EC4E853BBBBB7CC13D333C9F9A544AF5
 	_thisAdjusted = reinterpret_cast<NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9*>(__this + _offset);
 	NativeSpline__ctor_m2298B6EC4E853BBBBB7CC13D333C9F9A544AF50C(_thisAdjusted, ___0_spline, ___1_transform, ___2_cacheUpVectors, ___3_allocator, method);
 }
-// Method Definition Index: 105276
+// Method Definition Index: 105279
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeSpline__ctor_m0C4F1039113008761B7BCF5A4488115AA74703E3 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, RuntimeObject* ___0_knots, bool ___1_closed, float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 ___2_transform, int32_t ___3_allocator, const RuntimeMethod* method) 
 {
 	{
@@ -10148,7 +10148,7 @@ IL2CPP_EXTERN_C  void NativeSpline__ctor_m0C4F1039113008761B7BCF5A4488115AA74703
 	_thisAdjusted = reinterpret_cast<NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9*>(__this + _offset);
 	NativeSpline__ctor_m0C4F1039113008761B7BCF5A4488115AA74703E3(_thisAdjusted, ___0_knots, ___1_closed, ___2_transform, ___3_allocator, method);
 }
-// Method Definition Index: 105277
+// Method Definition Index: 105280
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeSpline__ctor_mA6B165419961047B29572B8E409E563E7B9ED8E6 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, RuntimeObject* ___0_knots, bool ___1_closed, float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 ___2_transform, bool ___3_cacheUpVectors, int32_t ___4_allocator, const RuntimeMethod* method) 
 {
 	{
@@ -10170,7 +10170,7 @@ IL2CPP_EXTERN_C  void NativeSpline__ctor_mA6B165419961047B29572B8E409E563E7B9ED8
 	_thisAdjusted = reinterpret_cast<NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9*>(__this + _offset);
 	NativeSpline__ctor_mA6B165419961047B29572B8E409E563E7B9ED8E6(_thisAdjusted, ___0_knots, ___1_closed, ___2_transform, ___3_cacheUpVectors, ___4_allocator, method);
 }
-// Method Definition Index: 105278
+// Method Definition Index: 105281
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeSpline__ctor_m0923D6EE50DE47ECC9D67E6264DC81CE34A92CEC (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, RuntimeObject* ___0_knots, RuntimeObject* ___1_splits, bool ___2_closed, float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 ___3_transform, int32_t ___4_allocator, const RuntimeMethod* method) 
 {
 	{
@@ -10192,7 +10192,7 @@ IL2CPP_EXTERN_C  void NativeSpline__ctor_m0923D6EE50DE47ECC9D67E6264DC81CE34A92C
 	_thisAdjusted = reinterpret_cast<NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9*>(__this + _offset);
 	NativeSpline__ctor_m0923D6EE50DE47ECC9D67E6264DC81CE34A92CEC(_thisAdjusted, ___0_knots, ___1_splits, ___2_closed, ___3_transform, ___4_allocator, method);
 }
-// Method Definition Index: 105279
+// Method Definition Index: 105282
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeSpline__ctor_m60C4B48216F28D77598B5340D2F1880D80331EA1 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, RuntimeObject* ___0_knots, RuntimeObject* ___1_splits, bool ___2_closed, float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 ___3_transform, bool ___4_cacheUpVectors, int32_t ___5_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10647,7 +10647,7 @@ IL2CPP_EXTERN_C  void NativeSpline__ctor_m60C4B48216F28D77598B5340D2F1880D80331E
 	_thisAdjusted = reinterpret_cast<NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9*>(__this + _offset);
 	NativeSpline__ctor_m60C4B48216F28D77598B5340D2F1880D80331EA1(_thisAdjusted, ___0_knots, ___1_splits, ___2_closed, ___3_transform, ___4_cacheUpVectors, ___5_allocator, method);
 }
-// Method Definition Index: 105280
+// Method Definition Index: 105283
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 NativeSpline_GetCurve_m721D3FCF52F045376791025E9D69533506226DA2 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -10668,7 +10668,7 @@ IL2CPP_EXTERN_C  BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 NativeSpl
 	_returnValue = NativeSpline_GetCurve_m721D3FCF52F045376791025E9D69533506226DA2(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
-// Method Definition Index: 105281
+// Method Definition Index: 105284
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NativeSpline_GetCurveLength_m982AB89F9074C260DD4D7A334B1BC2AD8C8299D4 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, int32_t ___0_curveIndex, const RuntimeMethod* method) 
 {
 	{
@@ -10690,7 +10690,7 @@ IL2CPP_EXTERN_C  float NativeSpline_GetCurveLength_m982AB89F9074C260DD4D7A334B1B
 	_returnValue = NativeSpline_GetCurveLength_m982AB89F9074C260DD4D7A334B1BC2AD8C8299D4(_thisAdjusted, ___0_curveIndex, method);
 	return _returnValue;
 }
-// Method Definition Index: 105282
+// Method Definition Index: 105285
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E NativeSpline_GetCurveUpVector_m34AC1408432D36A5A6A3495A9085197476DC9A71 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, int32_t ___0_index, float ___1_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10809,7 +10809,7 @@ IL2CPP_EXTERN_C  float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E NativeSpline_G
 	_returnValue = NativeSpline_GetCurveUpVector_m34AC1408432D36A5A6A3495A9085197476DC9A71(_thisAdjusted, ___0_index, ___1_t, method);
 	return _returnValue;
 }
-// Method Definition Index: 105283
+// Method Definition Index: 105286
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeSpline_Dispose_mFB66BE97D01248DE027168A27B31D1D186B6CB7A (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10845,7 +10845,7 @@ IL2CPP_EXTERN_C  void NativeSpline_Dispose_mFB66BE97D01248DE027168A27B31D1D186B6
 	_thisAdjusted = reinterpret_cast<NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9*>(__this + _offset);
 	NativeSpline_Dispose_mFB66BE97D01248DE027168A27B31D1D186B6CB7A(_thisAdjusted, method);
 }
-// Method Definition Index: 105284
+// Method Definition Index: 105287
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NativeSpline_GetCurveInterpolation_mCC5CF636B99BA4DA99765B75674E6C2CB5CF15C0 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, int32_t ___0_curveIndex, float ___1_curveDistance, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10946,7 +10946,7 @@ IL2CPP_EXTERN_C  float NativeSpline_GetCurveInterpolation_mCC5CF636B99BA4DA99765
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105290
+// Method Definition Index: 105293
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineIndexAttribute__ctor_m18415574E89D75948E6F61B43B921C7AE93947B1 (SplineIndexAttribute_tD52C10D2EA3B3AB1FA43CC746975CFB00819BC1C* __this, String_t* ___0_splineContainerProperty, const RuntimeMethod* method) 
 {
 	{
@@ -10976,7 +10976,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineIndexAttribute__ctor_m18415574E89D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105291
+// Method Definition Index: 105294
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineDataFieldsAttribute__ctor_m4DFB7EE56A1D6C5C86C1B429E8DBF1E94FD05E03 (EmbeddedSplineDataFieldsAttribute_t0D254BFAF8ACC28D7A703EA614E77010A57AC26A* __this, int32_t ___0_fields, const RuntimeMethod* method) 
 {
 	{
@@ -10997,7 +10997,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedSplineDataFieldsAttribute__ctor_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105301
+// Method Definition Index: 105304
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_get_embeddedSplineData_m15F18609F5628E9B6A2A67FB00BA961A0E8D983A (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11017,7 +11017,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_get_embeddedSplineData_
 		return L_1;
 	}
 }
-// Method Definition Index: 105302
+// Method Definition Index: 105305
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_TryGetFloatData_m150F17F1362AB80103320C01CDCA3A45D533F3DB (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, SplineData_1_t76C1101E75006280CD34A238E2294898514C06A6** ___1_data, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11037,7 +11037,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_TryGetFloatData_m150F17F1362AB801
 		return L_3;
 	}
 }
-// Method Definition Index: 105303
+// Method Definition Index: 105306
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_TryGetFloat4Data_m43DDBACF34E906DF3BB16260A95F1F71435D9A65 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, SplineData_1_t5E765EAB32A437A18736ABFCD420E397DC3E49DD** ___1_data, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11057,7 +11057,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_TryGetFloat4Data_m43DDBACF34E906D
 		return L_3;
 	}
 }
-// Method Definition Index: 105304
+// Method Definition Index: 105307
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_TryGetIntData_m2D8EDB167780C9BB1AD55E5E2878BBA262689999 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, SplineData_1_tF29E811708B706899A292A38A9FFA70C7F10141C** ___1_data, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11077,7 +11077,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_TryGetIntData_m2D8EDB167780C9BB1A
 		return L_3;
 	}
 }
-// Method Definition Index: 105305
+// Method Definition Index: 105308
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_TryGetObjectData_m2D75618A327D0FAE8273FC6597029F76424AC836 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, SplineData_1_t486790FF0B66D3777641FF3C0EC624CFFF4EA0F0** ___1_data, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11097,7 +11097,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_TryGetObjectData_m2D75618A327D0FA
 		return L_3;
 	}
 }
-// Method Definition Index: 105306
+// Method Definition Index: 105309
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineData_1_t76C1101E75006280CD34A238E2294898514C06A6* Spline_GetOrCreateFloatData_mD3CE021A321CE1A9E8A5FBCC67EEA85A7F86CED8 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11116,7 +11116,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineData_1_t76C1101E75006280CD34A238E229489
 		return L_2;
 	}
 }
-// Method Definition Index: 105307
+// Method Definition Index: 105310
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineData_1_t5E765EAB32A437A18736ABFCD420E397DC3E49DD* Spline_GetOrCreateFloat4Data_m3DB6A2B64859B71F2D7C35BA8012781E57FB9D68 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11135,7 +11135,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineData_1_t5E765EAB32A437A18736ABFCD420E39
 		return L_2;
 	}
 }
-// Method Definition Index: 105308
+// Method Definition Index: 105311
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineData_1_tF29E811708B706899A292A38A9FFA70C7F10141C* Spline_GetOrCreateIntData_m091E3614EA832D64276A056E58885BA6F297A322 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11154,7 +11154,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineData_1_tF29E811708B706899A292A38A9FFA70
 		return L_2;
 	}
 }
-// Method Definition Index: 105309
+// Method Definition Index: 105312
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineData_1_t486790FF0B66D3777641FF3C0EC624CFFF4EA0F0* Spline_GetOrCreateObjectData_mFD4D833CA74D9786A276A51A3E04D59C5159A414 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11173,7 +11173,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineData_1_t486790FF0B66D3777641FF3C0EC624C
 		return L_2;
 	}
 }
-// Method Definition Index: 105310
+// Method Definition Index: 105313
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_RemoveFloatData_m390BA1433DFD13ECA3DBF6F94DA1B82000A903A1 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11192,7 +11192,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_RemoveFloatData_m390BA1433DFD13EC
 		return L_2;
 	}
 }
-// Method Definition Index: 105311
+// Method Definition Index: 105314
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_RemoveFloat4Data_mD736703B288C17679820C073BC468E7A71165CB5 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11211,7 +11211,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_RemoveFloat4Data_mD736703B288C176
 		return L_2;
 	}
 }
-// Method Definition Index: 105312
+// Method Definition Index: 105315
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_RemoveIntData_m88FB7FF1FBB76025033311A2C981356C8A815B53 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11230,7 +11230,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_RemoveIntData_m88FB7FF1FBB7602503
 		return L_2;
 	}
 }
-// Method Definition Index: 105313
+// Method Definition Index: 105316
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_RemoveObjectData_m0E347CB94AC8E3BB8206BDC21FF13966217F3254 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11249,7 +11249,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_RemoveObjectData_m0E347CB94AC8E3B
 		return L_2;
 	}
 }
-// Method Definition Index: 105314
+// Method Definition Index: 105317
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetFloatDataKeys_mB09C2ED8AD186D37C3077F21A8CA3116692611EC (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11267,7 +11267,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetFloatDataKeys_mB09C2
 		return L_1;
 	}
 }
-// Method Definition Index: 105315
+// Method Definition Index: 105318
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetFloat4DataKeys_m6B986DB9F553893FA916A69B81A73089A24B1279 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11285,7 +11285,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetFloat4DataKeys_m6B98
 		return L_1;
 	}
 }
-// Method Definition Index: 105316
+// Method Definition Index: 105319
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetIntDataKeys_m16125375DB761D264AD36FDEEDE4B6C04FE141FF (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11303,7 +11303,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetIntDataKeys_m1612537
 		return L_1;
 	}
 }
-// Method Definition Index: 105317
+// Method Definition Index: 105320
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetObjectDataKeys_m39B6D3914692CDA10D8206E126A45E68CB52C81C (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11321,7 +11321,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetObjectDataKeys_m39B6
 		return L_1;
 	}
 }
-// Method Definition Index: 105318
+// Method Definition Index: 105321
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetSplineDataKeys_m4D0C5DAF7C73BE86F1FAC43A3A9F92F86F247F62 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_type, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11407,7 +11407,7 @@ IL_0048:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_9, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Spline_GetSplineDataKeys_m4D0C5DAF7C73BE86F1FAC43A3A9F92F86F247F62_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 105319
+// Method Definition Index: 105322
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetFloatDataValues_mF70427ADE368AFF9B4A66DB3A233575CA2063EA4 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11425,7 +11425,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetFloatDataValues_mF70
 		return L_1;
 	}
 }
-// Method Definition Index: 105320
+// Method Definition Index: 105323
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetFloat4DataValues_mB71E458E78977834F793B45FF90B172553929283 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11443,7 +11443,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetFloat4DataValues_mB7
 		return L_1;
 	}
 }
-// Method Definition Index: 105321
+// Method Definition Index: 105324
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetIntDataValues_m8693A1611D733BF9E58E88C7AE1AF2376E96C954 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11461,7 +11461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetIntDataValues_m8693A
 		return L_1;
 	}
 }
-// Method Definition Index: 105322
+// Method Definition Index: 105325
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetObjectDataValues_mE22FACE7B3DB086876D976AB8E80C2291025A9D1 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11479,7 +11479,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetObjectDataValues_mE2
 		return L_1;
 	}
 }
-// Method Definition Index: 105323
+// Method Definition Index: 105326
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetFloatData_m9C7801E7B81EADA47EB0502C6CBDE0E2BBB33409 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, SplineData_1_t76C1101E75006280CD34A238E2294898514C06A6* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11498,7 +11498,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetFloatData_m9C7801E7B81EADA47EB
 		return;
 	}
 }
-// Method Definition Index: 105324
+// Method Definition Index: 105327
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetFloat4Data_mB74C475DCB219B00D9053BE5AECF73EC687040E5 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, SplineData_1_t5E765EAB32A437A18736ABFCD420E397DC3E49DD* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11517,7 +11517,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetFloat4Data_mB74C475DCB219B00D9
 		return;
 	}
 }
-// Method Definition Index: 105325
+// Method Definition Index: 105328
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetIntData_mE06A4C7CF3CD99304853FDDAFEA02FDE57DC8E4D (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, SplineData_1_tF29E811708B706899A292A38A9FFA70C7F10141C* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11536,7 +11536,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetIntData_mE06A4C7CF3CD99304853F
 		return;
 	}
 }
-// Method Definition Index: 105326
+// Method Definition Index: 105329
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetObjectData_mEBFCB823F1E18A8BE21633E7138F563ECE5A2C2E (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, String_t* ___0_key, SplineData_1_t486790FF0B66D3777641FF3C0EC624CFFF4EA0F0* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11555,7 +11555,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetObjectData_mEBFCB823F1E18A8BE2
 		return;
 	}
 }
-// Method Definition Index: 105327
+// Method Definition Index: 105330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11573,7 +11573,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Spline_get_Count_mFE728C6E6C081A89BB9
 		return L_1;
 	}
 }
-// Method Definition Index: 105328
+// Method Definition Index: 105331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_get_IsReadOnly_mAF205C5EF447D2AFE0762B606E524A6A52262742 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11581,7 +11581,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_get_IsReadOnly_mAF205C5EF447D2AFE
 		return (bool)0;
 	}
 }
-// Method Definition Index: 105329
+// Method Definition Index: 105332
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_add_changed_m2922DA33F04C2F7A3B99CA346D924190636E23B0 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11625,7 +11625,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 105330
+// Method Definition Index: 105333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_remove_changed_mB87E28F4C35462548C6B515C7E59069BDF0990E3 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11669,7 +11669,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 105331
+// Method Definition Index: 105334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_add_Changed_mA95AFC4E706B6D31D7E1A6DA414EC2ECA3765A62 (Action_3_t0E98E0A449BB0D20BDD51F78F86E7402FF047DDB* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11713,7 +11713,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 105332
+// Method Definition Index: 105335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_remove_Changed_mC33996D7BF8FC6D4FDFABEF70861F8B83F806B07 (Action_3_t0E98E0A449BB0D20BDD51F78F86E7402FF047DDB* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11757,7 +11757,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 105333
+// Method Definition Index: 105336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetDirtyNoNotify_mA6AD6EA47A917363AE2F1B7B9A08928CB0ADC9BC (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11815,7 +11815,7 @@ IL_0036:
 		return;
 	}
 }
-// Method Definition Index: 105334
+// Method Definition Index: 105337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetDirty_m6326C753EB75CC045C3F535F9AFF8E20C2A24CDB (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_modificationEvent, int32_t ___1_knotIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11969,7 +11969,7 @@ IL_0072:
 		return;
 	}
 }
-// Method Definition Index: 105335
+// Method Definition Index: 105338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_OnSplineChanged_m325ABDB26E16A6B93F5413CB9603A69C0F9A2BC6 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11977,7 +11977,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_OnSplineChanged_m325ABDB26E16A6B9
 		return;
 	}
 }
-// Method Definition Index: 105336
+// Method Definition Index: 105339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_EnsureMetaDataValid_m6B34F5A628617649BD90397F23690E627FDE6B34 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12024,7 +12024,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 105337
+// Method Definition Index: 105340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_EnforceTangentModeNoNotify_m7CE8135A198890551D5EBE3B2F3D672A5834AA75 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -12037,7 +12037,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_EnforceTangentModeNoNotify_m7CE81
 		return;
 	}
 }
-// Method Definition Index: 105338
+// Method Definition Index: 105341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_EnforceTangentModeNoNotify_m6273E0E1A16947717EEDD0E4B63FF3828935ACC6 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1 ___0_range, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -12075,7 +12075,7 @@ IL_0016:
 		return;
 	}
 }
-// Method Definition Index: 105339
+// Method Definition Index: 105342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Spline_GetTangentMode_mDD3E69D7599CF42518E844AFD7B565BD597238A6 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12114,7 +12114,7 @@ IL_0016:
 		return L_5;
 	}
 }
-// Method Definition Index: 105340
+// Method Definition Index: 105343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetTangentMode_m2989875738E02E0040E9D44D0E1B2274C78FE66F (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_mode, const RuntimeMethod* method) 
 {
 	{
@@ -12130,7 +12130,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetTangentMode_m2989875738E02E004
 		return;
 	}
 }
-// Method Definition Index: 105341
+// Method Definition Index: 105344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetTangentMode_mA5E280D4663CB87BD2BD26837AC7AFC07DC06B25 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, int32_t ___1_mode, int32_t ___2_main, const RuntimeMethod* method) 
 {
 	{
@@ -12187,7 +12187,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 105342
+// Method Definition Index: 105345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetTangentMode_m7D909416CCAC1CF10901A3E360DE0DE8D83B9D79 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1 ___0_range, int32_t ___1_mode, int32_t ___2_main, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12286,7 +12286,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 105343
+// Method Definition Index: 105346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetTangentModeNoNotify_m238C211DF84C92F3DA110173F66AD5B4E89155A0 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, int32_t ___1_mode, int32_t ___2_main, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12375,7 +12375,7 @@ IL_0053:
 		return;
 	}
 }
-// Method Definition Index: 105344
+// Method Definition Index: 105347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_ApplyTangentModeNoNotify_m6A6A57812D01BC0FE3BAF39F1D269CFE63FBB769 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, int32_t ___1_main, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12513,7 +12513,7 @@ IL_00a4:
 		return;
 	}
 }
-// Method Definition Index: 105345
+// Method Definition Index: 105348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Spline_GetAutoSmoothTension_m5F07122A8A1078D3C2E971B08972A20E540F08AB (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12534,7 +12534,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Spline_GetAutoSmoothTension_m5F07122A8A
 		return L_3;
 	}
 }
-// Method Definition Index: 105346
+// Method Definition Index: 105349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetAutoSmoothTension_mBB75AC53B4DB927391CE30FDEF88CEAE56C1F53F (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, float ___1_tension, const RuntimeMethod* method) 
 {
 	{
@@ -12549,7 +12549,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetAutoSmoothTension_mBB75AC53B4D
 		return;
 	}
 }
-// Method Definition Index: 105347
+// Method Definition Index: 105350
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetAutoSmoothTension_m9B286CEB407D684F529A001D23B0044E3FC198B6 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1 ___0_range, float ___1_tension, const RuntimeMethod* method) 
 {
 	{
@@ -12561,7 +12561,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetAutoSmoothTension_m9B286CEB407
 		return;
 	}
 }
-// Method Definition Index: 105348
+// Method Definition Index: 105351
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetAutoSmoothTensionNoNotify_m1D4ED1326792FA7418BEF6265330C75830256F71 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, float ___1_tension, const RuntimeMethod* method) 
 {
 	{
@@ -12576,7 +12576,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetAutoSmoothTensionNoNotify_m1D4
 		return;
 	}
 }
-// Method Definition Index: 105349
+// Method Definition Index: 105352
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetAutoSmoothTensionNoNotify_m0DE0D33D00DC9C1958E135D794BBB79C0EAF4288 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1 ___0_range, float ___1_tension, const RuntimeMethod* method) 
 {
 	{
@@ -12588,7 +12588,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetAutoSmoothTensionNoNotify_m0DE
 		return;
 	}
 }
-// Method Definition Index: 105350
+// Method Definition Index: 105353
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetAutoSmoothTensionInternal_m75CB60DD5F8552307909954F04E4684666ACDF78 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1 ___0_range, float ___1_tension, bool ___2_setDirty, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12685,7 +12685,7 @@ IL_0058:
 		return;
 	}
 }
-// Method Definition Index: 105351
+// Method Definition Index: 105354
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t Spline_get_EditType_m9D4375148CDB7AE66E2000002A89D476BA129755 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12694,7 +12694,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t Spline_get_EditType_m9D4375148CDB7AE6
 		return L_0;
 	}
 }
-// Method Definition Index: 105352
+// Method Definition Index: 105355
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_set_EditType_m6BCF498F159D464D5CC21CB850410DF4C166E501 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, uint8_t ___0_value, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -12757,7 +12757,7 @@ IL_0029:
 		return;
 	}
 }
-// Method Definition Index: 105353
+// Method Definition Index: 105356
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_get_Knots_mE5D749DA585ABE6D3D475E42143119FC414812C5 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12766,7 +12766,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_get_Knots_mE5D749DA585A
 		return L_0;
 	}
 }
-// Method Definition Index: 105354
+// Method Definition Index: 105357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_set_Knots_m121FC2AFE6D9016210F8D39E413C84F4D53CB35A (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12801,7 +12801,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_set_Knots_m121FC2AFE6D9016210F8D3
 		return;
 	}
 }
-// Method Definition Index: 105355
+// Method Definition Index: 105358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_get_Closed_m7017D6D64D461D2AFAA4984D4266184FF8D8CD1A (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12810,7 +12810,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_get_Closed_m7017D6D64D461D2AFAA49
 		return L_0;
 	}
 }
-// Method Definition Index: 105356
+// Method Definition Index: 105359
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_set_Closed_m0020DC57C5CCA06C08FE3E75B16291B1D970CBB3 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -12840,7 +12840,7 @@ IL_000a:
 		return;
 	}
 }
-// Method Definition Index: 105357
+// Method Definition Index: 105360
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_CheckAutoSmoothExtremityKnots_m7999FF3F627FF4DE2C8AEBFADDA681A456626120 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12890,7 +12890,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 105358
+// Method Definition Index: 105361
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Spline_IndexOf_mFE51228E8653E44AC16F5B667FFD74A4AB57EFBB (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_item, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12909,7 +12909,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Spline_IndexOf_mFE51228E8653E44AC16F5
 		return L_2;
 	}
 }
-// Method Definition Index: 105359
+// Method Definition Index: 105362
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Insert_mCD9F4A9B4C656167F7DC2C2D7C22FD01A671D0F1 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___1_knot, const RuntimeMethod* method) 
 {
 	{
@@ -12920,7 +12920,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Insert_mCD9F4A9B4C656167F7DC2C2D7
 		return;
 	}
 }
-// Method Definition Index: 105360
+// Method Definition Index: 105363
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Insert_m8B3FA5B3E7285F75CA447A9D5D1ED3B655A52BA7 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___1_knot, int32_t ___2_mode, const RuntimeMethod* method) 
 {
 	{
@@ -12932,7 +12932,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Insert_m8B3FA5B3E7285F75CA447A9D5
 		return;
 	}
 }
-// Method Definition Index: 105361
+// Method Definition Index: 105364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Insert_m5409E8430A560BDEE4EDEA74D26BB84C07239C91 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___1_knot, int32_t ___2_mode, float ___3_tension, const RuntimeMethod* method) 
 {
 	{
@@ -12952,7 +12952,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Insert_m5409E8430A560BDEE4EDEA74D
 		return;
 	}
 }
-// Method Definition Index: 105362
+// Method Definition Index: 105365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_InsertNoNotify_mD6155534AA7464DD354BC651798BBDAA2AD2CD0C (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___1_knot, int32_t ___2_mode, float ___3_tension, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13040,7 +13040,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 105363
+// Method Definition Index: 105366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_InsertOnCurve_m5A50A6427F88E268FEB10CDD20101BFD8B1B13AC (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, float ___1_curveT, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13287,7 +13287,7 @@ IL_00c8:
 		return;
 	}
 }
-// Method Definition Index: 105364
+// Method Definition Index: 105367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_RemoveAt_m95A3C8A939849C0B772FC18874D1DC5A0EA8E597 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13350,7 +13350,7 @@ IL_0054:
 		return;
 	}
 }
-// Method Definition Index: 105365
+// Method Definition Index: 105368
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 Spline_get_Item_mA0C0C35EC12F200181EC88C838B86CF79379774F (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13369,7 +13369,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EE
 		return L_2;
 	}
 }
-// Method Definition Index: 105366
+// Method Definition Index: 105369
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_set_Item_m851C213A9F832E797ACF84E44DCDEB6BBD9ACDA4 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___1_value, const RuntimeMethod* method) 
 {
 	{
@@ -13380,7 +13380,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_set_Item_m851C213A9F832E797ACF84E
 		return;
 	}
 }
-// Method Definition Index: 105367
+// Method Definition Index: 105370
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetKnot_m7279FF945E34A20667BE3DE234D206C9A2EFCEAC (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___1_value, int32_t ___2_main, const RuntimeMethod* method) 
 {
 	{
@@ -13399,7 +13399,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetKnot_m7279FF945E34A20667BE3DE2
 		return;
 	}
 }
-// Method Definition Index: 105368
+// Method Definition Index: 105371
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetKnotNoNotify_m305C6D5F018E98CB5AE1022F0F1549EDE7C56C8F (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___1_value, int32_t ___2_main, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13482,7 +13482,7 @@ IL_005b:
 		return;
 	}
 }
-// Method Definition Index: 105369
+// Method Definition Index: 105372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline__ctor_mBEB56A7CCFAB5E8C174EA0A0CB13D9E2C253EFC6 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13543,7 +13543,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline__ctor_mBEB56A7CCFAB5E8C174EA0A0CB
 		return;
 	}
 }
-// Method Definition Index: 105370
+// Method Definition Index: 105373
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline__ctor_m2C3EBE38C5FD103BB7AD867A478B9DB89ED4C5E2 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_knotCapacity, bool ___1_closed, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13614,7 +13614,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline__ctor_m2C3EBE38C5FD103BB7AD867A47
 		return;
 	}
 }
-// Method Definition Index: 105371
+// Method Definition Index: 105374
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline__ctor_m7C09C57D864155C2B0A0EB3C111F79D2BC1F4A83 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, RuntimeObject* ___0_knots, bool ___1_closed, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13685,7 +13685,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline__ctor_m7C09C57D864155C2B0A0EB3C11
 		return;
 	}
 }
-// Method Definition Index: 105372
+// Method Definition Index: 105375
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline__ctor_mA45C1E2B1920E98651D97487186777EABF1AA447 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, RuntimeObject* ___0_knotPositions, int32_t ___1_tangentMode, bool ___2_closed, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13755,7 +13755,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline__ctor_mA45C1E2B1920E98651D9748718
 		return;
 	}
 }
-// Method Definition Index: 105373
+// Method Definition Index: 105376
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline__ctor_mE39984084D1B46466353D87A20DD85BE39C8FCD1 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14190,7 +14190,7 @@ IL_0187:
 		return;
 	}
 }
-// Method Definition Index: 105374
+// Method Definition Index: 105377
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 Spline_GetCurve_mDAD6A01E094E60B0F7ACFEA80874FCE08018BEBC (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14252,7 +14252,7 @@ IL_002e:
 		return L_14;
 	}
 }
-// Method Definition Index: 105375
+// Method Definition Index: 105378
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Spline_GetCurveLength_mF9113BF29AFEBCD666D6736793FF241F336E1E00 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14319,7 +14319,7 @@ IL_0042:
 		return L_12;
 	}
 }
-// Method Definition Index: 105376
+// Method Definition Index: 105379
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Spline_GetLength_m3346863AB71A554F8103E9868E80D609B219F177 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -14397,7 +14397,7 @@ IL_0051:
 		return L_10;
 	}
 }
-// Method Definition Index: 105377
+// Method Definition Index: 105380
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DistanceToInterpolationU5BU5D_tC429AD4AFACBC1980B8EE06AAF3C1ED4F179E2B0* Spline_GetCurveDistanceLut_mC4E91B8723E122AED787A95063718D25097FDBA4 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14455,7 +14455,7 @@ IL_0040:
 		return L_14;
 	}
 }
-// Method Definition Index: 105378
+// Method Definition Index: 105381
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Spline_GetCurveInterpolation_m24D3C16CD13CC1DCA5B71F83E4E18C39F8085944 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_curveIndex, float ___1_curveDistance, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14477,7 +14477,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Spline_GetCurveInterpolation_m24D3C16CD
 		return L_3;
 	}
 }
-// Method Definition Index: 105379
+// Method Definition Index: 105382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_WarmUpCurveUps_m8822941D5666E1831F2AB1E7676CC9BF2320B36A (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14556,7 +14556,7 @@ IL_003f:
 		return;
 	}
 }
-// Method Definition Index: 105380
+// Method Definition Index: 105383
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E Spline_GetCurveUpVector_m5694904B2052028C7C6C3A2D3FB83E44B02A07C3 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, float ___1_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14689,7 +14689,7 @@ IL_0087:
 		return L_39;
 	}
 }
-// Method Definition Index: 105381
+// Method Definition Index: 105384
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Warmup_m65098704AA45C515895E9A4CD0D0A1822EBEAD3F (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14702,7 +14702,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Warmup_m65098704AA45C515895E9A4CD
 		return;
 	}
 }
-// Method Definition Index: 105382
+// Method Definition Index: 105385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Resize_m7ABFDA7B2A0B377777F10AC34E05FC729B0B2E0A (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_newSize, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14844,7 +14844,7 @@ IL_0074:
 		return;
 	}
 }
-// Method Definition Index: 105383
+// Method Definition Index: 105386
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* Spline_ToArray_m1AE3A85A456B9C2D6D7989637815CD54B3E4CE97 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14862,7 +14862,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A
 		return L_1;
 	}
 }
-// Method Definition Index: 105384
+// Method Definition Index: 105387
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Copy_m32E95903FC94BA1FE7AC1F907918CD72B054653A (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_copyFrom, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14961,7 +14961,7 @@ IL_005c:
 		return;
 	}
 }
-// Method Definition Index: 105385
+// Method Definition Index: 105388
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetEnumerator_mF44DF4CBD06A927BDEB10C783E627149DA4A53A2 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14982,7 +14982,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_GetEnumerator_mF44DF4CB
 		return (RuntimeObject*)L_3;
 	}
 }
-// Method Definition Index: 105386
+// Method Definition Index: 105389
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_System_Collections_IEnumerable_GetEnumerator_m0EE193F76C902BE519A212B852DD5372958BD983 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15003,7 +15003,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Spline_System_Collections_IEnu
 		return (RuntimeObject*)L_3;
 	}
 }
-// Method Definition Index: 105387
+// Method Definition Index: 105390
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Add_m0C608DD5E668A43F21E18443FD5FBF8251D29A8A (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_item, const RuntimeMethod* method) 
 {
 	{
@@ -15013,7 +15013,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Add_m0C608DD5E668A43F21E18443FD5F
 		return;
 	}
 }
-// Method Definition Index: 105388
+// Method Definition Index: 105391
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Add_m72B01D73649EF2FF88D428AC301EA1DF90310FAA (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_knotPosition, int32_t ___1_tangentMode, const RuntimeMethod* method) 
 {
 	{
@@ -15026,7 +15026,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Add_m72B01D73649EF2FF88D428AC301E
 		return;
 	}
 }
-// Method Definition Index: 105389
+// Method Definition Index: 105392
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_AddRange_m023D87A57D35C979D095F4D230AFFCC257DAEF69 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, RuntimeObject* ___0_knotPositions, int32_t ___1_tangentMode, const RuntimeMethod* method) 
 {
 	{
@@ -15039,7 +15039,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_AddRange_m023D87A57D35C979D095F4D
 		return;
 	}
 }
-// Method Definition Index: 105390
+// Method Definition Index: 105393
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Insert_mCD97B2E2C3B6E6632AEF63951BB57297E6771674 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_knotPosition, int32_t ___2_tangentMode, const RuntimeMethod* method) 
 {
 	{
@@ -15085,7 +15085,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 105391
+// Method Definition Index: 105394
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_InsertRange_mC031DC03BA10CF6CF8B97FBCAA9634B9F6C88E91 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, RuntimeObject* ___1_knotPositions, int32_t ___2_tangentMode, const RuntimeMethod* method) 
 {
 	{
@@ -15100,7 +15100,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_InsertRange_mC031DC03BA10CF6CF8B9
 		return;
 	}
 }
-// Method Definition Index: 105392
+// Method Definition Index: 105395
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_InsertRangeNoNotify_m3B696D1E71E9972D8391902ED60D973D5E7AFD6B (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, RuntimeObject* ___1_knotPositions, int32_t ___2_tangentMode, bool ___3_cacheCurves, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15318,7 +15318,7 @@ IL_0088:
 		return;
 	}
 }
-// Method Definition Index: 105393
+// Method Definition Index: 105396
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Add_mE9447E2111379DCF6BAF6A8343F13B2B1643AC23 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_item, int32_t ___1_mode, const RuntimeMethod* method) 
 {
 	{
@@ -15332,7 +15332,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Add_mE9447E2111379DCF6BAF6A8343F1
 		return;
 	}
 }
-// Method Definition Index: 105394
+// Method Definition Index: 105397
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Add_m2C48052CAE4C7B56604A2BE2A0428F8F2F8DABD1 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_item, int32_t ___1_mode, float ___2_tension, const RuntimeMethod* method) 
 {
 	{
@@ -15347,7 +15347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Add_m2C48052CAE4C7B56604A2BE2A042
 		return;
 	}
 }
-// Method Definition Index: 105395
+// Method Definition Index: 105398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Add_m49E9A6EB6BB110B6ACA41DE57347E04482055D7F (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -15401,7 +15401,7 @@ IL_0029:
 		return;
 	}
 }
-// Method Definition Index: 105396
+// Method Definition Index: 105399
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Clear_m0D46A50D666F719CDD484CD47AF557E727ADC96F (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15426,7 +15426,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Clear_m0D46A50D666F719CDD484CD47A
 		return;
 	}
 }
-// Method Definition Index: 105397
+// Method Definition Index: 105400
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_Contains_m9DCBF23E55C26AD115FEB377240D7A5E117535A0 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_item, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15445,7 +15445,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_Contains_m9DCBF23E55C26AD115FEB37
 		return L_2;
 	}
 }
-// Method Definition Index: 105398
+// Method Definition Index: 105401
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_CopyTo_m6912B870D57338C89D8466D2C6C1CB161FCF2CA5 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15464,7 +15464,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_CopyTo_m6912B870D57338C89D8466D2C
 		return;
 	}
 }
-// Method Definition Index: 105399
+// Method Definition Index: 105402
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Spline_Remove_mDC2E54284F4A328FC3908A83DEF1CDD721083176 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_item, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15503,7 +15503,7 @@ IL_001a:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 105400
+// Method Definition Index: 105403
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_RemoveUnusedSplineData_m708DD491977F7F750947A43897A5AF7FC2E4D881 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15536,7 +15536,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_RemoveUnusedSplineData_m708DD4919
 		return;
 	}
 }
-// Method Definition Index: 105401
+// Method Definition Index: 105404
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_CacheKnotOperationCurves_m91823774C291552AB7BFB65FF1A64B18A0B2824D (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15601,7 +15601,7 @@ IL_003d:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105402
+// Method Definition Index: 105405
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DistanceToInterpolationU5BU5D_tC429AD4AFACBC1980B8EE06AAF3C1ED4F179E2B0* MetaData_get_DistanceToInterpolation_m2C1FF82E185A4E8CC9052A6EF30496D7819ACC45 (MetaData_t8C8440192860A2CD8FE452A844B7845F3A08BB25* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15644,7 +15644,7 @@ IL_0027:
 		return L_3;
 	}
 }
-// Method Definition Index: 105403
+// Method Definition Index: 105406
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3U5BU5D_t94C1DF28FA7E0FA017D0C77B720D9FF3519E0D45* MetaData_get_UpVectors_m74D0D4581E2A45300000054954C515E6928CA4EF (MetaData_t8C8440192860A2CD8FE452A844B7845F3A08BB25* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15687,7 +15687,7 @@ IL_0027:
 		return L_3;
 	}
 }
-// Method Definition Index: 105404
+// Method Definition Index: 105407
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaData__ctor_mB713B7E092C6DBFBC132B96BBF7EFD1770A19022 (MetaData_t8C8440192860A2CD8FE452A844B7845F3A08BB25* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15718,7 +15718,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaData__ctor_mB713B7E092C6DBFBC132B96B
 		return;
 	}
 }
-// Method Definition Index: 105405
+// Method Definition Index: 105408
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaData__ctor_m937EDBB324A06A289D5962BD94DF4353EA672377 (MetaData_t8C8440192860A2CD8FE452A844B7845F3A08BB25* __this, MetaData_t8C8440192860A2CD8FE452A844B7845F3A08BB25* ___0_toCopy, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15775,7 +15775,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaData__ctor_m937EDBB324A06A289D5962BD
 		return;
 	}
 }
-// Method Definition Index: 105406
+// Method Definition Index: 105409
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaData_InvalidateCache_m9F04B2C14BF165C440E16063E6E32337A2C40882 (MetaData_t8C8440192860A2CD8FE452A844B7845F3A08BB25* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15813,7 +15813,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaData_InvalidateCache_m9F04B2C14BF165
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105407
+// Method Definition Index: 105410
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_embeddedSplineDataU3Ed__15__ctor_m44FE69081C8C5173A5867F0033F992B6633BABF8 (U3Cget_embeddedSplineDataU3Ed__15_t6DBBBFDAE02575E27DE996F4B4416D09C2107249* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15827,7 +15827,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_embeddedSplineDataU3Ed__15__ctor_
 		return;
 	}
 }
-// Method Definition Index: 105408
+// Method Definition Index: 105411
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_embeddedSplineDataU3Ed__15_System_IDisposable_Dispose_mBCF036DE8EB2C5DB632E769B038108B721B1902B (U3Cget_embeddedSplineDataU3Ed__15_t6DBBBFDAE02575E27DE996F4B4416D09C2107249* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15985,7 +15985,7 @@ IL_0065:
 		return;
 	}
 }
-// Method Definition Index: 105409
+// Method Definition Index: 105412
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3Cget_embeddedSplineDataU3Ed__15_MoveNext_m6E862A5D59CDFC34B761B9E36DF3D14659D0D1CB (U3Cget_embeddedSplineDataU3Ed__15_t6DBBBFDAE02575E27DE996F4B4416D09C2107249* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16288,7 +16288,7 @@ IL_01d0:
 		return L_39;
 	}
 }
-// Method Definition Index: 105410
+// Method Definition Index: 105413
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_embeddedSplineDataU3Ed__15_U3CU3Em__Finally1_mC66CE3BBB5DFEF79C0CC5B67DB0070F3CD11799E (U3Cget_embeddedSplineDataU3Ed__15_t6DBBBFDAE02575E27DE996F4B4416D09C2107249* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16317,7 +16317,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 105411
+// Method Definition Index: 105414
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_embeddedSplineDataU3Ed__15_U3CU3Em__Finally2_mB1DE10E0A831DA5141659C95FD4A939A9470B818 (U3Cget_embeddedSplineDataU3Ed__15_t6DBBBFDAE02575E27DE996F4B4416D09C2107249* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16346,7 +16346,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 105412
+// Method Definition Index: 105415
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_embeddedSplineDataU3Ed__15_U3CU3Em__Finally3_m5C8959F8CCB9DDCAD387056487D1571F32F76364 (U3Cget_embeddedSplineDataU3Ed__15_t6DBBBFDAE02575E27DE996F4B4416D09C2107249* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16375,7 +16375,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 105413
+// Method Definition Index: 105416
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_embeddedSplineDataU3Ed__15_U3CU3Em__Finally4_m5CD923E59D5BE47469C67B71CC82EBDDD7B7BB44 (U3Cget_embeddedSplineDataU3Ed__15_t6DBBBFDAE02575E27DE996F4B4416D09C2107249* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16404,7 +16404,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 105414
+// Method Definition Index: 105417
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3Cget_embeddedSplineDataU3Ed__15_System_Collections_Generic_IEnumeratorU3CUnityEngine_Splines_ISplineModificationHandlerU3E_get_Current_m8F043EC146504DE3F52AB198193D2F363B33080A (U3Cget_embeddedSplineDataU3Ed__15_t6DBBBFDAE02575E27DE996F4B4416D09C2107249* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16413,7 +16413,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3Cget_embeddedSplineDataU3Ed_
 		return L_0;
 	}
 }
-// Method Definition Index: 105415
+// Method Definition Index: 105418
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_embeddedSplineDataU3Ed__15_System_Collections_IEnumerator_Reset_m22D964F6A7BBF7EB6501A6D5970AC46A744FEC5E (U3Cget_embeddedSplineDataU3Ed__15_t6DBBBFDAE02575E27DE996F4B4416D09C2107249* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16423,7 +16423,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_embeddedSplineDataU3Ed__15_System
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3Cget_embeddedSplineDataU3Ed__15_System_Collections_IEnumerator_Reset_m22D964F6A7BBF7EB6501A6D5970AC46A744FEC5E_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 105416
+// Method Definition Index: 105419
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3Cget_embeddedSplineDataU3Ed__15_System_Collections_IEnumerator_get_Current_m47366C215CED3B036777DDB7463AC08E7746C922 (U3Cget_embeddedSplineDataU3Ed__15_t6DBBBFDAE02575E27DE996F4B4416D09C2107249* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16432,7 +16432,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3Cget_embeddedSplineDataU3Ed_
 		return L_0;
 	}
 }
-// Method Definition Index: 105417
+// Method Definition Index: 105420
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3Cget_embeddedSplineDataU3Ed__15_System_Collections_Generic_IEnumerableU3CUnityEngine_Splines_ISplineModificationHandlerU3E_GetEnumerator_m58846E4F3DD604B13948D4B8D81EB1DAB9AE4283 (U3Cget_embeddedSplineDataU3Ed__15_t6DBBBFDAE02575E27DE996F4B4416D09C2107249* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16483,7 +16483,7 @@ IL_0035:
 		return L_6;
 	}
 }
-// Method Definition Index: 105418
+// Method Definition Index: 105421
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3Cget_embeddedSplineDataU3Ed__15_System_Collections_IEnumerable_GetEnumerator_m2A09454780B06CFED484C7B8FB2592C049B6A44A (U3Cget_embeddedSplineDataU3Ed__15_t6DBBBFDAE02575E27DE996F4B4416D09C2107249* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16501,7 +16501,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3Cget_embeddedSplineDataU3Ed_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105419
+// Method Definition Index: 105422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* SplineAnimate_get_splineContainer_mC5402563FED29DC654E6F6576A13F5F4859D6609 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16511,7 +16511,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3AD
 		return L_0;
 	}
 }
-// Method Definition Index: 105420
+// Method Definition Index: 105423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* SplineAnimate_get_Container_m54F4460CC567562CA6352654E43A3FBCB2D24AB2 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16520,7 +16520,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3AD
 		return L_0;
 	}
 }
-// Method Definition Index: 105421
+// Method Definition Index: 105424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_Container_m902038F132AA9113F35DDA59A22468449DB67C13 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16613,7 +16613,7 @@ IL_005e:
 		return;
 	}
 }
-// Method Definition Index: 105422
+// Method Definition Index: 105425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineAnimate_get_playOnAwake_m9807ADABE6DAFFD05A0D0AE9B4E121A868C984A7 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16623,7 +16623,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineAnimate_get_playOnAwake_m9807ADABE
 		return L_0;
 	}
 }
-// Method Definition Index: 105423
+// Method Definition Index: 105426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineAnimate_get_PlayOnAwake_m0AE64DE703DFE8E39C7A24EE56C43DA59EA15F1C (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16632,7 +16632,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineAnimate_get_PlayOnAwake_m0AE64DE70
 		return L_0;
 	}
 }
-// Method Definition Index: 105424
+// Method Definition Index: 105427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_PlayOnAwake_m527FF70C2C2FB9EA43B53CE17BCF96444985D764 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16642,7 +16642,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_PlayOnAwake_m527FF70C2
 		return;
 	}
 }
-// Method Definition Index: 105425
+// Method Definition Index: 105428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_loopMode_m8BDAEEECE7E753219BAFD1FCFE7242E9071E70F5 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16652,7 +16652,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_loopMode_m8BDAEEECE
 		return L_0;
 	}
 }
-// Method Definition Index: 105426
+// Method Definition Index: 105429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Loop_mBB69AD3150327C92C28A82ED9E24918E0D273571 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16661,7 +16661,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Loop_mBB69AD3150327
 		return L_0;
 	}
 }
-// Method Definition Index: 105427
+// Method Definition Index: 105430
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_Loop_m48B507A611507C2E1DFA2D45D58FFDBDDE5A14EF (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16671,7 +16671,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_Loop_m48B507A611507C2E
 		return;
 	}
 }
-// Method Definition Index: 105428
+// Method Definition Index: 105431
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_method_m1F4EF21611337A78F794C4D8D3CF3AA8EA7EB857 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16681,7 +16681,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_method_m1F4EF216113
 		return L_0;
 	}
 }
-// Method Definition Index: 105429
+// Method Definition Index: 105432
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_AnimationMethod_m32CEBA747A8C6C6D4E0D2D56310CF2F8C6A359E8 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16690,7 +16690,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_AnimationMethod_m32
 		return L_0;
 	}
 }
-// Method Definition Index: 105430
+// Method Definition Index: 105433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_AnimationMethod_mD3B95F2547306CD002063C494E115DB63FF12C1B (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16700,7 +16700,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_AnimationMethod_mD3B95
 		return;
 	}
 }
-// Method Definition Index: 105431
+// Method Definition Index: 105434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_duration_m97B4696E2582BB9D4A80C7C2C11B93E14026B358 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16710,7 +16710,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_duration_m97B4696E258
 		return L_0;
 	}
 }
-// Method Definition Index: 105432
+// Method Definition Index: 105435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_Duration_m5E3A4394FC128B8E97A4739DE3CD71AB81A1227C (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16719,7 +16719,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_Duration_m5E3A4394FC1
 		return L_0;
 	}
 }
-// Method Definition Index: 105433
+// Method Definition Index: 105436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_Duration_m51DBCEE75A02D6406C4EB7979F34C6A3B6B086F6 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16746,7 +16746,7 @@ IL_001f:
 		return;
 	}
 }
-// Method Definition Index: 105434
+// Method Definition Index: 105437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_maxSpeed_m3FB8132356EFABACDE8C5B45B751E3ED0DDCADD7 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16756,7 +16756,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_maxSpeed_m3FB8132356E
 		return L_0;
 	}
 }
-// Method Definition Index: 105435
+// Method Definition Index: 105438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_MaxSpeed_mE0CAB1620C3D5AF4DEB52A739BD3EF0F555C821A (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16765,7 +16765,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_MaxSpeed_mE0CAB1620C3
 		return L_0;
 	}
 }
-// Method Definition Index: 105436
+// Method Definition Index: 105439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_MaxSpeed_m4002BB0887B4B2F958DA2C40FC51F9E411C6D5DE (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16792,7 +16792,7 @@ IL_0020:
 		return;
 	}
 }
-// Method Definition Index: 105437
+// Method Definition Index: 105440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_easingMode_mDFA6E583383E8A43A952067B83736E7B85A75784 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16802,7 +16802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_easingMode_mDFA6E58
 		return L_0;
 	}
 }
-// Method Definition Index: 105438
+// Method Definition Index: 105441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Easing_m3445599FDA28F26AADFDB163013209CEF1BA7F95 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16811,7 +16811,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Easing_m3445599FDA2
 		return L_0;
 	}
 }
-// Method Definition Index: 105439
+// Method Definition Index: 105442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_Easing_m762B79A39A050BBD72652463DEF569F4AC0F6FD1 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16821,7 +16821,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_Easing_m762B79A39A050B
 		return;
 	}
 }
-// Method Definition Index: 105440
+// Method Definition Index: 105443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_alignmentMode_m3165A7AC7637AA9AE9222A1EF235A886C7934298 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16831,7 +16831,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_alignmentMode_m3165
 		return L_0;
 	}
 }
-// Method Definition Index: 105441
+// Method Definition Index: 105444
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Alignment_m62F7812BAC5B016A9427A4DBAEC375CB06FFD81A (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16840,7 +16840,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Alignment_m62F7812B
 		return L_0;
 	}
 }
-// Method Definition Index: 105442
+// Method Definition Index: 105445
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_Alignment_m0E02CE1AFF08A2DB5A55211994DEEF7166AB519E (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16850,7 +16850,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_Alignment_m0E02CE1AFF0
 		return;
 	}
 }
-// Method Definition Index: 105443
+// Method Definition Index: 105446
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_objectForwardAxis_mAE62C5F9EF099EF60E7E067FC590FD2DD26D06C1 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16860,7 +16860,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_objectForwardAxis_m
 		return L_0;
 	}
 }
-// Method Definition Index: 105444
+// Method Definition Index: 105447
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_ObjectForwardAxis_m2800D3F591060524564AFF397447115A94CBD76A (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16869,7 +16869,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_ObjectForwardAxis_m
 		return L_0;
 	}
 }
-// Method Definition Index: 105445
+// Method Definition Index: 105448
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_ObjectForwardAxis_mC1B1D91E3176E58A26CE7177302A25FD7E0B3F9C (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16883,7 +16883,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_ObjectForwardAxis_mC1B
 		return;
 	}
 }
-// Method Definition Index: 105446
+// Method Definition Index: 105449
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_objectUpAxis_m9AD266E5B7CEFB803F013390735643BB924781C1 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16893,7 +16893,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_objectUpAxis_m9AD26
 		return L_0;
 	}
 }
-// Method Definition Index: 105447
+// Method Definition Index: 105450
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_ObjectUpAxis_mE8DCD49B5C5F62E605FE6450896B7C4C58BFFEB9 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16902,7 +16902,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_ObjectUpAxis_mE8DCD
 		return L_0;
 	}
 }
-// Method Definition Index: 105448
+// Method Definition Index: 105451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_ObjectUpAxis_mC4E887F1AF4D22B5FDB4AF3AA55C6C42A45E5223 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16916,7 +16916,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_ObjectUpAxis_mC4E887F1
 		return;
 	}
 }
-// Method Definition Index: 105449
+// Method Definition Index: 105452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_normalizedTime_m42A2FCE823211AC7D49036E6C105BD7A2C0FDFB1 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16926,7 +16926,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_normalizedTime_m42A2F
 		return L_0;
 	}
 }
-// Method Definition Index: 105450
+// Method Definition Index: 105453
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_NormalizedTime_m7D71FCB6606EB24806DEF8218AB4F00334FABE4D (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16935,7 +16935,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_NormalizedTime_m7D71F
 		return L_0;
 	}
 }
-// Method Definition Index: 105451
+// Method Definition Index: 105454
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_NormalizedTime_m9A8A7B1A72B402044F49B11FE36B796962F3CDEC (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -17013,7 +17013,7 @@ IL_005b:
 		return;
 	}
 }
-// Method Definition Index: 105452
+// Method Definition Index: 105455
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_elapsedTime_m6106C931F8E0EC4CC78CD00BEC53EB7366DA1C98 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17023,7 +17023,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_elapsedTime_m6106C931
 		return L_0;
 	}
 }
-// Method Definition Index: 105453
+// Method Definition Index: 105456
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_ElapsedTime_m8FA2E69676AA45F0B6CC3D116C191B5EA51C7C9D (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17032,7 +17032,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_ElapsedTime_m8FA2E696
 		return L_0;
 	}
 }
-// Method Definition Index: 105454
+// Method Definition Index: 105457
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_ElapsedTime_mF991633AF884D0AE17F6B8664C49C68C0AC8AF4E (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17047,7 +17047,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_ElapsedTime_mF991633AF
 		return;
 	}
 }
-// Method Definition Index: 105455
+// Method Definition Index: 105458
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_StartOffset_m14D79CAB7A601A76AA82AA9122A074630B91F0A8 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17056,7 +17056,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_StartOffset_m14D79CAB
 		return L_0;
 	}
 }
-// Method Definition Index: 105456
+// Method Definition Index: 105459
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_set_StartOffset_mABA22274A5C4A19EBBBE7E550D7E55DCF386BE4B (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17085,7 +17085,7 @@ IL_0013:
 		return;
 	}
 }
-// Method Definition Index: 105457
+// Method Definition Index: 105460
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_StartOffsetT_mAD451B8486D225E6159CE224E20542B5791EDD81 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17094,7 +17094,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_get_StartOffsetT_mAD451B8
 		return L_0;
 	}
 }
-// Method Definition Index: 105458
+// Method Definition Index: 105461
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineAnimate_get_isPlaying_m2FA2687DF835EE722C95BFCE6F598B79C8829479 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17104,7 +17104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineAnimate_get_isPlaying_m2FA2687DF83
 		return L_0;
 	}
 }
-// Method Definition Index: 105459
+// Method Definition Index: 105462
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineAnimate_get_IsPlaying_m10B9B9CE16098CC6514CBE5447F3EC241D2AE1BE (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17113,7 +17113,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineAnimate_get_IsPlaying_m10B9B9CE160
 		return L_0;
 	}
 }
-// Method Definition Index: 105460
+// Method Definition Index: 105463
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_add_onUpdated_m9A807CA754C3D46861C4EFC0B2BE35CD9B739B35 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, Action_2_t4CC6C3473A231203437E82ED7643ED6583B6E8FE* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17157,7 +17157,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 105461
+// Method Definition Index: 105464
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_remove_onUpdated_mD8A81BC263E05C31CC6C5454172281680E7B801C (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, Action_2_t4CC6C3473A231203437E82ED7643ED6583B6E8FE* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17201,7 +17201,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 105462
+// Method Definition Index: 105465
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_add_Updated_mF163F776F8A8734D3403329DA515E635DCB4A1DE (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, Action_2_t4CC6C3473A231203437E82ED7643ED6583B6E8FE* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17245,7 +17245,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 105463
+// Method Definition Index: 105466
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_remove_Updated_m9E51356FA3B6C3FB701783C2589777C7A6550DB5 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, Action_2_t4CC6C3473A231203437E82ED7643ED6583B6E8FE* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17289,7 +17289,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 105464
+// Method Definition Index: 105467
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_add_Completed_mB5DE8EF2DD242FE6C79A8AEBD00D8C6066309A39 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17333,7 +17333,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 105465
+// Method Definition Index: 105468
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_remove_Completed_m6C6DA6F4EFC7672350C456B848E75FAA8CE5B81C (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17377,7 +17377,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 105466
+// Method Definition Index: 105469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_Awake_m81BE0BEBE977D76B9A51678108301A92FE720ECA (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17389,7 +17389,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_Awake_m81BE0BEBE977D76B9A5
 		return;
 	}
 }
-// Method Definition Index: 105467
+// Method Definition Index: 105470
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_OnEnable_m5AAB47CEC66BCCA59DF2C6F0E173B2B24CCBC3C4 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17427,7 +17427,7 @@ IL_0032:
 		return;
 	}
 }
-// Method Definition Index: 105468
+// Method Definition Index: 105471
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_OnDisable_mFFB0F79EA4700768B1001A4973B8AFE1654B2387 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17446,7 +17446,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_OnDisable_mFFB0F79EA470076
 		return;
 	}
 }
-// Method Definition Index: 105469
+// Method Definition Index: 105472
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_OnValidate_m8FD678FBF4B811A5E5412AFA3A1EC084F61E3439 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17466,7 +17466,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_OnValidate_m8FD678FBF4B811
 		return;
 	}
 }
-// Method Definition Index: 105470
+// Method Definition Index: 105473
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_RecalculateAnimationParameters_mC9B11A8A9F2AD70FDCE940C871068028CA384064 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17531,7 +17531,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 105471
+// Method Definition Index: 105474
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineAnimate_IsNullOrEmptyContainer_mD1546229A31305332D449C3C17BE34080FB0F2F9 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17600,7 +17600,7 @@ IL_0034:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 105472
+// Method Definition Index: 105475
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_Play_m71B80FCFEC36F3413A6FB070F23B166EECB5A3B5 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17625,7 +17625,7 @@ IL_0009:
 		return;
 	}
 }
-// Method Definition Index: 105473
+// Method Definition Index: 105476
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_Pause_m815C276A78C1F2EE5D5CDD61E966C7833A5BD316 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17635,7 +17635,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_Pause_m815C276A78C1F2EE5D5
 		return;
 	}
 }
-// Method Definition Index: 105474
+// Method Definition Index: 105477
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_Restart_mD68AE0D7BFD6DEFF479C5FAD56DE9EA7167308D6 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, bool ___0_autoplay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17760,7 +17760,7 @@ IL_0085:
 		return;
 	}
 }
-// Method Definition Index: 105475
+// Method Definition Index: 105478
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_Update_m2EA5BD116587D1897BBED41443A99B8654F14721 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -17808,7 +17808,7 @@ IL_001e:
 		return;
 	}
 }
-// Method Definition Index: 105476
+// Method Definition Index: 105479
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_CalculateNormalizedTime_mA35CDD3DE57FBD6D02FC9D1F14E0FC1FDDA29DD1 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18133,7 +18133,7 @@ IL_017d:
 		return;
 	}
 }
-// Method Definition Index: 105477
+// Method Definition Index: 105480
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_UpdateEndReached_m421093B4F31D1BD4866E8553093899A90AD7F67B (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, float ___0_previousTime, float ___1_currentDuration, const RuntimeMethod* method) 
 {
 	{
@@ -18151,7 +18151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_UpdateEndReached_m421093B4
 		return;
 	}
 }
-// Method Definition Index: 105478
+// Method Definition Index: 105481
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_UpdateStartOffsetT_mFEDDF949F211025BBD1FBF0894BCB7DD2715C530 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18184,7 +18184,7 @@ IL_0028:
 		return;
 	}
 }
-// Method Definition Index: 105479
+// Method Definition Index: 105482
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_UpdateTransform_mFAAE21DE2288F8653D014697E98AD9BA94F1E16B (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18331,7 +18331,7 @@ IL_007e:
 		return;
 	}
 }
-// Method Definition Index: 105480
+// Method Definition Index: 105483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_EvaluatePositionAndRotation_m98A0A6BB5774C3E3587CA8BD60690B450F8FD1B7 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_position, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_rotation, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18608,7 +18608,7 @@ IL_01aa:
 		return;
 	}
 }
-// Method Definition Index: 105481
+// Method Definition Index: 105484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_CalculateDuration_m3CFDCCCD342BA7FD054C017A760D13ADB91CC6C2 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18701,7 +18701,7 @@ IL_007b:
 		return;
 	}
 }
-// Method Definition Index: 105482
+// Method Definition Index: 105485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_CalculateMaxSpeed_m27ECACBAF716020AE8B85ABB3824C06637C26C0C (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18794,7 +18794,7 @@ IL_007b:
 		return;
 	}
 }
-// Method Definition Index: 105483
+// Method Definition Index: 105486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_RebuildSplinePath_mE5D7B7B08C795D4045390DD3B0A44E5A057DA1AC (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18868,7 +18868,7 @@ IL_0044:
 		return;
 	}
 }
-// Method Definition Index: 105484
+// Method Definition Index: 105487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineAnimate_SetObjectAlignAxis_mF50BC9F21262504900526F362AFAC20E0040D03F (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, int32_t ___0_newValue, int32_t* ___1_targetAxis, int32_t ___2_otherAxis, const RuntimeMethod* method) 
 {
 	{
@@ -18916,7 +18916,7 @@ IL_0018:
 		return L_10;
 	}
 }
-// Method Definition Index: 105485
+// Method Definition Index: 105488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_OnSplineChange_m022676D680244D197B74BBF78311D507A3247812 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, int32_t ___1_knotIndex, int32_t ___2_modificationType, const RuntimeMethod* method) 
 {
 	{
@@ -18926,7 +18926,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate_OnSplineChange_m022676D680
 		return;
 	}
 }
-// Method Definition Index: 105486
+// Method Definition Index: 105489
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_GetLoopInterpolation_m47ED2228B90DF2A4CC6A8973D06E955287F96918 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, bool ___0_offset, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -18998,7 +18998,7 @@ IL_0038:
 		return L_9;
 	}
 }
-// Method Definition Index: 105487
+// Method Definition Index: 105490
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_EaseInQuadratic_mC15B7AE9A8FC9807C9758089FDBEC4E23F3E8761 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, float ___0_t, const RuntimeMethod* method) 
 {
 	{
@@ -19008,7 +19008,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_EaseInQuadratic_mC15B7AE9
 		return ((float)il2cpp_codegen_multiply(L_0, L_1));
 	}
 }
-// Method Definition Index: 105488
+// Method Definition Index: 105491
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_EaseOutQuadratic_m184076132C086834CF9C481A59C251C9DCBA3532 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, float ___0_t, const RuntimeMethod* method) 
 {
 	{
@@ -19018,7 +19018,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_EaseOutQuadratic_m1840761
 		return ((float)il2cpp_codegen_multiply(L_0, ((float)il2cpp_codegen_subtract((2.0f), L_1))));
 	}
 }
-// Method Definition Index: 105489
+// Method Definition Index: 105492
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineAnimate_EaseInOutQuadratic_mD45A6094361D63FEBEF1A6839FF6A0C0F1FB61E1 (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, float ___0_t, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -19048,7 +19048,7 @@ IL_0022:
 		return L_5;
 	}
 }
-// Method Definition Index: 105490
+// Method Definition Index: 105493
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate__ctor_m9639B5E7048BAD441429A5D1FCAC224F649D1D9C (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19072,7 +19072,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate__ctor_m9639B5E7048BAD44142
 		return;
 	}
 }
-// Method Definition Index: 105491
+// Method Definition Index: 105494
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate__cctor_m9D389B317EF44AA729FE1C8CCF658DDAF68D5B76 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19129,7 +19129,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineAnimate__cctor_m9D389B317EF44AA729
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105492
+// Method Definition Index: 105495
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E SplineComponent_GetAxis_mDE292098B35A1589522842060B42F92CDA369A02 (SplineComponent_t9EC6F06E1C7AAA02A0300253479CE0195B3889C5* __this, int32_t ___0_axis, const RuntimeMethod* method) 
 {
 	{
@@ -19142,7 +19142,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_3;
 	}
 }
-// Method Definition Index: 105493
+// Method Definition Index: 105496
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineComponent__ctor_mEEE754B48651A0F312EA70605809B230F8AC1B16 (SplineComponent_t9EC6F06E1C7AAA02A0300253479CE0195B3889C5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19206,7 +19206,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineComponent__ctor_mEEE754B48651A0F31
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105494
+// Method Definition Index: 105497
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_add_SplineAdded_m2A588B4AE632F4FF44C34304DD43E90B78B18A33 (Action_2_tAA89C72765AA04916FA681DF3CDA005CB52C9583* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19252,7 +19252,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 105495
+// Method Definition Index: 105498
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_remove_SplineAdded_m04AA622DB167729EAFB40684C24F831ED52FF75B (Action_2_tAA89C72765AA04916FA681DF3CDA005CB52C9583* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19298,7 +19298,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 105496
+// Method Definition Index: 105499
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_add_SplineRemoved_mBF6A5F7B163DB7D6F5E68D359707B7AD48DE68E6 (Action_2_tAA89C72765AA04916FA681DF3CDA005CB52C9583* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19344,7 +19344,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 105497
+// Method Definition Index: 105500
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_remove_SplineRemoved_mDB2FEBCCF163B6C0AC891E0CD4F01FAAAEA4988E (Action_2_tAA89C72765AA04916FA681DF3CDA005CB52C9583* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19390,7 +19390,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 105498
+// Method Definition Index: 105501
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_add_SplineReordered_m4E78E2E6C6EEC6A1F35499863E550C9B42B115C9 (Action_3_t0F013A6C0CD6A36F02502CE613BA10844E090AF5* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19436,7 +19436,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 105499
+// Method Definition Index: 105502
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_remove_SplineReordered_mDD2AFD712E74B176D412CA153C94BA69804131F0 (Action_3_t0F013A6C0CD6A36F02502CE613BA10844E090AF5* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19482,7 +19482,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 105500
+// Method Definition Index: 105503
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineContainer_get_Splines_m436AE59D526EC597F3EC8F0B0454F9A64EEF7F77 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19523,7 +19523,7 @@ IL_001e:
 		return G_B2_0;
 	}
 }
-// Method Definition Index: 105501
+// Method Definition Index: 105504
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_set_Splines_m90498594C12F41154102FF342DA295C5621E7BBD (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20079,7 +20079,7 @@ IL_022c:
 		return;
 	}
 }
-// Method Definition Index: 105502
+// Method Definition Index: 105505
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineContainer_IndexOf_m73F04B4EB156B8AA823C04089606BE595F913A3B (RuntimeObject* ___0_self, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___1_elementToFind, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20142,7 +20142,7 @@ IL_0014:
 		return (-1);
 	}
 }
-// Method Definition Index: 105503
+// Method Definition Index: 105506
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* SplineContainer_get_KnotLinkCollection_mBC2EB1AD4AD0208B484BF5E9041356A532BF87C6 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20151,7 +20151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KnotLinkCollection_t0B1102E401A9F014A6B8C0BF0
 		return L_0;
 	}
 }
-// Method Definition Index: 105504
+// Method Definition Index: 105507
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineContainer_get_Item_m18C3254B90E943F8ED7FEFA4DB78679AFC51FB9F (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -20164,7 +20164,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFE
 		return L_3;
 	}
 }
-// Method Definition Index: 105505
+// Method Definition Index: 105508
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_Finalize_m8673B027C766527D8F0CB157C9B459563B5A5446 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20195,7 +20195,7 @@ IL_0009:
 		return;
 	}
 }
-// Method Definition Index: 105506
+// Method Definition Index: 105509
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_OnEnable_m3A02E5C5D54C59A9DE374EBDC7ED9FA8919745A8 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20214,7 +20214,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_OnEnable_m3A02E5C5D54C59
 		return;
 	}
 }
-// Method Definition Index: 105507
+// Method Definition Index: 105510
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_OnDisable_m63C34CC0B1B9E7D6E693DE4A30794F4EBEB2E224 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20233,7 +20233,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_OnDisable_m63C34CC0B1B9E
 		return;
 	}
 }
-// Method Definition Index: 105508
+// Method Definition Index: 105511
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_OnDestroy_m4896A1073D7CDB06FBD234AF57E96534E77A96B6 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20243,7 +20243,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_OnDestroy_m4896A1073D7CD
 		return;
 	}
 }
-// Method Definition Index: 105509
+// Method Definition Index: 105512
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_Warmup_mD060F0862BEA4205E191A27069B3645782C12AC7 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20304,7 +20304,7 @@ IL_0023:
 		return;
 	}
 }
-// Method Definition Index: 105510
+// Method Definition Index: 105513
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_ClearCaches_mFCD3954DD1259445E4003F3BE5DD5535B4F8C17D (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20334,7 +20334,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_ClearCaches_mFCD3954DD12
 		return;
 	}
 }
-// Method Definition Index: 105511
+// Method Definition Index: 105514
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_DisposeNativeSplinesCache_m77BDB7E25BAFC017525CA0B22EDB0534197F440A (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20421,7 +20421,7 @@ IL_003e:
 		return;
 	}
 }
-// Method Definition Index: 105512
+// Method Definition Index: 105515
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_OnSplineChanged_m297E7C58808DFF8CA496CD45920FAA15A304F3FC (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, int32_t ___1_index, int32_t ___2_modificationType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20547,7 +20547,7 @@ IL_006e:
 		return;
 	}
 }
-// Method Definition Index: 105513
+// Method Definition Index: 105516
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_OnKnotModified_m76C358866E6427DF7C5EE8C9C4C1F55B938FF052 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20588,7 +20588,7 @@ IL_001e:
 		return;
 	}
 }
-// Method Definition Index: 105514
+// Method Definition Index: 105517
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineContainer_get_IsNonUniformlyScaled_m6B3E17C7FCD5891B29941CF24F05B720E1A175F2 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20610,7 +20610,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineContainer_get_IsNonUniformlyScaled
 		return (bool)((((int32_t)L_6) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 105515
+// Method Definition Index: 105518
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineContainer_get_Spline_m7029D34D27F67B91152B2D1FA1ABDDC1FE3CA1AB (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20635,7 +20635,7 @@ IL_000b:
 		return L_3;
 	}
 }
-// Method Definition Index: 105516
+// Method Definition Index: 105519
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_set_Spline_m2F50C26D7C8272CCD9C98BD9537554F818F6E8EE (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -20662,7 +20662,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 105517
+// Method Definition Index: 105520
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineContainer_Evaluate_mC05A1E24916A25DDEEE68A39F1ACD7D8C60002F6 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, float ___0_t, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___1_position, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___2_tangent, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___3_upVector, const RuntimeMethod* method) 
 {
 	{
@@ -20676,7 +20676,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineContainer_Evaluate_mC05A1E24916A25
 		return L_4;
 	}
 }
-// Method Definition Index: 105518
+// Method Definition Index: 105521
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineContainer_Evaluate_mDFD216A18D0A2BADCD875A6B7BDE355F9E40E608 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, int32_t ___0_splineIndex, float ___1_t, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___2_position, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___3_tangent, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___4_upVector, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20701,7 +20701,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineContainer_Evaluate_mDFD216A18D0A2B
 		return L_8;
 	}
 }
-// Method Definition Index: 105520
+// Method Definition Index: 105523
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E SplineContainer_EvaluatePosition_m5D376C35BAF7E999403ACBDA82DC28CA45A7EE52 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, float ___0_t, const RuntimeMethod* method) 
 {
 	{
@@ -20712,7 +20712,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_1;
 	}
 }
-// Method Definition Index: 105521
+// Method Definition Index: 105524
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E SplineContainer_EvaluatePosition_m8E70656D386D0B4050169BAF42E6B8C7FF34CFD4 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, int32_t ___0_splineIndex, float ___1_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20734,7 +20734,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_5;
 	}
 }
-// Method Definition Index: 105523
+// Method Definition Index: 105526
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E SplineContainer_EvaluateTangent_m6B54F4213DCACBE9320964CC27B775AFEAFE9369 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, float ___0_t, const RuntimeMethod* method) 
 {
 	{
@@ -20745,7 +20745,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_1;
 	}
 }
-// Method Definition Index: 105524
+// Method Definition Index: 105527
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E SplineContainer_EvaluateTangent_m25A3456AFD2897ADB6B6EF92922B7E7535740FCF (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, int32_t ___0_splineIndex, float ___1_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20767,7 +20767,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_5;
 	}
 }
-// Method Definition Index: 105526
+// Method Definition Index: 105529
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E SplineContainer_EvaluateUpVector_mFACF694C89F2AE91CEBF47F1BEF3716E235ED927 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, float ___0_t, const RuntimeMethod* method) 
 {
 	{
@@ -20778,7 +20778,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_1;
 	}
 }
-// Method Definition Index: 105527
+// Method Definition Index: 105530
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E SplineContainer_EvaluateUpVector_m5A32895E1AEC93EE94DDDE419137276271064F0E (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, int32_t ___0_splineIndex, float ___1_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20800,7 +20800,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_5;
 	}
 }
-// Method Definition Index: 105529
+// Method Definition Index: 105532
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E SplineContainer_EvaluateAcceleration_mB9A784E7FB7BD8CB46E303DE5399EF5A72023F73 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, float ___0_t, const RuntimeMethod* method) 
 {
 	{
@@ -20811,7 +20811,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_1;
 	}
 }
-// Method Definition Index: 105530
+// Method Definition Index: 105533
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E SplineContainer_EvaluateAcceleration_m22785C0665D26C86298234BB32A9CEB2C50BB3A3 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, int32_t ___0_splineIndex, float ___1_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20833,7 +20833,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		return L_5;
 	}
 }
-// Method Definition Index: 105532
+// Method Definition Index: 105535
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineContainer_CalculateLength_mEA0C49EBF4B7490732E1A30D1B188B09CCB9337B (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20843,7 +20843,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineContainer_CalculateLength_mEA0C49
 		return L_0;
 	}
 }
-// Method Definition Index: 105533
+// Method Definition Index: 105536
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineContainer_CalculateLength_mDC00BD74D458C0C21B038B1A525187AA3AAA986A (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, int32_t ___0_splineIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20871,7 +20871,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineContainer_CalculateLength_mDC00BD
 		return L_7;
 	}
 }
-// Method Definition Index: 105534
+// Method Definition Index: 105537
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_OnBeforeSerialize_m6BAC7C338B1EF74D802D99EC4A4C7CCA11589852 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20879,7 +20879,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_OnBeforeSerialize_m6BAC7
 		return;
 	}
 }
-// Method Definition Index: 105535
+// Method Definition Index: 105538
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer_OnAfterDeserialize_mCDFFFA75C56E0630E6D7B28E4F9C4ABA0980E155 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21083,7 +21083,7 @@ IL_00c9:
 		return;
 	}
 }
-// Method Definition Index: 105537
+// Method Definition Index: 105540
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer__ctor_m26A95C21DDC590929A1EF35C638EEE7F6A2599FC (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21144,7 +21144,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer__ctor_m26A95C21DDC590929
 		return;
 	}
 }
-// Method Definition Index: 105538
+// Method Definition Index: 105541
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineContainer__cctor_m7AD617617F8B7A3E00FFE9AD5555D861CFF5DBD1 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21238,7 +21238,7 @@ IL2CPP_EXTERN_C void SplineToNative_t955EDC9C3204A76BF229569169C9D5D0128D71D7_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105539
+// Method Definition Index: 105542
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass22_0__ctor_mCE62580E3833F4083D3BBE2EB627E218DE7D9DF1 (U3CU3Ec__DisplayClass22_0_t69D302359844C2F75A21EF2A3E40E0F5895BF840* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21247,7 +21247,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass22_0__ctor_mCE62580
 		return;
 	}
 }
-// Method Definition Index: 105540
+// Method Definition Index: 105543
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass22_0_U3Cset_SplinesU3Eb__0_mCF2223B633AD468AABB13CA7B215BA4E71F12D39 (U3CU3Ec__DisplayClass22_0_t69D302359844C2F75A21EF2A3E40E0F5895BF840* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21283,7 +21283,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass22_0_U3Cset_Splines
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105612
+// Method Definition Index: 105615
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineDataHandleAttribute__ctor_m4165FBB55D5C12B6C08CEE859542787531D9CE96 (SplineDataHandleAttribute_t0E93B931D322341782CA1D8AC87F6305D78117C3* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21300,7 +21300,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineDataHandleAttribute__ctor_m4165FBB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105613
+// Method Definition Index: 105616
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_get_CanCapEnds_mF75B5DAFCF0C886FC2AD5CFF426C8C30FA739E82 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21309,7 +21309,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_get_CanCapEnds_mF75B5DAFCF
 		return L_0;
 	}
 }
-// Method Definition Index: 105614
+// Method Definition Index: 105617
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineExtrude_get_Shape_mA8E6BC488147BB57594908F31AEA0CA7F537BF3F (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21318,7 +21318,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineExtrude_get_Shape_mA8E6B
 		return L_0;
 	}
 }
-// Method Definition Index: 105615
+// Method Definition Index: 105618
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_Shape_m87409FABE8928E13C7637E2B634E448115812362 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -21329,7 +21329,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_Shape_m87409FABE8928E1
 		return;
 	}
 }
-// Method Definition Index: 105616
+// Method Definition Index: 105619
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* SplineExtrude_get_container_mB049A95E31DFA53F4B397A19B566A110DFCE63E0 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21339,7 +21339,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3AD
 		return L_0;
 	}
 }
-// Method Definition Index: 105617
+// Method Definition Index: 105620
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* SplineExtrude_get_Container_m87DC3F428BFAED06FECFF81365359B61E3E61D29 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21348,7 +21348,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3AD
 		return L_0;
 	}
 }
-// Method Definition Index: 105618
+// Method Definition Index: 105621
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_Container_m9F3026DC80DB8B84FD0F9B7024279A38AC00E6E6 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -21359,7 +21359,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_Container_m9F3026DC80D
 		return;
 	}
 }
-// Method Definition Index: 105619
+// Method Definition Index: 105622
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_get_rebuildOnSplineChange_m20E8EB7E21C2643429568A25A77D870B68ECD845 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21369,7 +21369,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_get_rebuildOnSplineChange_
 		return L_0;
 	}
 }
-// Method Definition Index: 105620
+// Method Definition Index: 105623
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_get_RebuildOnSplineChange_mE1ED628385AACC109E19098843F5475786A92E8C (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21378,7 +21378,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_get_RebuildOnSplineChange_
 		return L_0;
 	}
 }
-// Method Definition Index: 105621
+// Method Definition Index: 105624
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_RebuildOnSplineChange_m05B98DBCB55F7CC841F073DCDE6FF09385981AF8 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -21404,7 +21404,7 @@ IL_0011:
 		return;
 	}
 }
-// Method Definition Index: 105622
+// Method Definition Index: 105625
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineExtrude_get_rebuildFrequency_m486A0DF24792469D64A55272EDDA0BAB82D728D6 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21414,7 +21414,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineExtrude_get_rebuildFrequency_m4
 		return L_0;
 	}
 }
-// Method Definition Index: 105623
+// Method Definition Index: 105626
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineExtrude_get_RebuildFrequency_m1BA01A6E2993AE85C1F9C8F97E0625E168940C6E (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21423,7 +21423,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineExtrude_get_RebuildFrequency_m1
 		return L_0;
 	}
 }
-// Method Definition Index: 105624
+// Method Definition Index: 105627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_RebuildFrequency_m8544628AFA2135AF2E1E9CB1ABB26DC09ECB9EAE (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -21435,7 +21435,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_RebuildFrequency_m8544
 		return;
 	}
 }
-// Method Definition Index: 105625
+// Method Definition Index: 105628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineExtrude_get_sides_m7D44C9462721999774A81C6223707AF8EC7211B0 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21445,7 +21445,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineExtrude_get_sides_m7D44C9462721
 		return L_0;
 	}
 }
-// Method Definition Index: 105626
+// Method Definition Index: 105629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineExtrude_get_Sides_m6C0BAA3FC76CF80906A7F713D4DBDE6780BB747A (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21454,7 +21454,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineExtrude_get_Sides_m6C0BAA3FC76C
 		return L_0;
 	}
 }
-// Method Definition Index: 105627
+// Method Definition Index: 105630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_Sides_mD317D280DA797401D1AAC8E9B259CE3AFA4AA24A (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21499,7 +21499,7 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 105628
+// Method Definition Index: 105631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineExtrude_get_segmentsPerUnit_m84E5A02809C3FB5EEF158097A3DE97466EF7B8B0 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21509,7 +21509,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineExtrude_get_segmentsPerUnit_m84E5
 		return L_0;
 	}
 }
-// Method Definition Index: 105629
+// Method Definition Index: 105632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineExtrude_get_SegmentsPerUnit_m93C871118058AA59A490A91F44188102DAB92719 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21518,7 +21518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineExtrude_get_SegmentsPerUnit_m93C8
 		return L_0;
 	}
 }
-// Method Definition Index: 105630
+// Method Definition Index: 105633
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_SegmentsPerUnit_m9E8393B4E433619A17078436D91F88E4B896CDD6 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -21530,7 +21530,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_SegmentsPerUnit_m9E839
 		return;
 	}
 }
-// Method Definition Index: 105631
+// Method Definition Index: 105634
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_get_capped_m9FF9C88E4E772D3F7D3DD1848BA903FB42FB1BB1 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21540,7 +21540,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_get_capped_m9FF9C88E4E772D
 		return L_0;
 	}
 }
-// Method Definition Index: 105632
+// Method Definition Index: 105635
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_get_Capped_m4A9049AFD83EF27D6511428F3B10F4AB3A96E13F (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21549,7 +21549,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_get_Capped_m4A9049AFD83EF2
 		return L_0;
 	}
 }
-// Method Definition Index: 105633
+// Method Definition Index: 105636
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_Capped_mEA9BC0738C1DF9FC452912D236871A64AB3641D0 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -21559,7 +21559,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_Capped_mEA9BC0738C1DF9
 		return;
 	}
 }
-// Method Definition Index: 105634
+// Method Definition Index: 105637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineExtrude_get_radius_m236E0F3C2061739D77BAA883AFA784D6E0FF3ED9 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21569,7 +21569,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineExtrude_get_radius_m236E0F3C20617
 		return L_0;
 	}
 }
-// Method Definition Index: 105635
+// Method Definition Index: 105638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineExtrude_get_Radius_m2321E240BA817FF7F9407134A7D9EC55CBCCEABF (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21578,7 +21578,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineExtrude_get_Radius_m2321E240BA817
 		return L_0;
 	}
 }
-// Method Definition Index: 105636
+// Method Definition Index: 105639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_Radius_m783D76FE1CA211941C40CB110E95627B35A1EE50 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -21590,7 +21590,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_Radius_m783D76FE1CA211
 		return;
 	}
 }
-// Method Definition Index: 105637
+// Method Definition Index: 105640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 SplineExtrude_get_range_m35CD300483CDE97B43891E6243252765BCDF8661 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21600,7 +21600,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 		return L_0;
 	}
 }
-// Method Definition Index: 105638
+// Method Definition Index: 105641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 SplineExtrude_get_Range_mF4E61031E0FEB76FCBBC67FA15FA72EFC045FFF7 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21609,7 +21609,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 		return L_0;
 	}
 }
-// Method Definition Index: 105639
+// Method Definition Index: 105642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_Range_m151AB577FE98FF47B836A03AEA483966FEACF021 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -21633,7 +21633,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_Range_m151AB577FE98FF4
 		return;
 	}
 }
-// Method Definition Index: 105640
+// Method Definition Index: 105643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_get_FlipNormals_mAD38A8446AF593586926940849AF766B59635FDD (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21642,7 +21642,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_get_FlipNormals_mAD38A8446
 		return L_0;
 	}
 }
-// Method Definition Index: 105641
+// Method Definition Index: 105644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_FlipNormals_m639942003A000F31D689B8620511D019705F368D (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -21652,7 +21652,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_FlipNormals_m639942003
 		return;
 	}
 }
-// Method Definition Index: 105642
+// Method Definition Index: 105645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* SplineExtrude_get_targetMesh_m4DE5A7E824851717B44DAB2160ED995ECCACD596 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21661,7 +21661,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D
 		return L_0;
 	}
 }
-// Method Definition Index: 105643
+// Method Definition Index: 105646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_set_targetMesh_m673BB660C68CE22DF74CF8C8E7B3212991816005 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21703,7 +21703,7 @@ IL_000f:
 		return;
 	}
 }
-// Method Definition Index: 105644
+// Method Definition Index: 105647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineExtrude_get_spline_m5FA8424C2DBB09A61571B4C1BBE089B1EEF50D9E (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21713,7 +21713,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFE
 		return L_0;
 	}
 }
-// Method Definition Index: 105645
+// Method Definition Index: 105648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineExtrude_get_Spline_m9A92A4B14C103F364066661AA3AC16072EA2EFF1 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* G_B2_0 = NULL;
@@ -21741,7 +21741,7 @@ IL_000c:
 		return L_2;
 	}
 }
-// Method Definition Index: 105646
+// Method Definition Index: 105649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineExtrude_get_Splines_m23554598607BBDF88164BE7EA773C954039F4283 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* G_B2_0 = NULL;
@@ -21769,7 +21769,7 @@ IL_000c:
 		return L_2;
 	}
 }
-// Method Definition Index: 105647
+// Method Definition Index: 105650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_Reset_mFFE85CCA7A8B4412561052D43F9A5C6833D155C3 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21840,7 +21840,7 @@ IL_0043:
 		return;
 	}
 }
-// Method Definition Index: 105648
+// Method Definition Index: 105651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineExtrude_IsNullOrEmptyContainer_m52B9D0F1A09F964431962B408AB83DE1AA25336F (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21888,7 +21888,7 @@ IL_002f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 105649
+// Method Definition Index: 105652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_SetSplineContainerOnGO_m1198F26A13A34BFDEFE7BF8513934B3BE80922B9 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21941,7 +21941,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 105650
+// Method Definition Index: 105653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_OnEnable_mE02535C8E4CCB0C52483184DDD8E9CD628EC3BA1 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21977,7 +21977,7 @@ IL_0025:
 		return;
 	}
 }
-// Method Definition Index: 105651
+// Method Definition Index: 105654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_OnDisable_m696CD07A6CF121889A11DE03136A8873E546C253 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21998,7 +21998,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_OnDisable_m696CD07A6CF1218
 		return;
 	}
 }
-// Method Definition Index: 105652
+// Method Definition Index: 105655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_OnSplineChanged_m73293AE88E8AD486CE5B81BD7B03120CEE261E2F (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, int32_t ___1_knotIndex, int32_t ___2_modificationType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22106,7 +22106,7 @@ IL_004d:
 		return;
 	}
 }
-// Method Definition Index: 105653
+// Method Definition Index: 105656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_Update_mCA72704D7043FEE62364EF12716B154C1B4DC15D (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22137,7 +22137,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 105654
+// Method Definition Index: 105657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_EnsureMeshExists_m60F6F58D1CD3F86D9264BC9CBCD2AEF16125DA99 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22226,7 +22226,7 @@ IL_006a:
 		return;
 	}
 }
-// Method Definition Index: 105655
+// Method Definition Index: 105658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_CleanupMesh_m3039D6C5A06558A17754E200D51C4E8359BC6464 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22286,7 +22286,7 @@ IL_0036:
 		return;
 	}
 }
-// Method Definition Index: 105656
+// Method Definition Index: 105659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_Rebuild_m2CD2982395932983627DCC03CD15AEDF141B4FB3 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22615,7 +22615,7 @@ IL_01dd:
 		return;
 	}
 }
-// Method Definition Index: 105657
+// Method Definition Index: 105660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude_AutosmoothNormals_mE1E1D409CB7D9D72FE729035192B74B093551CA6 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23125,7 +23125,7 @@ IL_0201:
 		return;
 	}
 }
-// Method Definition Index: 105658
+// Method Definition Index: 105661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* SplineExtrude_CreateMeshAsset_m3D46CC073DDD7006A91D583EF5764ED0F8CF81D2 (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23148,7 +23148,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D
 		return L_1;
 	}
 }
-// Method Definition Index: 105659
+// Method Definition Index: 105662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude__ctor_m51BC1BB8BF5E17F5C44879A2130E66DF9CB8908A (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23177,7 +23177,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude__ctor_m51BC1BB8BF5E17F5C44
 		return;
 	}
 }
-// Method Definition Index: 105660
+// Method Definition Index: 105663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude__cctor_m88244185C681AA8E47DA6F7A39F07D8F15DC4F79 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23202,7 +23202,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineExtrude__cctor_m88244185C681AA8E47
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105661
+// Method Definition Index: 105664
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineFactory_CreateLinear_mAE1200CE1E1765C549E3984ECB87A8F044CAFDA9 (RuntimeObject* ___0_positions, bool ___1_closed, const RuntimeMethod* method) 
 {
 	{
@@ -23214,7 +23214,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFE
 		return L_2;
 	}
 }
-// Method Definition Index: 105662
+// Method Definition Index: 105665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineFactory_CreateLinear_mD202918362F38EACBB47A29638B6682A29F279D2 (RuntimeObject* ___0_positions, RuntimeObject* ___1_rotations, bool ___2_closed, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23332,7 +23332,7 @@ IL_0053:
 		return L_24;
 	}
 }
-// Method Definition Index: 105663
+// Method Definition Index: 105666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineFactory_CreateCatmullRom_mE4CADF62F9AEFBCF340210B14B414122782E35A2 (RuntimeObject* ___0_positions, bool ___1_closed, const RuntimeMethod* method) 
 {
 	{
@@ -23344,7 +23344,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFE
 		return L_2;
 	}
 }
-// Method Definition Index: 105664
+// Method Definition Index: 105667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineFactory_CreateCatmullRom_m75197740D5F943102E8CFE41AEDFA857D7DB6D61 (RuntimeObject* ___0_positions, RuntimeObject* ___1_rotations, bool ___2_closed, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23502,7 +23502,7 @@ IL_0091:
 		return L_45;
 	}
 }
-// Method Definition Index: 105665
+// Method Definition Index: 105668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineFactory_CreateRoundedSquare_m11D0B2A779A2166A7190B11A24E98DAAEC5DBF75 (float ___0_radius, float ___1_rounding, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23674,7 +23674,7 @@ IL_0198:
 		return L_60;
 	}
 }
-// Method Definition Index: 105666
+// Method Definition Index: 105669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineFactory_CreateHelix_m5951750A2EF2411A76BE6729C7F64F8D31E51D9A (float ___0_radius, float ___1_height, int32_t ___2_revolutions, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24014,7 +24014,7 @@ IL_02c2:
 		return L_147;
 	}
 }
-// Method Definition Index: 105667
+// Method Definition Index: 105670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineFactory_CreateRoundedCornerSquare_m1B3324904A44E994D848AA7F87BD0B26EAE77DEA (float ___0_size, float ___1_cornerRadius, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24232,7 +24232,7 @@ IL_01a8:
 		return L_70;
 	}
 }
-// Method Definition Index: 105668
+// Method Definition Index: 105671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineFactory_CreateSquare_m81A00446AA9542D8E2DBB201C2265D50032EAF6A (float ___0_size, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24305,7 +24305,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFE
 		return L_21;
 	}
 }
-// Method Definition Index: 105669
+// Method Definition Index: 105672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineFactory_CreateCircle_m1B4E59F6E0BAF5F1053200AFD18A5FB83CEFD21F (float ___0_radius, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24395,7 +24395,7 @@ IL_0072:
 		return L_21;
 	}
 }
-// Method Definition Index: 105670
+// Method Definition Index: 105673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineFactory_CreatePolygon_m8502FD8ED7A8FD44D1FA67FAEAC7558C3E45CD7B (float ___0_edgeSize, int32_t ___1_sides, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24487,7 +24487,7 @@ IL_0076:
 		return L_24;
 	}
 }
-// Method Definition Index: 105671
+// Method Definition Index: 105674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineFactory_CreateStarPolygon_m0056525A14B0BF513E561FE586EF5A0326C5E18B (float ___0_edgeSize, int32_t ___1_corners, float ___2_concavity, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24739,7 +24739,7 @@ IL2CPP_EXTERN_C void SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D_marsha
 IL2CPP_EXTERN_C void SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D_marshal_com_cleanup(SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 105672
+// Method Definition Index: 105675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* SplineInfo_get_Object_m2275897E607B20A43F8452A125577509FB3B4F9C (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24757,7 +24757,7 @@ IL2CPP_EXTERN_C  Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* SplineInfo_ge
 	_returnValue = SplineInfo_get_Object_m2275897E607B20A43F8452A125577509FB3B4F9C_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105673
+// Method Definition Index: 105676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineInfo_get_Container_m2969B0DD7FF8BBB0A999A0DFCF624E6508BEDE80 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24798,7 +24798,7 @@ IL2CPP_EXTERN_C  RuntimeObject* SplineInfo_get_Container_m2969B0DD7FF8BBB0A999A0
 	_returnValue = SplineInfo_get_Container_m2969B0DD7FF8BBB0A999A0DFCF624E6508BEDE80(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105674
+// Method Definition Index: 105677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInfo_set_Container_m823ECA9DE50B056073EDEC000839127163826C64 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -24816,7 +24816,7 @@ IL2CPP_EXTERN_C  void SplineInfo_set_Container_m823ECA9DE50B056073EDEC0008391271
 	_thisAdjusted = reinterpret_cast<SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D*>(__this + _offset);
 	SplineInfo_set_Container_m823ECA9DE50B056073EDEC000839127163826C64_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 105675
+// Method Definition Index: 105678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* SplineInfo_get_Transform_m6331386FB6B23245ABFE2C2394C68CD329DCC3CB (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24859,7 +24859,7 @@ IL2CPP_EXTERN_C  Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* SplineInfo
 	_returnValue = SplineInfo_get_Transform_m6331386FB6B23245ABFE2C2394C68CD329DCC3CB(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105676
+// Method Definition Index: 105679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineInfo_get_Spline_m9F5B7F9C1AB780C8F67EE8618B245021AF8453D3 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24935,7 +24935,7 @@ IL2CPP_EXTERN_C  Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineInfo_ge
 	_returnValue = SplineInfo_get_Spline_m9F5B7F9C1AB780C8F67EE8618B245021AF8453D3(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105677
+// Method Definition Index: 105680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInfo_get_Index_mBE6EBFD07ECB8527D1EA0FB464BA7063A674A415 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24953,7 +24953,7 @@ IL2CPP_EXTERN_C  int32_t SplineInfo_get_Index_mBE6EBFD07ECB8527D1EA0FB464BA7063A
 	_returnValue = SplineInfo_get_Index_mBE6EBFD07ECB8527D1EA0FB464BA7063A674A415_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105678
+// Method Definition Index: 105681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInfo_set_Index_m948DC3F7FA6624A418487C0EBE83BE922167B153 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -24970,7 +24970,7 @@ IL2CPP_EXTERN_C  void SplineInfo_set_Index_m948DC3F7FA6624A418487C0EBE83BE922167
 	_thisAdjusted = reinterpret_cast<SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D*>(__this + _offset);
 	SplineInfo_set_Index_m948DC3F7FA6624A418487C0EBE83BE922167B153_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 105679
+// Method Definition Index: 105682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 SplineInfo_get_LocalToWorld_m9D644541D8AA28316A2C95BA5B9C3603B0166D2D (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25018,7 +25018,7 @@ IL2CPP_EXTERN_C  float4x4_t7EDD16F7F57DC7F61A6302535F7C19FB97915DF2 SplineInfo_g
 	_returnValue = SplineInfo_get_LocalToWorld_m9D644541D8AA28316A2C95BA5B9C3603B0166D2D(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105680
+// Method Definition Index: 105683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInfo__ctor_mC0BBD2BB4E6C25F28C4C87BF7F578E642AA8C007 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, RuntimeObject* ___0_container, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25050,7 +25050,7 @@ IL2CPP_EXTERN_C  void SplineInfo__ctor_mC0BBD2BB4E6C25F28C4C87BF7F578E642AA8C007
 	_thisAdjusted = reinterpret_cast<SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D*>(__this + _offset);
 	SplineInfo__ctor_mC0BBD2BB4E6C25F28C4C87BF7F578E642AA8C007(_thisAdjusted, ___0_container, ___1_index, method);
 }
-// Method Definition Index: 105681
+// Method Definition Index: 105684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineInfo_Equals_m78F5D2AC125FB3F77D311E6E8473A9D45E837CED (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D ___0_other, const RuntimeMethod* method) 
 {
 	{
@@ -25088,7 +25088,7 @@ IL2CPP_EXTERN_C  bool SplineInfo_Equals_m78F5D2AC125FB3F77D311E6E8473A9D45E837CE
 	_returnValue = SplineInfo_Equals_m78F5D2AC125FB3F77D311E6E8473A9D45E837CED(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 105682
+// Method Definition Index: 105685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineInfo_Equals_m7126ABC3C6C4114C55A7585ABFD2C12310EB77F4 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25144,7 +25144,7 @@ IL2CPP_EXTERN_C  bool SplineInfo_Equals_m7126ABC3C6C4114C55A7585ABFD2C12310EB77F
 	_returnValue = SplineInfo_Equals_m7126ABC3C6C4114C55A7585ABFD2C12310EB77F4(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 105683
+// Method Definition Index: 105686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInfo_GetHashCode_m544D4BA67A80D5D6046ACDB99A44A8B86AB179AA (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) 
 {
 	int32_t G_B3_0 = 0;
@@ -25190,7 +25190,7 @@ IL2CPP_EXTERN_C  int32_t SplineInfo_GetHashCode_m544D4BA67A80D5D6046ACDB99A44A8B
 	_returnValue = SplineInfo_GetHashCode_m544D4BA67A80D5D6046ACDB99A44A8B86AB179AA(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 105684
+// Method Definition Index: 105687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInfo_OnBeforeSerialize_mC9B9E0443DA37AD741F0770C892C90A070E131CE (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25233,7 +25233,7 @@ IL2CPP_EXTERN_C  void SplineInfo_OnBeforeSerialize_mC9B9E0443DA37AD741F0770C892C
 	_thisAdjusted = reinterpret_cast<SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D*>(__this + _offset);
 	SplineInfo_OnBeforeSerialize_mC9B9E0443DA37AD741F0770C892C90A070E131CE(_thisAdjusted, method);
 }
-// Method Definition Index: 105685
+// Method Definition Index: 105688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInfo_OnAfterDeserialize_m3E0AA7187642C0D462B561BC2AF3099EAF3191AE (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25277,7 +25277,7 @@ IL2CPP_EXTERN_C  void SplineInfo_OnAfterDeserialize_m3E0AA7187642C0D462B561BC2AF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105686
+// Method Definition Index: 105689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* SplineInstantiate_get_container_mFA34481B9199EFD4BBC6844ACEB8AA85BD8B73ED (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25287,7 +25287,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3AD
 		return L_0;
 	}
 }
-// Method Definition Index: 105687
+// Method Definition Index: 105690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* SplineInstantiate_get_Container_mC0B7189C61AD8079B705472C576FF2060CBABA89 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25296,7 +25296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3AD
 		return L_0;
 	}
 }
-// Method Definition Index: 105688
+// Method Definition Index: 105691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_Container_mE312CC88A8628C5B3AFC0DA0CF7C626BFCE8B28F (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25307,7 +25307,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_Container_mE312CC8
 		return;
 	}
 }
-// Method Definition Index: 105689
+// Method Definition Index: 105692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InstantiableItemU5BU5D_tF64079AEA3E62BEE55ECF1E2511ECD8F80AF08A8* SplineInstantiate_get_itemsToInstantiate_m32466F7EAA30824A6C460D1B420990C5AAE39D2D (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25325,7 +25325,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InstantiableItemU5BU5D_tF64079AEA3E62BEE55ECF
 		return L_1;
 	}
 }
-// Method Definition Index: 105690
+// Method Definition Index: 105693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_itemsToInstantiate_m5BF23648E2E410B82E42343AF17EA15411BEC64D (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, InstantiableItemU5BU5D_tF64079AEA3E62BEE55ECF1E2511ECD8F80AF08A8* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25355,7 +25355,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_itemsToInstantiate
 		return;
 	}
 }
-// Method Definition Index: 105691
+// Method Definition Index: 105694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_method_m7C9E8807812D78DA411C46AA84C4728E99CECFEA (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25365,7 +25365,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_method_m7C9E880
 		return L_0;
 	}
 }
-// Method Definition Index: 105692
+// Method Definition Index: 105695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_InstantiateMethod_mC45D279E734BE7216872506BEEAFD103CAFD7449 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25374,7 +25374,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_InstantiateMeth
 		return L_0;
 	}
 }
-// Method Definition Index: 105693
+// Method Definition Index: 105696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_InstantiateMethod_m395C6A842D97806B631CD7002E90642E5467F0A6 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25384,7 +25384,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_InstantiateMethod_
 		return;
 	}
 }
-// Method Definition Index: 105694
+// Method Definition Index: 105697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_space_mA8E816C60E9EF6808E79DCF1366D31F9C41EF8C1 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25394,7 +25394,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_space_mA8E816C6
 		return L_0;
 	}
 }
-// Method Definition Index: 105695
+// Method Definition Index: 105698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_CoordinateSpace_m9D99F5216A7832437CD3084D93C0765339F5F9E3 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25403,7 +25403,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_CoordinateSpace
 		return L_0;
 	}
 }
-// Method Definition Index: 105696
+// Method Definition Index: 105699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_CoordinateSpace_m91826F446680B3C922A6741F0578D67A83E410FD (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25413,7 +25413,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_CoordinateSpace_m9
 		return;
 	}
 }
-// Method Definition Index: 105697
+// Method Definition Index: 105700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineInstantiate_get_MinSpacing_mE613341479F79A6B5D9C7C62AC09E1A9B1D1B53C (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25423,7 +25423,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineInstantiate_get_MinSpacing_mE6133
 		return L_1;
 	}
 }
-// Method Definition Index: 105698
+// Method Definition Index: 105701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MinSpacing_m4A56260B3A36C70C7F6076C3C86FC8BFA55EA59D (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25441,7 +25441,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MinSpacing_m4A5626
 		return;
 	}
 }
-// Method Definition Index: 105699
+// Method Definition Index: 105702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineInstantiate_get_MaxSpacing_m6EF8E2E587DE7EF3E8EE3A66402F342930BFB667 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25451,7 +25451,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineInstantiate_get_MaxSpacing_m6EF8E
 		return L_1;
 	}
 }
-// Method Definition Index: 105700
+// Method Definition Index: 105703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MaxSpacing_mB26D45F61CD706EAA729DCDE2FC7DAB50C3FFAA6 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25469,7 +25469,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MaxSpacing_mB26D45
 		return;
 	}
 }
-// Method Definition Index: 105701
+// Method Definition Index: 105704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_upAxis_mC2F4887340AEC74C532CC780F358171BA5CAE00D (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25479,7 +25479,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_upAxis_mC2F4887
 		return L_0;
 	}
 }
-// Method Definition Index: 105702
+// Method Definition Index: 105705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_UpAxis_m82A05D201D357D94A74A6B0678F7F1D68697B4B8 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25488,7 +25488,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_UpAxis_m82A05D2
 		return L_0;
 	}
 }
-// Method Definition Index: 105703
+// Method Definition Index: 105706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_UpAxis_mC3E560B8608033CB09627AA7BEBE13A900894C53 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25498,7 +25498,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_UpAxis_mC3E560B860
 		return;
 	}
 }
-// Method Definition Index: 105704
+// Method Definition Index: 105707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_forwardAxis_m66480F04A5F3CAB446D406C7B2A7E9348AB083FF (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25508,7 +25508,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_forwardAxis_m66
 		return L_0;
 	}
 }
-// Method Definition Index: 105705
+// Method Definition Index: 105708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_ForwardAxis_m2BC847379A3E6652DD22330028D7E1D3E38DCC5A (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25517,7 +25517,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_ForwardAxis_m2B
 		return L_0;
 	}
 }
-// Method Definition Index: 105706
+// Method Definition Index: 105709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_ForwardAxis_mCF89F65E531118A8982E7AB2F2A3B7A4C262205C (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25530,7 +25530,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_ForwardAxis_mCF89F
 		return;
 	}
 }
-// Method Definition Index: 105707
+// Method Definition Index: 105710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SplineInstantiate_get_minPositionOffset_mF91A17D65D9EF29BD9480F621CFCAFDE9F1699F6 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25540,7 +25540,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_0;
 	}
 }
-// Method Definition Index: 105708
+// Method Definition Index: 105711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SplineInstantiate_get_MinPositionOffset_mBEFBFBFEEADE37FED0CDE383ED2CE4AB8F75DF9A (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25550,7 +25550,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_1;
 	}
 }
-// Method Definition Index: 105709
+// Method Definition Index: 105712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MinPositionOffset_mFBAEB5994C9DFD3777572C829FD9AC74C4BBD095 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25565,7 +25565,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MinPositionOffset_
 		return;
 	}
 }
-// Method Definition Index: 105710
+// Method Definition Index: 105713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SplineInstantiate_get_maxPositionOffset_m0BF6DA79E41466EA7166387CFC3C5980DD293B36 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25575,7 +25575,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_0;
 	}
 }
-// Method Definition Index: 105711
+// Method Definition Index: 105714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SplineInstantiate_get_MaxPositionOffset_m5F6CC12CF463F943286EA3F07B82FEFEB76A2A79 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25585,7 +25585,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_1;
 	}
 }
-// Method Definition Index: 105712
+// Method Definition Index: 105715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MaxPositionOffset_m81199003211599EA6F4F3A6CE4EC80C17B9ABADC (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25600,7 +25600,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MaxPositionOffset_
 		return;
 	}
 }
-// Method Definition Index: 105713
+// Method Definition Index: 105716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_positionSpace_m0B2BCB80631D530991A495140E221445D04F6577 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25610,7 +25610,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_positionSpace_m
 		return L_0;
 	}
 }
-// Method Definition Index: 105714
+// Method Definition Index: 105717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_PositionSpace_m2330F2BE1C0DEC788030884306EBE187286FBE36 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25620,7 +25620,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_PositionSpace_m
 		return L_1;
 	}
 }
-// Method Definition Index: 105715
+// Method Definition Index: 105718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_PositionSpace_m73EDE9BA310EBDEED10112D2391E7609AFDF5DF8 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25636,7 +25636,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_PositionSpace_m73E
 		return;
 	}
 }
-// Method Definition Index: 105716
+// Method Definition Index: 105719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SplineInstantiate_get_minRotationOffset_m924C1172444D907EC659C990A05C049D3E83D41F (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25646,7 +25646,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_0;
 	}
 }
-// Method Definition Index: 105717
+// Method Definition Index: 105720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SplineInstantiate_get_MinRotationOffset_mFA69B007DC758E5C26DB5DF81DFB82B41AA65E68 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25656,7 +25656,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_1;
 	}
 }
-// Method Definition Index: 105718
+// Method Definition Index: 105721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MinRotationOffset_mA4B43EB391D161C62AB56C09EED587D100FB0090 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25671,7 +25671,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MinRotationOffset_
 		return;
 	}
 }
-// Method Definition Index: 105719
+// Method Definition Index: 105722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SplineInstantiate_get_maxRotationOffset_m7A02E8B400C54DDB90319CC35C40A0994B116487 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25681,7 +25681,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_0;
 	}
 }
-// Method Definition Index: 105720
+// Method Definition Index: 105723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SplineInstantiate_get_MaxRotationOffset_m10A72EE7DDE30DCCEA9E88BE44AE9ECDDDEBBE11 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25691,7 +25691,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_1;
 	}
 }
-// Method Definition Index: 105721
+// Method Definition Index: 105724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MaxRotationOffset_mA443B2CC30C697466AAF59507B5D571319E2E563 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25706,7 +25706,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MaxRotationOffset_
 		return;
 	}
 }
-// Method Definition Index: 105722
+// Method Definition Index: 105725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_rotationSpace_mA0606E5C19A0E1EF115266EC0D6876A654F1ACDB (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25716,7 +25716,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_rotationSpace_m
 		return L_0;
 	}
 }
-// Method Definition Index: 105723
+// Method Definition Index: 105726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_RotationSpace_m627A869D7B515DBB7255A03AC69FFFC0EB6D9E5D (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25726,7 +25726,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_RotationSpace_m
 		return L_1;
 	}
 }
-// Method Definition Index: 105724
+// Method Definition Index: 105727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_RotationSpace_mD2CA7D345D370B2B056A8C69C3A42E02A18B4A19 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25742,7 +25742,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_RotationSpace_mD2C
 		return;
 	}
 }
-// Method Definition Index: 105725
+// Method Definition Index: 105728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SplineInstantiate_get_minScaleOffset_mBACD7A03F89F7EB0802D8A24592975B2E54819C0 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25752,7 +25752,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_0;
 	}
 }
-// Method Definition Index: 105726
+// Method Definition Index: 105729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SplineInstantiate_get_MinScaleOffset_m1DBAA82A198011B149683921D7FC1753FA516285 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25762,7 +25762,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_1;
 	}
 }
-// Method Definition Index: 105727
+// Method Definition Index: 105730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MinScaleOffset_mD68EEEA400944CC78EE240A783F566819BAEC135 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25777,7 +25777,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MinScaleOffset_mD6
 		return;
 	}
 }
-// Method Definition Index: 105728
+// Method Definition Index: 105731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SplineInstantiate_get_maxScaleOffset_m9722C7EC6C602CD3427F7D03A4F0AFB52EFC7B93 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25787,7 +25787,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_0;
 	}
 }
-// Method Definition Index: 105729
+// Method Definition Index: 105732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SplineInstantiate_get_MaxScaleOffset_m37EF9AFEB927D4305C3CC84FFD7009FEC64A9CDE (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25797,7 +25797,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_1;
 	}
 }
-// Method Definition Index: 105730
+// Method Definition Index: 105733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MaxScaleOffset_m19A9674A778B691F8580A492A3FC88EE2D251F00 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25812,7 +25812,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_MaxScaleOffset_m19
 		return;
 	}
 }
-// Method Definition Index: 105731
+// Method Definition Index: 105734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_scaleSpace_mD417B121EBAEF12D120BD103BB95C753C531601D (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25822,7 +25822,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_scaleSpace_mD41
 		return L_0;
 	}
 }
-// Method Definition Index: 105732
+// Method Definition Index: 105735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_ScaleSpace_mE25F09691C97A768F9722936E0152D037E1BE979 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25832,7 +25832,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_ScaleSpace_mE25
 		return L_1;
 	}
 }
-// Method Definition Index: 105733
+// Method Definition Index: 105736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_ScaleSpace_m950B3B95CD93304A024DA09A5610BD6BEBD3BD6A (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25848,7 +25848,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_ScaleSpace_m950B3B
 		return;
 	}
 }
-// Method Definition Index: 105734
+// Method Definition Index: 105737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* SplineInstantiate_get_InstancesRoot_m012BD923A9B3A87B1B0C2D55CCBB9E2DD7F742AB (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25857,7 +25857,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		return L_0;
 	}
 }
-// Method Definition Index: 105735
+// Method Definition Index: 105738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* SplineInstantiate_get_instancesRootTransform_m80F2EC276C6FB52AE5A9050882EEA12BC1BB458E (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25944,7 +25944,7 @@ IL_0087:
 		return L_20;
 	}
 }
-// Method Definition Index: 105736
+// Method Definition Index: 105739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* SplineInstantiate_get_instances_mA22E3C1EC0551E75694B0A703D77C05C7140F2FB (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25953,7 +25953,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tB951CE80B58D1BF9650862451D8DAD8C231F2
 		return L_0;
 	}
 }
-// Method Definition Index: 105737
+// Method Definition Index: 105740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineInstantiate_get_maxProbability_m1019A3CEB5C19978C2E6CF4EA5E9DED556BD5AD4 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25962,7 +25962,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineInstantiate_get_maxProbability_m1
 		return L_0;
 	}
 }
-// Method Definition Index: 105738
+// Method Definition Index: 105741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_maxProbability_m969EEF593AA018FC9BB09792031948AC99D56A3A (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25988,7 +25988,7 @@ IL_0017:
 		return;
 	}
 }
-// Method Definition Index: 105739
+// Method Definition Index: 105742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_Seed_m56F7503966E10A015508291AE38B0B4B54C5A4AE (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25997,7 +25997,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_Seed_m56F750396
 		return L_0;
 	}
 }
-// Method Definition Index: 105740
+// Method Definition Index: 105743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_Seed_m5BBDCDAB1A8B9CAD552FB7181A1ACADD21875941 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -26010,7 +26010,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_set_Seed_m5BBDCDAB1A8B
 		return;
 	}
 }
-// Method Definition Index: 105741
+// Method Definition Index: 105744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_OnEnable_m91690746A00DA55B51EDA856F87A57D4427151B7 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26047,7 +26047,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 105742
+// Method Definition Index: 105745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_OnDisable_mC88E42AE2F75688AD11D14DCC5A2FCC522A5C3DC (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26068,7 +26068,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_OnDisable_mC88E42AE2F7
 		return;
 	}
 }
-// Method Definition Index: 105743
+// Method Definition Index: 105746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_UndoRedoPerformed_m251A414D1F17A9F09E8AB72D612842A14C5EB332 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26080,7 +26080,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_UndoRedoPerformed_m251
 		return;
 	}
 }
-// Method Definition Index: 105744
+// Method Definition Index: 105747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_OnValidate_mE5A31C9F974C48388768DD74EA42695453083568 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26104,7 +26104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_OnValidate_mE5A31C9F97
 		return;
 	}
 }
-// Method Definition Index: 105745
+// Method Definition Index: 105748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_EnsureItemsValidity_m7A6095C00A625803CBD76E3760D96487735DE90C (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26255,7 +26255,7 @@ IL_00b1:
 		return;
 	}
 }
-// Method Definition Index: 105746
+// Method Definition Index: 105749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_CheckChildrenValidity_mECEE643602D060C026D7164E58D125B99E929E0B (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26471,7 +26471,7 @@ IL_00c4:
 		return;
 	}
 }
-// Method Definition Index: 105747
+// Method Definition Index: 105750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_ValidateSpacing_mFF5005C371DCAE9EAC9D7C3D6570815A11752800 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -26586,7 +26586,7 @@ IL_0095:
 		return;
 	}
 }
-// Method Definition Index: 105748
+// Method Definition Index: 105751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_ValidateAxis_m76F933DB144227E5484C3A67AEF6B923039D66B8 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26620,7 +26620,7 @@ IL_0030:
 		return;
 	}
 }
-// Method Definition Index: 105749
+// Method Definition Index: 105752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_SetSplineDirty_m0D082DC6BC4C3F506F98DD44A1D93CB8DB228441 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26672,7 +26672,7 @@ IL_002f:
 		return;
 	}
 }
-// Method Definition Index: 105750
+// Method Definition Index: 105753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_InitContainer_m98F9B568AAB1E264137DF5C85A71E7F68ECAEB61 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26707,7 +26707,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 105751
+// Method Definition Index: 105754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_Clear_m5305D289B2FF79071164D2A23F2B1389C7B217D6 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26719,7 +26719,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_Clear_m5305D289B2FF790
 		return;
 	}
 }
-// Method Definition Index: 105752
+// Method Definition Index: 105755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_SetDirty_m079291E9F476E00A121B3820CC7185C92B8F6036 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26729,7 +26729,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_SetDirty_m079291E9F476
 		return;
 	}
 }
-// Method Definition Index: 105753
+// Method Definition Index: 105756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_TryClearCache_m15D903B6A7E38B9353E19EE5969479885F253F9B (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26863,7 +26863,7 @@ IL_0089:
 		return;
 	}
 }
-// Method Definition Index: 105754
+// Method Definition Index: 105757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_ClearDeprecatedInstances_mE5C5BE1A9E9F261403C6F9E92D3F1D7A2359DAA5 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26943,7 +26943,7 @@ IL_0033:
 		return;
 	}
 }
-// Method Definition Index: 105755
+// Method Definition Index: 105758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_Randomize_mE10026206698B6F0861089EDF31A5253CAFCA731 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26955,7 +26955,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_Randomize_mE1002620669
 		return;
 	}
 }
-// Method Definition Index: 105756
+// Method Definition Index: 105759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_AssigneNewSeed_m5E2901AE12A7559F0F2F9261EEB2BEEC75B1E77A (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26967,7 +26967,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_AssigneNewSeed_m5E2901
 		return;
 	}
 }
-// Method Definition Index: 105757
+// Method Definition Index: 105760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_Update_mC8324EFEDD8D76B534A000394C3EA2999D6DA5DD (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26989,7 +26989,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 105758
+// Method Definition Index: 105761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_UpdateInstances_mB1BBF6C5944A5943451AAB07DBB5F5A019B1B9C8 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28568,7 +28568,7 @@ IL_095b:
 		return;
 	}
 }
-// Method Definition Index: 105759
+// Method Definition Index: 105762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineInstantiate_SpawnPrefab_m05C6B66A213C1F534DAD9449E6096011B601E685 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28728,7 +28728,7 @@ IL_006e:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 105760
+// Method Definition Index: 105763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_GetCustomSpaceAxis_m31FC1620CAE02362B33BE034BE0AA9EC46D1E18F (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, int32_t ___0_space, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_splineUp, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___2_direction, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___3_instanceTransform, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___4_customUp, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* ___5_customForward, const RuntimeMethod* method) 
 {
 	{
@@ -28842,7 +28842,7 @@ IL_00a7:
 		return;
 	}
 }
-// Method Definition Index: 105761
+// Method Definition Index: 105764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineInstantiate_GetPrefabIndex_m7A8AA5AA12B5292872E50F9C21A65954F4E8F1AC (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28944,7 +28944,7 @@ IL_0056:
 		return 0;
 	}
 }
-// Method Definition Index: 105762
+// Method Definition Index: 105765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate_OnSplineChanged_mA12880093B11EF6519D195BC787A1E5ED6416985 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, int32_t ___1_knotIndex, int32_t ___2_modificationType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28987,7 +28987,7 @@ IL_0028:
 		return;
 	}
 }
-// Method Definition Index: 105763
+// Method Definition Index: 105766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInstantiate__ctor_mAF2394B81ED53B9D297978032697054CBC54B212 (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29826,7 +29826,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 105191
+// Method Definition Index: 105194
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* EmbeddedSplineData_get_Container_m81FD142AD3BE3D310E53B8E0A6691DAD0C207739_inline (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29835,7 +29835,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A3
 		return L_0;
 	}
 }
-// Method Definition Index: 105193
+// Method Definition Index: 105196
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t EmbeddedSplineData_get_SplineIndex_mEC93C20A93D8B9F48DC90A56B040D92CDE6E6BBB_inline (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29844,7 +29844,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t EmbeddedSplineData_get_Sp
 		return L_0;
 	}
 }
-// Method Definition Index: 105195
+// Method Definition Index: 105198
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t EmbeddedSplineData_get_Type_m8B9E09A95D00AF088CA768CAE696CA1E4EB2FB1F_inline (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29853,7 +29853,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t EmbeddedSplineData_get_Ty
 		return L_0;
 	}
 }
-// Method Definition Index: 105197
+// Method Definition Index: 105200
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* EmbeddedSplineData_get_Key_m4BBE91D8588DFFFADB8A02A0174ED0D7DDDD7FB3_inline (EmbeddedSplineData_tFF7288A19FBE101FDC02CAF94D95494B72572287* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29936,7 +29936,7 @@ IL_001f:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 105264
+// Method Definition Index: 105267
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeArray_1_t6D04049B466F6CBF136507BF642A2157F1526E92 NativeSpline_get_Knots_m08DB57624B48AEBF9CD07C8A096DE2F53EABEB62_inline (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29945,7 +29945,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeArray_1_t6D04049B466F6CBF13
 		return L_0;
 	}
 }
-// Method Definition Index: 105265
+// Method Definition Index: 105268
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeArray_1_t876D97A683FF20D578BCC2249207682765E4A6B1 NativeSpline_get_Curves_m0FD86A89A186638E575BAA41CE9D7E358D1A4B39_inline (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29954,7 +29954,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeArray_1_t876D97A683FF20D578
 		return L_0;
 	}
 }
-// Method Definition Index: 105266
+// Method Definition Index: 105269
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeSpline_get_Closed_m8CBE4D0A5A2EA8A70EE42FA88FD5AC4A4CAFA241_inline (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29963,7 +29963,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeSpline_get_Closed_m8CB
 		return L_0;
 	}
 }
-// Method Definition Index: 105268
+// Method Definition Index: 105271
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float NativeSpline_GetLength_m2D57F97F17FD46AC6BCE6080B823D65D5C4462DE_inline (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29979,7 +29979,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 105873
+// Method Definition Index: 105876
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineRange_get_Start_m85D0F4480493D66E109CFDC0DC2867B796DA23B3_inline (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29988,7 +29988,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineRange_get_Start_m85
 		return L_0;
 	}
 }
-// Method Definition Index: 105355
+// Method Definition Index: 105358
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Spline_get_Closed_m7017D6D64D461D2AFAA4984D4266184FF8D8CD1A_inline (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29997,7 +29997,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Spline_get_Closed_m7017D6D64
 		return L_0;
 	}
 }
-// Method Definition Index: 105876
+// Method Definition Index: 105879
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineRange_get_Count_m71E1A150F7E1896F91C2CE285E2CB86473D675A4_inline (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30088,7 +30088,7 @@ IL_001d:
 		return L_9;
 	}
 }
-// Method Definition Index: 105353
+// Method Definition Index: 105356
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Spline_get_Knots_mE5D749DA585ABE6D3D475E42143119FC414812C5_inline (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30265,7 +30265,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 105420
+// Method Definition Index: 105423
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* SplineAnimate_get_Container_m54F4460CC567562CA6352654E43A3FBCB2D24AB2_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30274,7 +30274,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A3
 		return L_0;
 	}
 }
-// Method Definition Index: 105423
+// Method Definition Index: 105426
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SplineAnimate_get_PlayOnAwake_m0AE64DE703DFE8E39C7A24EE56C43DA59EA15F1C_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30283,7 +30283,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SplineAnimate_get_PlayOnAwak
 		return L_0;
 	}
 }
-// Method Definition Index: 105426
+// Method Definition Index: 105429
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Loop_mBB69AD3150327C92C28A82ED9E24918E0D273571_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30292,7 +30292,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Loop_mB
 		return L_0;
 	}
 }
-// Method Definition Index: 105429
+// Method Definition Index: 105432
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_AnimationMethod_m32CEBA747A8C6C6D4E0D2D56310CF2F8C6A359E8_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30301,7 +30301,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Animati
 		return L_0;
 	}
 }
-// Method Definition Index: 105432
+// Method Definition Index: 105435
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SplineAnimate_get_Duration_m5E3A4394FC128B8E97A4739DE3CD71AB81A1227C_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30349,7 +30349,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 105435
+// Method Definition Index: 105438
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SplineAnimate_get_MaxSpeed_mE0CAB1620C3D5AF4DEB52A739BD3EF0F555C821A_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30358,7 +30358,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SplineAnimate_get_MaxSpeed_
 		return L_0;
 	}
 }
-// Method Definition Index: 105438
+// Method Definition Index: 105441
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Easing_m3445599FDA28F26AADFDB163013209CEF1BA7F95_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30367,7 +30367,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Easing_
 		return L_0;
 	}
 }
-// Method Definition Index: 105441
+// Method Definition Index: 105444
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Alignment_m62F7812BAC5B016A9427A4DBAEC375CB06FFD81A_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30376,7 +30376,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_Alignme
 		return L_0;
 	}
 }
-// Method Definition Index: 105444
+// Method Definition Index: 105447
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_ObjectForwardAxis_m2800D3F591060524564AFF397447115A94CBD76A_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30385,7 +30385,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_ObjectF
 		return L_0;
 	}
 }
-// Method Definition Index: 105447
+// Method Definition Index: 105450
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_ObjectUpAxis_mE8DCD49B5C5F62E605FE6450896B7C4C58BFFEB9_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30394,7 +30394,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineAnimate_get_ObjectU
 		return L_0;
 	}
 }
-// Method Definition Index: 105450
+// Method Definition Index: 105453
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SplineAnimate_get_NormalizedTime_m7D71FCB6606EB24806DEF8218AB4F00334FABE4D_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30403,7 +30403,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SplineAnimate_get_Normalize
 		return L_0;
 	}
 }
-// Method Definition Index: 105453
+// Method Definition Index: 105456
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SplineAnimate_get_ElapsedTime_m8FA2E69676AA45F0B6CC3D116C191B5EA51C7C9D_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30466,7 +30466,7 @@ IL_002d:
 		return L_5;
 	}
 }
-// Method Definition Index: 105459
+// Method Definition Index: 105462
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SplineAnimate_get_IsPlaying_m10B9B9CE16098CC6514CBE5447F3EC241D2AE1BE_inline (SplineAnimate_tC5DBBC111EB3B95DCB345E9DA02D7CD6CA9C6DDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30886,7 +30886,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool3_tFD58BE2745DA207A4938AB2F60
 		return L_9;
 	}
 }
-// Method Definition Index: 105617
+// Method Definition Index: 105620
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* SplineExtrude_get_Container_m87DC3F428BFAED06FECFF81365359B61E3E61D29_inline (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30895,7 +30895,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A3
 		return L_0;
 	}
 }
-// Method Definition Index: 105620
+// Method Definition Index: 105623
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SplineExtrude_get_RebuildOnSplineChange_mE1ED628385AACC109E19098843F5475786A92E8C_inline (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30904,7 +30904,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SplineExtrude_get_RebuildOnS
 		return L_0;
 	}
 }
-// Method Definition Index: 105623
+// Method Definition Index: 105626
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineExtrude_get_RebuildFrequency_m1BA01A6E2993AE85C1F9C8F97E0625E168940C6E_inline (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30952,7 +30952,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 105626
+// Method Definition Index: 105629
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineExtrude_get_Sides_m6C0BAA3FC76CF80906A7F713D4DBDE6780BB747A_inline (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30961,7 +30961,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineExtrude_get_Sides_m
 		return L_0;
 	}
 }
-// Method Definition Index: 106015
+// Method Definition Index: 106018
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Circle_set_SideCount_m3214FD7CCCC03A0F1F3AF5BD3F34622D2F44B7F7_inline (Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -30971,7 +30971,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Circle_set_SideCount_m3214FD
 		return;
 	}
 }
-// Method Definition Index: 105629
+// Method Definition Index: 105632
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SplineExtrude_get_SegmentsPerUnit_m93C871118058AA59A490A91F44188102DAB92719_inline (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30980,7 +30980,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SplineExtrude_get_SegmentsP
 		return L_0;
 	}
 }
-// Method Definition Index: 105632
+// Method Definition Index: 105635
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SplineExtrude_get_Capped_m4A9049AFD83EF27D6511428F3B10F4AB3A96E13F_inline (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30989,7 +30989,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SplineExtrude_get_Capped_m4A
 		return L_0;
 	}
 }
-// Method Definition Index: 105635
+// Method Definition Index: 105638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SplineExtrude_get_Radius_m2321E240BA817FF7F9407134A7D9EC55CBCCEABF_inline (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30998,7 +30998,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SplineExtrude_get_Radius_m2
 		return L_0;
 	}
 }
-// Method Definition Index: 105638
+// Method Definition Index: 105641
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 SplineExtrude_get_Range_mF4E61031E0FEB76FCBBC67FA15FA72EFC045FFF7_inline (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31021,7 +31021,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFF
 		return;
 	}
 }
-// Method Definition Index: 105642
+// Method Definition Index: 105645
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* SplineExtrude_get_targetMesh_m4DE5A7E824851717B44DAB2160ED995ECCACD596_inline (SplineExtrude_t509FC97867DEB0CFBD80F152EF64C3A4F6BBACF4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31527,7 +31527,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 105672
+// Method Definition Index: 105675
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* SplineInfo_get_Object_m2275897E607B20A43F8452A125577509FB3B4F9C_inline (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31536,7 +31536,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Object_tC12DECB6760A7F2CBF65D9DCF
 		return L_0;
 	}
 }
-// Method Definition Index: 105674
+// Method Definition Index: 105677
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SplineInfo_set_Container_m823ECA9DE50B056073EDEC000839127163826C64_inline (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -31547,7 +31547,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SplineInfo_set_Container_m82
 		return;
 	}
 }
-// Method Definition Index: 105677
+// Method Definition Index: 105680
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineInfo_get_Index_mBE6EBFD07ECB8527D1EA0FB464BA7063A674A415_inline (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31556,7 +31556,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineInfo_get_Index_mBE6
 		return L_0;
 	}
 }
-// Method Definition Index: 105678
+// Method Definition Index: 105681
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SplineInfo_set_Index_m948DC3F7FA6624A418487C0EBE83BE922167B153_inline (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -31566,7 +31566,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SplineInfo_set_Index_m948DC3
 		return;
 	}
 }
-// Method Definition Index: 105687
+// Method Definition Index: 105690
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* SplineInstantiate_get_Container_mC0B7189C61AD8079B705472C576FF2060CBABA89_inline (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31575,7 +31575,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A3
 		return L_0;
 	}
 }
-// Method Definition Index: 105692
+// Method Definition Index: 105695
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_InstantiateMethod_mC45D279E734BE7216872506BEEAFD103CAFD7449_inline (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31584,7 +31584,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_Ins
 		return L_0;
 	}
 }
-// Method Definition Index: 105695
+// Method Definition Index: 105698
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_CoordinateSpace_m9D99F5216A7832437CD3084D93C0765339F5F9E3_inline (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31593,7 +31593,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_Coo
 		return L_0;
 	}
 }
-// Method Definition Index: 105702
+// Method Definition Index: 105705
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_UpAxis_m82A05D201D357D94A74A6B0678F7F1D68697B4B8_inline (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31602,7 +31602,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_UpA
 		return L_0;
 	}
 }
-// Method Definition Index: 105705
+// Method Definition Index: 105708
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineInstantiate_get_ForwardAxis_m2BC847379A3E6652DD22330028D7E1D3E38DCC5A_inline (SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32064,7 +32064,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeSpline_t6FFE682AE142C2692DE
 		return L_0;
 	}
 }
-// Method Definition Index: 105798
+// Method Definition Index: 105801
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ExtrudeSettings_1_set_CapEnds_m93DDBE6AFD829FB58070B0455B3A23834BC1B0EE_gshared_inline (ExtrudeSettings_1_t2358F6A225986FA0C2FD8F4D6E148667F3361693* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -32074,7 +32074,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ExtrudeSettings_1_set_CapEnd
 		return;
 	}
 }
-// Method Definition Index: 105800
+// Method Definition Index: 105803
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ExtrudeSettings_1_set_FlipNormals_mB1681E0F22E00AC29F5E98F62D8A3B51E20140D0_gshared_inline (ExtrudeSettings_1_t2358F6A225986FA0C2FD8F4D6E148667F3361693* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{

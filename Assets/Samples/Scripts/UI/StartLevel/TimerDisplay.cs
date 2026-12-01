@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
 using HourPeak.Settings;
+using System;
 
 /// <summary>
 /// Отображение таймера с цветовой индикацией в зависимости от оставшегося времени.
@@ -74,13 +75,15 @@ public class TimerDisplay : MonoBehaviour
     /// </summary>
     public static bool isRunning { get; private set; }
 
+    public static bool isFailed { get; private set; }
+
     #endregion
 
     #region Public Methods
 
-    public bool isTimeUp()
+    public void IsTimeUp(bool isFailed)
     {
-        return time >= totalTime;
+        TimerDisplay.isFailed = isFailed;
     }
 
     public void SetIsRunning(bool isRunning)

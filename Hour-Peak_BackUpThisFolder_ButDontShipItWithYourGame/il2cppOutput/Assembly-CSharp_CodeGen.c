@@ -160,6 +160,7 @@ extern void TotalStars_Start_m75D6C80946D5171138648671C9AEDB5ED53AD0FB (void);
 extern void TotalStars_SetTotalStars_m1590811D689056B108901778BDB75AAE70EB0577 (void);
 extern void TotalStars__ctor_mDF3CC2036839FE65DBA822218D3CC96E59A4FF6D (void);
 extern void EndManager_OnCollisionEnter_m28CB1440D89772CC145B214386827AEABF2B5799 (void);
+extern void EndManager_OnIsTimeUp_mB60222738FD3FB92DD6582F51EB1319903A43872 (void);
 extern void EndManager_SetStarForElapsedTime_mFA63E06198A21E2C2C06CAD8C1E655A03AFB8CB6 (void);
 extern void EndManager__ctor_m88095C7CC59B5063CCD58E46D9F3ED581537F6E7 (void);
 extern void MapController_Awake_mE7C1FD206478FFE0063EA4A2870FF9F2BC2FFD62 (void);
@@ -201,7 +202,9 @@ extern void TimerDisplay_get_isFinished_mDFC111409D93C90150F73D9DEE3B59F8EDD2994
 extern void TimerDisplay_set_isFinished_mF190FE47AB8FEC27E265F5AF5CD9427E510E8B6F (void);
 extern void TimerDisplay_get_isRunning_m204C0AA65EEC73A284EBD5FE241F8F4F684D6771 (void);
 extern void TimerDisplay_set_isRunning_mBE04B186E000B2AF71A8AEE99575640AE1E31E4D (void);
-extern void TimerDisplay_isTimeUp_mBF895853F5BD328EDCD96E2BD8D54E313217AA39 (void);
+extern void TimerDisplay_get_isFailed_m506734B045C61D238AD47A8538426E3E154690B5 (void);
+extern void TimerDisplay_set_isFailed_m4CEAAA0F6F3C0191D2306DA94E96C713ADF84F11 (void);
+extern void TimerDisplay_IsTimeUp_m28357A16717034CE822FB51CEE5F0DCEA4D33B7C (void);
 extern void TimerDisplay_SetIsRunning_m19719C2A770C13958BD76E142BD3E626E6547626 (void);
 extern void TimerDisplay_SetIsFinished_mA7E9D20B1C95AE1AB6A606A13EFD81EF02BF1C19 (void);
 extern void TimerDisplay_Awake_m48350DB1938ECCD9FD193EFE85A383EEB3FF57BE (void);
@@ -1739,7 +1742,7 @@ extern void U3CShuffleClipsU3Ed__4_MoveNext_mA2BE8C2F4C2426E04AD50E6E3795B4FE6E3
 extern void U3CShuffleClipsU3Ed__4_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mCFCC407A4EF78C365B0346B5C7A2CA7F006DB475 (void);
 extern void U3CShuffleClipsU3Ed__4_System_Collections_IEnumerator_Reset_m4B270599C4813507E974002FE6C6EB9506425677 (void);
 extern void U3CShuffleClipsU3Ed__4_System_Collections_IEnumerator_get_Current_m416E4C63A17A425B430C1AC0089E1F7683E09D14 (void);
-static Il2CppMethodPointer s_methodPointers[1732] = 
+static Il2CppMethodPointer s_methodPointers[1735] = 
 {
 	JoystickPlayerExample_FixedUpdate_m9AEDBA111F95D67A006A5D3821956048224541B7,
 	JoystickPlayerExample__ctor_m702422E0AE29402330CF41FDDBEE76F0506342E2,
@@ -1894,6 +1897,7 @@ static Il2CppMethodPointer s_methodPointers[1732] =
 	TotalStars_SetTotalStars_m1590811D689056B108901778BDB75AAE70EB0577,
 	TotalStars__ctor_mDF3CC2036839FE65DBA822218D3CC96E59A4FF6D,
 	EndManager_OnCollisionEnter_m28CB1440D89772CC145B214386827AEABF2B5799,
+	EndManager_OnIsTimeUp_mB60222738FD3FB92DD6582F51EB1319903A43872,
 	EndManager_SetStarForElapsedTime_mFA63E06198A21E2C2C06CAD8C1E655A03AFB8CB6,
 	EndManager__ctor_m88095C7CC59B5063CCD58E46D9F3ED581537F6E7,
 	MapController_Awake_mE7C1FD206478FFE0063EA4A2870FF9F2BC2FFD62,
@@ -1935,7 +1939,9 @@ static Il2CppMethodPointer s_methodPointers[1732] =
 	TimerDisplay_set_isFinished_mF190FE47AB8FEC27E265F5AF5CD9427E510E8B6F,
 	TimerDisplay_get_isRunning_m204C0AA65EEC73A284EBD5FE241F8F4F684D6771,
 	TimerDisplay_set_isRunning_mBE04B186E000B2AF71A8AEE99575640AE1E31E4D,
-	TimerDisplay_isTimeUp_mBF895853F5BD328EDCD96E2BD8D54E313217AA39,
+	TimerDisplay_get_isFailed_m506734B045C61D238AD47A8538426E3E154690B5,
+	TimerDisplay_set_isFailed_m4CEAAA0F6F3C0191D2306DA94E96C713ADF84F11,
+	TimerDisplay_IsTimeUp_m28357A16717034CE822FB51CEE5F0DCEA4D33B7C,
 	TimerDisplay_SetIsRunning_m19719C2A770C13958BD76E142BD3E626E6547626,
 	TimerDisplay_SetIsFinished_mA7E9D20B1C95AE1AB6A606A13EFD81EF02BF1C19,
 	TimerDisplay_Awake_m48350DB1938ECCD9FD193EFE85A383EEB3FF57BE,
@@ -3474,7 +3480,7 @@ static Il2CppMethodPointer s_methodPointers[1732] =
 	U3CShuffleClipsU3Ed__4_System_Collections_IEnumerator_Reset_m4B270599C4813507E974002FE6C6EB9506425677,
 	U3CShuffleClipsU3Ed__4_System_Collections_IEnumerator_get_Current_m416E4C63A17A425B430C1AC0089E1F7683E09D14,
 };
-static const int32_t s_InvokerIndices[1732] = 
+static const int32_t s_InvokerIndices[1735] = 
 {
 	17517,
 	17517,
@@ -3629,6 +3635,7 @@ static const int32_t s_InvokerIndices[1732] =
 	13352,
 	17517,
 	13429,
+	17517,
 	17181,
 	17517,
 	17517,
@@ -3670,7 +3677,9 @@ static const int32_t s_InvokerIndices[1732] =
 	28441,
 	29608,
 	28441,
-	17030,
+	29608,
+	28441,
+	13199,
 	13199,
 	13199,
 	17517,
@@ -5213,7 +5222,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	1732,
+	1735,
 	s_methodPointers,
 	0,
 	NULL,

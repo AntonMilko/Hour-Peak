@@ -38848,6 +38848,7 @@ struct TimerDisplay_t01A8F7A8F0E80AFCC132D27B049D67DC5CE6B0C6_StaticFields
 	float ___U3CtotalTimeU3Ek__BackingField;
 	bool ___U3CisFinishedU3Ek__BackingField;
 	bool ___U3CisRunningU3Ek__BackingField;
+	bool ___U3CisFailedU3Ek__BackingField;
 };
 struct GetPropertyVisitor_t88183F280884F26458B42DAF173F005F3625F540_StaticFields
 {
