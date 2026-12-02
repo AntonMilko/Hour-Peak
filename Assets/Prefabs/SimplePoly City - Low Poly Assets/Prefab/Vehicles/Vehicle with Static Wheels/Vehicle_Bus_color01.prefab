@@ -134,7 +134,7 @@ MonoBehaviour:
   lightStopDistance: 30
   lightTraffics: []
   busStopPoints: []
-  stopDuration: 0.85
+  stopDuration: 0.69
   stopApproachDistance: 20
   enableTrafficFlow: 1
   safeFollowingDistance: 50
