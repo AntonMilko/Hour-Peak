@@ -127,17 +127,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BusSplineMovement
   pathContainer: {fileID: 0}
-  cruiseSpeed: 100
-  slowDownSpeed: 50
+  cruiseSpeed: 150
+  slowDownSpeed: 75
   deceleration: 5
   lightDetectionDistance: 40
   lightStopDistance: 30
   lightTraffics: []
   busStopPoints: []
-  stopDuration: 0.69
+  stopDuration: 0.5
   stopApproachDistance: 20
   enableTrafficFlow: 1
-  safeFollowingDistance: 50
+  safeFollowingDistance: 75
   _camera: {fileID: 8411370710992902263}
 --- !u!1 &8411370710992902263
 GameObject:

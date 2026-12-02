@@ -126,11 +126,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CarSplineMovement
   pathContainer: {fileID: 0}
-  cruiseSpeed: 120
-  slowDownSpeed: 60
+  cruiseSpeed: 150
+  slowDownSpeed: 75
   deceleration: 5
   lightDetectionDistance: 50
   lightStopDistance: 40
   lightTraffics: []
   enableTrafficFlow: 1
-  safeFollowingDistance: 60
+  safeFollowingDistance: 75
