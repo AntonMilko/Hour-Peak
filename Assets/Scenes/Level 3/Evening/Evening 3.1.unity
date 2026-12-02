@@ -2727,7 +2727,7 @@ MonoBehaviour:
   endMenuPanel: {fileID: 293758338}
   timerDisplay: {fileID: 293758331}
   levelNumber: 2
-  isMorning: 1
+  isMorning: 0
 --- !u!65 &224571177
 BoxCollider:
   m_ObjectHideFlags: 0

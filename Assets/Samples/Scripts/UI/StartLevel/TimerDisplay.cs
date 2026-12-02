@@ -75,16 +75,14 @@ public class TimerDisplay : MonoBehaviour
     /// </summary>
     public static bool isRunning { get; private set; }
 
+    /// <summary>
+    /// Состояние провала уровня.
+    /// </summary>
     public static bool isFailed { get; private set; }
 
     #endregion
 
     #region Public Methods
-
-    public void IsTimeUp(bool isFailed)
-    {
-        TimerDisplay.isFailed = isFailed;
-    }
 
     public void SetIsRunning(bool isRunning)
     {
@@ -95,6 +93,10 @@ public class TimerDisplay : MonoBehaviour
     {
         TimerDisplay.isFinished = isFinished;
     }
+
+    #endregion
+
+    #region Unity Lifecycle
 
     /// <summary>
     /// Самостоятельная инициализация
@@ -148,6 +150,8 @@ public class TimerDisplay : MonoBehaviour
     private void TimeUp()
     {
         Debug.Log("Время вышло! Обновляем цвет на чёрный");
+        isRunning = false;
+        isFailed = true;
         ShowEndMenu();
     }
 

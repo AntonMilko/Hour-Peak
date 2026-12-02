@@ -26621,7 +26621,7 @@ IL_0027:
 		return ((*(VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23*)UnBox(L_6, il2cpp_rgctx_data(method->rgctx_data, 1))));
 	}
 }
-// Method Definition Index: 108590
+// Method Definition Index: 108588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceLoaderHelper_CreateSubsystem_TisRuntimeObject_TisRuntimeObject_m9898A791890A86E6063A3CA7A723811FF17E28AC_gshared (AdaptivePerformanceLoaderHelper_tB198BF47DE26971A4588118CCB47F03F89CDD634* __this, List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* ___0_descriptors, String_t* ___1_id, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -26789,7 +26789,7 @@ IL_00b2:
 		return;
 	}
 }
-// Method Definition Index: 108590
+// Method Definition Index: 108588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceLoaderHelper_CreateSubsystem_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_m92FF60BBF4E81A39A6C310F5C2808D0D6572A87A_gshared (AdaptivePerformanceLoaderHelper_tB198BF47DE26971A4588118CCB47F03F89CDD634* __this, List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* ___0_descriptors, String_t* ___1_id, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -26960,7 +26960,7 @@ IL_00b2:
 		return;
 	}
 }
-// Method Definition Index: 108589
+// Method Definition Index: 108587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceLoaderHelper_DestroySubsystem_TisRuntimeObject_m186EADD93EC99FFAEAAFB1D499F39312573B2008_gshared (AdaptivePerformanceLoaderHelper_tB198BF47DE26971A4588118CCB47F03F89CDD634* __this, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -27053,7 +27053,7 @@ IL_0068:
 		return;
 	}
 }
-// Method Definition Index: 108586
+// Method Definition Index: 108584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AdaptivePerformanceLoaderHelper_GetLoadedSubsystem_TisRuntimeObject_mFF15E88DFFEAB0014630EAE5270FCD48044691F5_gshared (AdaptivePerformanceLoaderHelper_tB198BF47DE26971A4588118CCB47F03F89CDD634* __this, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -27090,7 +27090,7 @@ IL_0029:
 		return L_6;
 	}
 }
-// Method Definition Index: 108587
+// Method Definition Index: 108585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceLoaderHelper_StartSubsystem_TisRuntimeObject_m94D1AB07C41710D5D7016ED15DBDFF6746409CA3_gshared (AdaptivePerformanceLoaderHelper_tB198BF47DE26971A4588118CCB47F03F89CDD634* __this, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -27127,7 +27127,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 108588
+// Method Definition Index: 108586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceLoaderHelper_StopSubsystem_TisRuntimeObject_mCF44291DE7538718E03601F149195EE6BC346F16_gshared (AdaptivePerformanceLoaderHelper_tB198BF47DE26971A4588118CCB47F03F89CDD634* __this, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -27164,7 +27164,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 108602
+// Method Definition Index: 108600
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AdaptivePerformanceManagerSettings_ActiveLoaderAs_TisRuntimeObject_mE95681A7E8F7D7C7D362BF7E0AF17C0F583F12D9_gshared (AdaptivePerformanceManagerSettings_tF376D054E3E6E1A85BA7D74B59491847C2F2B724* __this, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);

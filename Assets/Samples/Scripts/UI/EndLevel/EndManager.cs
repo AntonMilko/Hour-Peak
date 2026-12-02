@@ -46,26 +46,6 @@ public class EndManager : MonoBehaviour
         }
     }
 
-    private void OnIsTimeUp()
-    {
-        endMenuPanel.SetActive(true);
-        timerDisplay.SetIsRunning(false);
-        timerDisplay.IsTimeUp(true);
-
-        // save game
-        if (isMorning)
-        {
-            LevelMenuManager._morningStars[levelNumber] = 0;
-        }
-        else
-        {
-            LevelMenuManager._eveningStars[levelNumber] = 0;
-        }
-
-        SaveManager.SaveGame();
-        Debug.Log("Сохраняется ли игра?");
-    }
-
     #endregion
 
     #region Private Methods

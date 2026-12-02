@@ -7686,26 +7686,26 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SaveSlotSystem
   _slots:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 1664785387}
+  - {fileID: 1917108834}
+  - {fileID: 1914571388}
+  - {fileID: 1675899489}
+  - {fileID: 738768808}
+  - {fileID: 1982671531}
+  - {fileID: 2140125478}
+  - {fileID: 1345442337}
+  - {fileID: 1653740749}
+  - {fileID: 1902618353}
+  - {fileID: 1849096501}
+  - {fileID: 1959760550}
+  - {fileID: 1411107593}
+  - {fileID: 1179194774}
+  - {fileID: 1466330713}
+  - {fileID: 1227383903}
+  - {fileID: 1073902819}
+  - {fileID: 808407307}
+  - {fileID: 1967613196}
+  - {fileID: 497622412}
   _dateTimeTexts:
   - {fileID: 1880284892}
   - {fileID: 454971981}
