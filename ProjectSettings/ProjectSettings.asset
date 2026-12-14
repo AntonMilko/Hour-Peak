@@ -20,7 +20,7 @@ PlayerSettings:
   m_ShowUnitySplashScreen: 1
   m_ShowUnitySplashLogo: 1
   m_SplashScreenOverlayOpacity: 1
-  m_SplashScreenAnimation: 1
+  m_SplashScreenAnimation: 0
   m_SplashScreenLogoStyle: 1
   m_SplashScreenDrawMode: 1
   m_SplashScreenBackgroundAnimationZoom: 1
@@ -146,10 +146,13 @@ PlayerSettings:
   loadStoreDebugModeEnabled: 0
   visionOSBundleVersion: 1.0
   tvOSBundleVersion: 1.0
-  bundleVersion: 0.3.5
+  bundleVersion: 0.3.8
   preloadedAssets:
   - {fileID: 11400000, guid: 9aba829dd65291045bb91c60ad4b1827, type: 2}
   - {fileID: -944628639613478452, guid: 81dbc299c027c514d82d150229f991c6, type: 3}
+  - {fileID: 11400000, guid: 393af4954300934459300ebf5547cdbd, type: 2}
+  - {fileID: 9054213352974009945, guid: fd58b46a75b61ac4b97435e631ff2ebb, type: 2}
+  - {fileID: 11400000, guid: ff8a7e5709bd85846a456da4ba534544, type: 2}
   metroInputSource: 0
   wsaTransparentSwapchain: 0
   m_HolographicPauseOnTrackingLoss: 1
@@ -275,7 +278,7 @@ PlayerSettings:
   AndroidTargetArchitectures: 2
   AndroidAllowedArchitectures: -13
   AndroidSplashScreenScale: 2
-  androidSplashScreen: {fileID: 2800000, guid: ee448c9e7aa8db348a5457440051dacf, type: 3}
+  androidSplashScreen: {fileID: 0}
   AndroidKeystoreName: D:/Unity Projects/Hour-Peak.keystore
   AndroidKeyaliasName: h-p
   AndroidEnableArmv9SecurityFeatures: 0
